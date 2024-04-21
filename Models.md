@@ -54,3 +54,25 @@ Following variables can be used within Blockbench's animations:
 |`extra2.y`|Vertical axis of the second extra mouse controlled animation group.|
 
 This is WIP page. Important note: the joystick variables are legacy names for variables controlled by game controller. Nowadays, these variables are solely as extra variables for animation from film editor.
+
+## Packing models into the mod
+
+With BBS mod, it's possible to pack models and textures into the mod, so that you could much more easily share them with your friends, players or workers. It's really simple! 
+
+Just grab all of the files in `.minecraft/config/bbs/assets/models/` and move it with WinRaR or any other archive editor into `/assets/bbs/assets/models/`. Imagine you have three models in your models folder `cat`, `dog`, and `steve`. That's how it supposed to look in `bbs.jar`:
+
+```
+assets/
+ └─ bbs/
+     └─ assets/
+         └─ models/
+             ├─ cat/
+             │   ├─ cat.bbs.json
+             │   └─ cat.png
+             ├─ dog/
+             │   ├─ dog.bbs.json
+             │   └─ dog.png
+             └─ steve/
+                 ├─ steve.bbs.json
+                 └─ steve.png
+```
