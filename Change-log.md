@@ -13,6 +13,21 @@ BBS mod's keybinds can be found in Options > Controls > Key Binds...
 * Dashboard (`0` key by default) — opens main dashboard UI.
 * Model Block Editor (`Home` key by default) — opens model block item editor, which allows to configure item's transformations. Can be opened only when the player holds a Model block in the main hand.
 
+### Settings
+
+BBS mod has its own settings editor, which can be accessed from ⚙ icon in the **Dashboard** screen.
+
+* Added Settings overlay panel, which lets you edit BBS mod's settings. Following categories were added:
+    * **Appearance** — allows you to change general appearance in BBS mod's UIs like language, primary color, tooltip style, color picker model, etc.
+    * **Tutorials options** — allows you to enable some options that are useful for recording tutorials like mouse cursor, buttons, keystrokes, etc.
+    * **Background** — allows you to customize the background in certain panels.
+    * **Scrollbars** — allows you to customize scrollbars.
+    * **Multi-skin** — allows you to choose between multi-threaded or single-threaded processing of multi-skin.
+    * **Video capturing** — allows you to configure film video recording settings.
+    * **Audio** — allows you to configure audio bar options.
+    * **ElevenLabs (TTS)** — allows you to specify your API token for speech synthesis and edit voice colors.
+* Added **UI keybinds** section, where keybinds within BBS mod's menus can be reconfigured.
+
 ### Model blocks
 
 Model block is a special block that can be used to hold decorations in your arms, or place decorations in the world.
@@ -32,8 +47,11 @@ Model block is a special block that can be used to hold decorations in your arms
 
 Film editor is where all of the movie magic is happening. This panel offers many tools to create Minecraft macinimas: camera editor, replay editor, and voice line editor (TTS is powered by ElevenLabs).
 
-* Added flight mode (can be toggled by pressing `F` key by default). When a clip is selected, some clips supports editing current position or rotation interactively, when in the flight mode.f
-* Added clip-based camera editor. It features a ton of different clips to assist in camera work creation:
+* Added flight mode (can be toggled by pressing `F` key by default). When a clip is selected, some clips supports editing current position or rotation interactively, when in the flight mode.
+* Added **Take a screenshot** button to take a screenshot.
+* Added **Record video** button to start video recording. `ffmpeg` must be configured in BBS mod's settings!
+* Added **Open videos folder...** button to quickly access `.minecraft/config/bbs/movies/` where all of the video footage gets recorded to.
+* Added clip-based camera editor. It features a ton of different clips to assist in camera work creation.
     * Added camera clips:
         * **Idle** clip — overwrites current camera position and rotation.
         * **Dolly** clip — moves the camera forward or backward, given distance.
@@ -59,7 +77,7 @@ Film editor is where all of the movie magic is happening. This panel offers many
     * Added ability to convert player recordings' path to **Keyframe** clip.
     * Added multi-selection by `Shift + LMB` dragging.
     * Added moving around selected clips by `Ctrl + LMB` dragging.
-* Added replay editor. It allows you to record and animate actors:
+* Added replay editor. It allows you to record and animate actors.
     * Added entity keyframes editor, which allows you to manage general keyframes like position, rotation, extra model variables, etc.
     * Added form properties editor, which allows you to manage form property keyframes, which allow you to animate poses, color of the model, and other form properties.
     * Added context menu when right clicking in the preview, which allows you to:
@@ -67,7 +85,14 @@ Film editor is where all of the movie magic is happening. This panel offers many
         * Insert X, Y and Z keyframes at pointed position at cursor.
     * Added form highlighter, which allows you to hover and right click on the current replay's forms to pick keyframes/bones for pose property. Picking the property in the list will jump the cursor to the nearest keyframe in the timeline. Holding `Shift` while right clicking will insert a keyframe at current tick for selected property.
     * Added controller, which can be toggled by pressing `H` key by default. It allows you to control current replay as it was an actor, using vanilla key binds (like WASD, moving mouse around etc.). You can switch between controlling modes by pressing `1`-`6` keys. `1` is for controlling character with WASD, and `2` and up are for controlling specific variables by moving the mouse.
-    * Added replay recorder, which allows you to record actions or extra model variable. Pick the group you want to record (numeral key binds can be used to pick the group) and record the action.
+    * Added replay recorder, which can be started by pressing `Ctrl + R`, which allows you to record actions or extra model variable. Pick the group you want to record (numeral key binds can be used to pick the group) and record the action.
+    * Added keyframe inserting, by pressing `I` key. It would insert keyframe(s) of the currently controlled group. You can insert keyframe in desired category by pressing `Ctlr + I`.
+* Added voice line editor. It allows you to generate TTS voice lines using ElevenLabs. **Internet connection is required**!
+    * Added clip-based editor which preview of voice lines.
+        * Added **Voice line** clip — allows you to specify a voice line. It allows you to pick a generated or cloned voice from your VoiceLab, generate that voice line, and open the folder with variants/takes.
+    * Added master track, which allows you to compile all of the voice lines into a single wave file. There are also features to save it to a `.wav` file, and create subtitle clips for every voice line.
+    * Added **Import fountain screenplay...** feature, which allows you to import dialogue lines that match voices from the list of voices as replies, and auto generate those.
+* Added viewport resizing. If you hover on the edge between preview area and the editor, a scrollbar will appear. Click it to resize the viewport to editor width.
 
 ### Morphing
 
@@ -94,9 +119,44 @@ Morphing is an ability of players turn into specific **forms**.
     * **Model** `bbs:model` form — allows you to import animated models from Blockbench using BBS Model Ex/importer plugin.
     * **Particle** `bbs:particle` form — allows you to use Snowstorm/Bedrock particle inspired system.
 
+### Particles
+
+BBS mod supports a simple and incomplete implementation of Bedrock Particle system. Majority of the features should work, however following features are missing:
+
+* MoLang support is stuck at `1.14`.
+* MoLang shorthands like `v.particle_age` instead of `variable.particle_age`.
+* Bezier type for custom curves.
+* Material modes.
+* Events.
+* Local velocity.
+* Direction modes: Look at direction, Direction X/Y/Z, Emitter planes.
+* Variables: Particle Update, and Particle Render.
+
 ### UI elements
 
+There are a lot of reoccuring UI elements in BBS mod, and some of the have pretty cool features that aren't apparent. Here is a list of hidden useful features. Keybinds aren't covered by this section, because `F9` keybinds list exists. You can always open the F9 keybind to see the list of currently available keybinds.
 
+#### Keyframe editors
+
+Keyframe editors, like in **Keyframe** and **Remapper** clips, clips' envelopes, and entity keyframe panel in the film editor, have following features:
+
+* Quick double left clicking in an empty spot creates a keyframe. 
+* Quick double left clicking on a keyframe removes that keyframe.
+* `Alt + LMB` when no keyframe selected will select all keyframes in a column (the further away the zoom, the more keyframes will be captured).
+* `Alt + LMB` when keyframe(s) are selected will quick duplicate at clicked position.
+  
+#### Trackpads
+
+Trackpads are numerical fields which you can drag horizontally to change the number. They have arrows to the both sides to increment the value.
+
+* When dragging, you can hold:
+    * `Alt` to weaken the intensity of change.
+    * `Shift` to amplify the intensity of change.
+    * `Ctrl` to use `1` as the intensity.
+* Clicking while holding `Ctrl` rounds the number.
+* Pressing `-` while cursor is hovered at the trackpad inverts the value.
+* Math expressions can be typed into trackpad fields. For example, typing in `2 + 2` and pressing enter will replace the field with `4`. Some math functions can be used in that field like `random(-100, 100)` will yield a random number between `-100` and `100`.
+* When typing in the number, pressing `Arrow up` or `Arrow down` keys will increment or decrement the value respectively.
 
 ### Miscellaneous
 
