@@ -1,19 +1,19 @@
 This page documents changes between BBS mod versions.
 
-## `1.0-ea1`
+# `1.0-ea1`
 
 This is the first build of Early Access. This release is basically port of my **BBS Studio** app as a Fabric mod for Minecraft `1.20.4`, but with a couple of extra features.
 
 You can download it on [Patreon](patreon.com/McHorse) (this is a **mockup page** there is nothing there yet!). The builds are available for **BBS Early Access** ($5) tier and up!
 
-### Keybinds
+## Keybinds
 
 BBS mod's keybinds can be found in Options > Controls > Key Binds...
 
 * Dashboard (`0` key by default) — opens main dashboard UI.
 * Model Block Editor (`Home` key by default) — opens model block item editor, which allows to configure item's transformations. Can be opened only when the player holds a Model block in the main hand.
 
-### Settings
+## Settings
 
 BBS mod has its own settings editor, which can be accessed from ⚙ icon in the **Dashboard** screen.
 
@@ -28,7 +28,7 @@ BBS mod has its own settings editor, which can be accessed from ⚙ icon in the 
     * **ElevenLabs (TTS)** — allows you to specify your API token for speech synthesis and edit voice colors.
 * Added **UI keybinds** section, where keybinds within BBS mod's menus can be reconfigured.
 
-### Model blocks
+## Model blocks
 
 Model block is a special block that can be used to hold decorations in your arms, or place decorations in the world.
 
@@ -43,7 +43,7 @@ Model block is a special block that can be used to hold decorations in your arms
 * Added Model Block panel, where model blocks can be edited in the world.
     `Ctrl + G` keybinds allows you to move the model block to the block at which the mouse cursor is pointed at.
 
-### Film editor
+## Film editor
 
 Film editor is where all of the movie magic is happening. This panel offers many tools to create Minecraft machinimas: camera editor, replay editor, and voice line editor (TTS is powered by ElevenLabs).
 
@@ -100,7 +100,7 @@ Morphing is an ability of players turn into specific **forms**.
 
 * Added dashboard **Morphing** panel, where you can pick the form you want to appear like in the world. Editing the form will show how form looks in the world.
 
-### Forms
+## Forms
 
 **Forms** (also known as **morphs** in Metamorph mod) determine how model blocks, actors and player will look like. It sets the appearance.
 
@@ -119,7 +119,7 @@ Morphing is an ability of players turn into specific **forms**.
     * **Model** `bbs:model` form — allows you to import animated models from Blockbench using BBS Model Ex/importer plugin.
     * **Particle** `bbs:particle` form — allows you to use Snowstorm/Bedrock particle inspired system.
 
-### Models
+## Models
 
 BBS mod provides a system that can load different animated models. Currently, BBS mod offers model loaders for its own format `.bbs.json` format, and for MagicaVoxel `.vox` format.
 
@@ -127,8 +127,7 @@ BBS mod provides a system that can load different animated models. Currently, BB
     * BBS models (`.bbs.json`) format, which support Blockbench's cubes, groups, meshes, math expression keyframes, but only one texture per model.
     * MagicaVoxel (`.vox`) format, which allows loading static voxel models.
 
-
-### Particles
+## Particles
 
 BBS mod supports a simple and incomplete implementation of Bedrock Particle system. Majority of the features should work, however following features are missing:
 
@@ -141,11 +140,11 @@ BBS mod supports a simple and incomplete implementation of Bedrock Particle syst
 * Direction modes: Look at direction, Direction X/Y/Z, Emitter planes.
 * Variables: Particle Update, and Particle Render.
 
-### UI elements
+## UI elements
 
 There are a lot of reoccurring UI elements in BBS mod, and some of the have pretty cool features that aren't apparent. Here is a list of hidden useful features. Keybinds aren't covered by this section, because `F9` keybinds list exists. You can always open the F9 keybind to see the list of currently available keybinds.
 
-#### Keyframe editors
+### Keyframe editors
 
 Keyframe editors, like in **Keyframe** and **Remapper** clips, clips' envelopes, and entity keyframe panel in the film editor, have following features:
 
@@ -154,7 +153,7 @@ Keyframe editors, like in **Keyframe** and **Remapper** clips, clips' envelopes,
 * `Alt + LMB` when no keyframe selected will select all keyframes in a column (the further away the zoom, the more keyframes will be captured).
 * `Alt + LMB` when keyframe(s) are selected will quick duplicate at clicked position.
   
-#### Trackpads
+### Trackpads
 
 Trackpads are numerical fields which you can drag horizontally to change the number. They have arrows to the both sides to increment the value.
 
@@ -167,7 +166,16 @@ Trackpads are numerical fields which you can drag horizontally to change the num
 * Math expressions can be typed into trackpad fields. For example, typing in `2 + 2` and pressing enter will replace the field with `4`. Some math functions can be used in that field like `random(-100, 100)` will yield a random number between `-100` and `100`.
 * When typing in the number, pressing `Arrow up` or `Arrow down` keys will increment or decrement the value respectively.
 
-### Miscellaneous
+### Overlay panels
+
+Overlay panels are the popups that popup and the background darkens. These overlay panels have some common undocumented features.
+
+* Pressing `Esc` will close the popup. If it's some confirm, prompt or an input panel, it will cancel the operation.
+* Pressing `Enter` will confirm the action. If it's a prompt it would essentially submit the information, if it's a confirmation, it will confirm the action.
+* If you hover mouse cursor between the title and the close button, you'll see 4 arrow icon. Left clicking it and grabbing will allow you to move the overlay panel around. 
+* BBS mod will memorize dragged position for similar overlay panels. If you want to reset the position by clicking the 4 arrow icon while holding `Ctrl`.
+
+## Miscellaneous
 
 Everything else.
 
