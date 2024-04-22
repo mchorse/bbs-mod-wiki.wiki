@@ -45,7 +45,7 @@ Model block is a special block that can be used to hold decorations in your arms
 
 ### Film editor
 
-Film editor is where all of the movie magic is happening. This panel offers many tools to create Minecraft macinimas: camera editor, replay editor, and voice line editor (TTS is powered by ElevenLabs).
+Film editor is where all of the movie magic is happening. This panel offers many tools to create Minecraft machinimas: camera editor, replay editor, and voice line editor (TTS is powered by ElevenLabs).
 
 * Added flight mode (can be toggled by pressing `F` key by default). When a clip is selected, some clips supports editing current position or rotation interactively, when in the flight mode.
 * Added **Take a screenshot** button to take a screenshot.
@@ -86,7 +86,7 @@ Film editor is where all of the movie magic is happening. This panel offers many
     * Added form highlighter, which allows you to hover and right click on the current replay's forms to pick keyframes/bones for pose property. Picking the property in the list will jump the cursor to the nearest keyframe in the timeline. Holding `Shift` while right clicking will insert a keyframe at current tick for selected property.
     * Added controller, which can be toggled by pressing `H` key by default. It allows you to control current replay as it was an actor, using vanilla key binds (like WASD, moving mouse around etc.). You can switch between controlling modes by pressing `1`-`6` keys. `1` is for controlling character with WASD, and `2` and up are for controlling specific variables by moving the mouse.
     * Added replay recorder, which can be started by pressing `Ctrl + R`, which allows you to record actions or extra model variable. Pick the group you want to record (numeral key binds can be used to pick the group) and record the action.
-    * Added keyframe inserting, by pressing `I` key. It would insert keyframe(s) of the currently controlled group. You can insert keyframe in desired category by pressing `Ctlr + I`.
+    * Added keyframe inserting, by pressing `I` key. It would insert keyframe(s) of the currently controlled group. You can insert keyframe in desired category by pressing `Ctrl + I`.
 * Added voice line editor. It allows you to generate TTS voice lines using ElevenLabs. **Internet connection is required**!
     * Added clip-based editor which preview of voice lines.
         * Added **Voice line** clip — allows you to specify a voice line. It allows you to pick a generated or cloned voice from your VoiceLab, generate that voice line, and open the folder with variants/takes.
@@ -104,7 +104,7 @@ Morphing is an ability of players turn into specific **forms**.
 
 **Forms** (also known as **morphs** in Metamorph mod) determine how model blocks, actors and player will look like. It sets the appearance.
 
-* Added form system, which allows you to specify an apperance in BBS mod's features. All forms have following features:
+* Added form system, which allows you to specify an appearance in BBS mod's features. All forms have following features:
     * Body parts — allows you to put forms into forms, like the nested Russian doll.
     * Display name — allows you to name a form, that name will be displayed instead of form's ID.
     * Visible — allows you to toggle visibility of the form. This option also affects visibility of nested forms.
@@ -118,6 +118,15 @@ Morphing is an ability of players turn into specific **forms**.
     * **Item** `bbs:item` form — allows you to use Minecraft's items as a form.
     * **Model** `bbs:model` form — allows you to import animated models from Blockbench using BBS Model Ex/importer plugin.
     * **Particle** `bbs:particle` form — allows you to use Snowstorm/Bedrock particle inspired system.
+
+### Models
+
+BBS mod provides a system that can load different animated models. Currently, BBS mod offers model loaders for its own format `.bbs.json` format, and for MagicaVoxel `.vox` format.
+
+* Added model loaders system, which can load:
+    * BBS models (`.bbs.json`) format, which support Blockbench's cubes, groups, meshes, math expression keyframes, but only one texture per model.
+    * MagicaVoxel (`.vox`) format, which allows loading static voxel models.
+
 
 ### Particles
 
@@ -134,7 +143,7 @@ BBS mod supports a simple and incomplete implementation of Bedrock Particle syst
 
 ### UI elements
 
-There are a lot of reoccuring UI elements in BBS mod, and some of the have pretty cool features that aren't apparent. Here is a list of hidden useful features. Keybinds aren't covered by this section, because `F9` keybinds list exists. You can always open the F9 keybind to see the list of currently available keybinds.
+There are a lot of reoccurring UI elements in BBS mod, and some of the have pretty cool features that aren't apparent. Here is a list of hidden useful features. Keybinds aren't covered by this section, because `F9` keybinds list exists. You can always open the F9 keybind to see the list of currently available keybinds.
 
 #### Keyframe editors
 
@@ -164,12 +173,16 @@ Everything else.
 
 * Added dashboard **Supporters** panel, which links to some resources, and mentions and thanks BBS mod's supporters.
 * Added dashboard **Texture manager** panel, which allows you to check out which textures are loaded by BBS mod, edit, and export them.
-* Added dashboard **Graping calculator** panel, which allows you to play around with math expression engine that comes with BBS mod, and used by **Math** modifier and **Particle** system.
+* Added dashboard **Graphing calculator** panel, which allows you to play around with math expression engine that comes with BBS mod, and used by **Math** modifier and **Particle** system.
 * Added dashboard screen keybinds:
     * `F1` toggles visibility of the current panel.
     * `F6` opens utility panel, which has some useful utility functions:
         * Open important folders
-        * Reload textures, language stirngs, models, sounds, or terrain.
+        * Reload textures, language strings, models, sounds, or terrain.
         * Resize window.
         * Analyze, compile, and edit language strings.
     * `F9` opens currently available list of keybinds.
+* Added watch dog, that would keep track of the files in `.minecraft/config/bbs/assets/` and would reload:
+    * **Audio** will reload when a file in `.ogg` and `.wav` formats will change.
+    * **Models** will reload the model when `.vox` or `.bbs.json` file will change.
+    * **Textures** will reload when a `.png` file changes within `assets/` folder.
