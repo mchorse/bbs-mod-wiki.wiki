@@ -29,6 +29,21 @@ Once the plugin is installed, you can export your model via `File > Export > Exp
 
 After that, the model should appear next time you open one of the form picker menus.
 
+## Available actions
+
+BBS mod's models forms are animated using action system. For different states of an entity, there is a dedicated action for that. Here is a table that describes what every action does, its default name in the `.animation.json` file, and the name in the Chameleon morph's actions panel list.
+
+|Name in Blockbench|Description|
+|-|-|
+|`idle`|**Default animation** when an entity is standing still on the ground.|
+|`running`|Running animation when an entity walks on the ground (WASD).|
+|`sprinting`|Sprinting animation when an entity sprints (i.e. by pressing `W` twice or `Ctrl` keys) on the ground.|
+|`crouching_idle`|Sneaking animation when an entity stands still on the ground.|
+|`crouching`|Sneaking animation when an entity walks on the ground (WASD).|
+|`falling`|Falling animation when an entity quickly falls (moves vertically down).|
+|`swipe`|Swiping animation when an entity is hitting something (i.e. left clicking).|
+|`jump`|Jumping animation when an entity jumps (i.e. pressing Space).|
+
 ## Available variables
 
 Following variables can be used within Blockbench's animations:
