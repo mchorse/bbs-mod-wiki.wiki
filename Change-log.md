@@ -1,5 +1,19 @@
 This page documents changes between BBS mod versions.
 
+# `1.0-ea2`
+
+This is a quick hot fix for pressing bugs! Thank you so much for support! 😊
+
+* Added teleport to camera button in the film editor's sidebar
+* Added `Ctrl + S` to language editor
+* Added `sprinting` model action animation support
+* Fixed language keys not loading in automatic mode
+* Fixed UI lighting for model's body parts
+* Fixed depth issues due to block and item body parts
+* Fixed F1 hides the film editor panel
+* Fixed crash with empty audio clip
+* Fixed broken path to mod icon
+
 # `1.0-ea1`
 
 This is the first build of Early Access. This release is basically port of my **BBS Studio** app as a Fabric mod for Minecraft `1.20.4`, but with a couple of extra features.
