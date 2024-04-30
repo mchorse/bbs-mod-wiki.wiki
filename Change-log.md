@@ -44,7 +44,7 @@ This is a quick hot fix for pressing bugs! Thank you so much for support! 😊
 
 This is the first build of Early Access. This release is basically port of my **BBS Studio** app as a Fabric mod for Minecraft `1.20.4`, but with a couple of extra features.
 
-You can download it on [Patreon](patreon.com/McHorse) (this is a **mockup page** there is nothing there yet!). The builds are available for **BBS Early Access** ($5) tier and up!
+You can download it on [Patreon](https://patreon.com/McHorse) (this is a **mockup page** there is nothing there yet!). The builds are available for **BBS Early Access** ($5) tier and up!
 
 ## Keybinds
 
