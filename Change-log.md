@@ -1,5 +1,31 @@
 This page documents changes between BBS mod versions.
 
+# `1.0-ea3`
+
+Another fix patch update. There are still bugs, but there are some important fixes that can't wait another time! Thank you for your support! 😊
+
+* Added German (`de_de`) translation by CheesyKirah
+* Added Greek (`el_gr`) translation by Ninja2die
+* Added dividers between sidebar icon buttons in film editor
+* Added collision detection in clip editor so it wasn't possible overlap clips
+* Added `Delete` keybind to keyframe editors to delete selected keyframes
+* Added shadow transition during form anchor property animation
+* Changed path to keyframe converter to allow path clips with one point to convert to keyframe
+* Changed pose presets folder from `config/bbs/settings/poses/GROUP.json` to `config/bbs/assets/models/GROUP/poses.json`
+* Changed orbit mode in film controller to take in account actor's body yaw
+* Fixed body part model lighting in UI preview
+* Fixed when starting recording Extra 1 and Extra 2 groups the control mode still stays for All groups
+* Fixed `Ctrl + S` not working when pose editor is present
+* Fixed left and right clicking not working during GSR editing
+* Fixed crashes with empty models
+* Fixed black form rendering with shaders in some environment (Linux)
+* Fixed depth rendering after rendering label form
+* Fixed crash when converting dolly to dolly
+* Fixed rare bug that would send off keyframes into infinity (tick `2147483647`)
+* Fixed matrix precision with form anchors
+* Fixed audio clip not stopping when it's out of bounds
+* Fixed model blocks not getting saved after editing
+
 # `1.0-ea2`
 
 This is a quick hot fix for pressing bugs! Thank you so much for support! 😊
