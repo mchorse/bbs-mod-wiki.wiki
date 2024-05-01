@@ -19,6 +19,8 @@ In Blockbench, go to `File > Plugins > Available`, search for `BBS` and there wi
 
 ## Exporting
 
+**IMPORTANT**: BBS mod expects at least `1` group! **Beside that**, all of the cubes/meshes have to go into top-level groups, or else they would be discarded!
+
 Once the plugin is installed, you can export your model via `File > Export > Export BBS model`:
 
 1. Press **Confirm** button.
