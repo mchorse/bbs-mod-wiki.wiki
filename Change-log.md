@@ -1,5 +1,23 @@
 This page documents changes between BBS mod versions.
 
+# `1.0-ea4`
+
+Due to popular demands, I will be publishing occasional `1.20.1` builds. That doesn't mean that I'm open to making builds for other versions. `1.20.1` was really easy to fix code from `1.20.4`.
+
+* Added `1.20.1` build
+* Added buttons in replay editor to toggle orbit mode and change orbit perspective mode
+* Added `Alt + Mouse Wheel scrolling` in the flight mode to change the speed of the camera
+* Added third-person, inventory, and first-person forms to model blocks
+* Changed orbit perspective mode to be a context menu instead of cycling
+* Changed distance formulas for orbit camera controllers
+* Changed flight mode controls in dashboard to old Aperture controls:
+    * `Left Mouse Button` is now to move camera around (pitch and yaw)
+    * `Right Mouse Button` is now to change roll
+    * `Middle Mouse Button` is now to change the FOV
+* Fixed lighting when downscaling models
+* Fixed model block is not visible in F1 mode
+* Fixed scrubbing through timeline during flight mode would've spammed keyframes
+
 # `1.0-ea3`
 
 Another fix patch update. There are still bugs, but there are some important fixes that can't wait another time! Thank you for your support! 😊
