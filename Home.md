@@ -9,3 +9,4 @@ I don't have any plans to have compatibilities with other mods. If other mod cra
 ## Incompatible mods
 
 * **OptiFabric**. Bone picker mechanism gets sabotaged for some reason when OptiFabric is installed.
+* **Blur+**. Messes up preview in the film editor.
