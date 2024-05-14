@@ -1,5 +1,37 @@
 This page documents changes between BBS mod versions.
 
+# `1.0-ea5`
+
+**IMPORTANT**: BBS mod only works with Iris `1.7` and above!
+
+* Added `/bbs films stop` and `<film>` suggestion
+* Added lighting option to base form to make it glow in the dark
+* Added all voices option for ElevenLabs
+* Added compatibility with Iris' PBR textures (`_s` for specular, `_n` for normal)
+* Added support for `.geo.json` and `.animation.json` (Bedrock entity models)
+* Added support for nested model folders like in Chameleon mod
+* Added anchor form
+* Added target picker to orbit and look clips
+* Added remove category context menu option
+* Added export model feature to `.bbs.json`
+* Added model categories and updating model forms in the list
+* Changed Iris compatibility to `1.7`
+* Changed label form UI preview tobeing centered
+* Changed particles' folder from `config/bbs/data/particles/` to `config/bbs/assets/particles/`
+* Fixed instant animation is out of sync during playback
+* Fixed crash with model not having specific group introduced by the pose
+* Fixed lighting with anchor property
+* Fixed orbit and look clips
+* Fixed audio clip not correctly generating in voice line editor
+* Fixed path clip causes crashes by Ctrl + Z
+* Fixed bug where you can't toggle F3 + N due to BBS mod
+* Fixed model block outline in F3 not appearing on top
+* Fixed color picker and poses context menu appearing outside of the screen
+* Fixed another crash due to empty model
+* Refactored form categories and add watchdog support
+* Removed **Fortnite** from **BBS mod**
+* Updated **Portuguese** by Little.Froggy
+
 # `1.0-ea4`
 
 Due to popular demands, I will be publishing occasional `1.20.1` builds. That doesn't mean that I'm open to making builds for other versions. `1.20.1` was really easy to fix code from `1.20.4`.
