@@ -34,6 +34,7 @@ This page documents changes between BBS mod versions.
 * Refactored video settings:
     * Added export path folder option
     * Added motion blur option
+    * Added presets
 * Removed **Fortnite** from **BBS mod**
 * Updated **Portuguese** by Little.Froggy
 * Updated **Ukrainian** by Kirkus
