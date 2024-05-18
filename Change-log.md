@@ -10,7 +10,11 @@ Lots of different stuff update. Highlights of the update are: compatibility with
 
 One of the fixes that was introduced in Early Access Build 5 is an ability to save films on the servers that have no BBS mod installed. Films are saved to `.minecraft/config/bbs/data/films/` folder on any server, so you may want to create a folder for individual servers (or prefix films) to keep things organized.
 
-However, this feature has to be used with caution, because servers can ban you for certain mods. **BBS mod** doesn't offer any hacking or cheating abilities, however, it's camera feature can be used for moving around in the world and looking up diamonds, hidden players, etc. **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING BANNED**!
+However, this feature has to be used with caution, because servers can ban you for certain mods. **BBS mod** doesn't offer any hacking or cheating abilities, however, it's camera feature can be used for moving around in the world and looking up diamonds, hidden players, etc. 
+
+BBS mod has a couple of fail-saves like not allowing using player control mode (`1` key in control mode) on a **BBS mod**less server. You can still use the in-world recording feature to record on a server with no **BBS mod**. 
+
+Be advised: **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING BANNED**!
 
 ### Additions
 
