@@ -2,7 +2,17 @@ This page documents changes between BBS mod versions.
 
 # `1.0-ea5`
 
-**IMPORTANT**: BBS mod only works with Iris `1.7` and above!
+Lots of different stuff update. Highlights of the update are: compatibility with specular and normal maps with **Iris** mod, Bedrock model format support, in-world player recording, and `ffmpeg` motion blur.
+
+**IMPORTANT**: **BBS mod** only works with **Iris** `1.7` and above! 
+
+## About "Films not saved on the server without BBS mod"
+
+One of the fixes that was introduced in Early Access Build 5 is an ability to save films on the servers that have no BBS mod installed. Films are saved to `.minecraft/config/bbs/data/films/` folder on any server, so you may want to create a folder for individual servers (or prefix films) to keep things organized.
+
+However, this feature has to be used with caution, because servers can ban you for certain mods. **BBS mod** doesn't offer any hacking or cheating abilities, however, it's camera feature can be used for moving around in the world and looking up diamonds, hidden players, etc. **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING BANNED**!
+
+### Additions
 
 * Added `/bbs films stop` and `<film>` suggestion
 * Added lighting option to base form to make it glow in the dark
@@ -16,9 +26,29 @@ This page documents changes between BBS mod versions.
 * Added export model feature to `.bbs.json`
 * Added model categories and updating model forms in the list
 * Added yellow highlight in the keyframe editor between two same keyframes
+* Added video settings:
+    * Added export path folder option
+    * Added motion blur option
+    * Added ability to change to some factory presets
+* Added nested folder form categories for models and particles
+* Added watchdog support for particle and model forms
+* Added asynchronous model loading
+* Added support for MoLang `q.` and `v.` shorthands
+* Added support for teleporting (instant change) when previous entity property is marked with **Constant** interpolation
+* Added films menu (`Right Alt` key by default) that allows you to quickly play films in the world, with or without camera
+* Added in-world recording like in Blockbuster mod (accessible in the films menu or in replay editor panel right next to recording)
+* Added camera frustum preview in in-world recording
+* Added axes rendering to model block
+
+### Changes
+
 * Changed Iris compatibility to `1.7`
-* Changed label form UI preview tobeing centered
+* Changed label form UI preview to being centered
 * Changed particles' folder from `config/bbs/data/particles/` to `config/bbs/assets/particles/`
+* Changed availability of control mode in the film editor on a server with no **BBS mod** (only extra variable groups can be recorded in the film editor)
+
+### Fixes
+
 * Fixed instant animation is out of sync during playback
 * Fixed crash with model not having specific group introduced by the pose
 * Fixed lighting with anchor property
@@ -29,12 +59,14 @@ This page documents changes between BBS mod versions.
 * Fixed model block outline in `F3` not appearing on top
 * Fixed color picker and poses context menu appearing outside of the screen
 * Fixed another crash due to empty model
-* Refactored form categories and add watchdog support
-* Refactored models to load asynchronous
-* Refactored video settings:
-    * Added export path folder option
-    * Added motion blur option
-    * Added presets
+* Fixed keyframe editors display as dopesheet instead of graph for remapper clip and envelope keyframes
+* Fixed tick and duration fields not updating
+* Fixed fields don't update to tick/seconds when toggling **Use seconds** option
+* Fixed films not saved on the server without **BBS mod**
+* Fixed camera staying behind in the film editor whenever moving as a player to other place
+
+### Miscellaneous
+
 * Removed **Fortnite** from **BBS mod**
 * Updated **Portuguese** by Little.Froggy
 * Updated **Ukrainian** by Kirkus
