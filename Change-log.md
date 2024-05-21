@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # `1.0-ea5`
 
-Lots of different stuff update. Highlights of the update are: compatibility with specular and normal maps with **Iris** mod, Bedrock model format support, in-world player recording, and `ffmpeg` motion blur.
+Lots of different stuff update. Highlights of the update are: compatibility with specular and normal maps with **Iris** mod, Bedrock model format support, in-world player recording, `ffmpeg` motion blur, and entity selectors.
 
 **IMPORTANT**: **BBS mod** only works with **Iris** `1.7` and above! 
 
@@ -43,6 +43,9 @@ Be advised: **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING
 * Added in-world recording like in Blockbuster mod (accessible in the films menu or in replay editor panel right next to recording)
 * Added camera frustum preview in in-world recording
 * Added axes rendering to model block
+* Added entity selectors
+* Added global option to model block
+* Added `damage` entity keyframe channel
 
 ### Changes
 
@@ -50,6 +53,7 @@ Be advised: **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING
 * Changed label form UI preview to being centered
 * Changed particles' folder from `config/bbs/data/particles/` to `config/bbs/assets/particles/`
 * Changed availability of control mode in the film editor on a server with no **BBS mod** (only extra variable groups can be recorded in the film editor)
+* Changed form category storage to multiple `.json` files in `config/bbs/settings/forms/` folder instead of `config/bbs/settings/forms.json`
 
 ### Fixes
 
@@ -68,6 +72,11 @@ Be advised: **USE BBS MOD ON SERVERS WITH NO BBS MOD ON YOUR OWN RISK OF GETTING
 * Fixed fields don't update to tick/seconds when toggling **Use seconds** option
 * Fixed films not saved on the server without **BBS mod**
 * Fixed camera staying behind in the film editor whenever moving as a player to other place
+* Fixed crash when when copying big data structures
+* Fixed damage (red tint) not displaying on entities
+* Fixed vanilla shadows not smoothly disappearing during anchor transition
+* Fixed `<film>` argument in `/bbs films` commands not accepting non-latin characters
+* Fixed holding space triggering playback during uniform scaling
 
 ### Miscellaneous
 
