@@ -1,10 +1,28 @@
 This page documents changes between BBS mod versions.
 
+# `1.0-ea6`
+
+Hotfix update for some important bug fixes. 
+
+**IMPORTANT**: **BBS mod** only works with **Iris** `1.7` and above!
+
+* Added `actions` keyframe, that should allow you to change actions configuration for the form (**experimental**)
+* Added support for normal and specular textures with multi-skin
+* Changed HUD and first-person arm visibility when film's camera plays in the the world
+* Changed yaw and pitch always enabled when creating a shake clip
+* Fixed crash when there is are `.json` files in the `config/bbs/assets/models/` folder
+* Fixed macOS related issues: cursor being misplaced and track pad scrolling issues
+* Fixed leaves waving not being tick synchronized with Iris mod's shader packs
+* Fixed models translucently glowing due to other mods not changing the blending mode back to default
+* Fixed entity selectors not saving
+* Fixed user categories mysteriously disappearing
+* Fixed camera roll affecting Iris mod's shader packs' shadow
+
 # `1.0-ea5`
 
 Lots of different stuff update. Highlights of the update are: compatibility with specular and normal maps with **Iris** mod, Bedrock model format support, in-world player recording, `ffmpeg` motion blur, and entity selectors.
 
-**IMPORTANT**: **BBS mod** only works with **Iris** `1.7` and above! 
+**IMPORTANT**: **BBS mod** only works with **Iris** `1.7` and above!
 
 ## About "Films not saved on the server without BBS mod"
 
