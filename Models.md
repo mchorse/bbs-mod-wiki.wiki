@@ -93,3 +93,5 @@ assets/
                  ├─ steve.bbs.json
                  └─ steve.png
 ```
+
+This feature doesn't seem to be working on Forge (with Sinytra Connector).
