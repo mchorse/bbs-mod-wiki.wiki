@@ -9,7 +9,7 @@ Following features are known **to be supported**:
 * Cubes with support for Box or per-face UV modes
 * Meshes
 * Groups, their rotation and pivots
-* Animations, including linear, step and smooth interpolations, and math expressions (**without shorthand**, i.e. `v.query_time`)
+* Animations, including linear, step and smooth interpolations, and math expressions
 
 ## Installation
 
