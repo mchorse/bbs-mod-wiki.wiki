@@ -20,4 +20,6 @@ If you want to translate BBS mod in your language, you can do it simply by openi
 2. Press `F6`
 3. Scroll down, and click **Open language editor...**
 
-There you can start translating. Make sure to save a lot by pressing 💾 or `Ctrl + S`. Once you're done, click the 📁 icon and **send all** of the files in that folder to me, McHorse, on my [Discord server](https://discord.gg/NpNvNtyrrH).
+There you can start translating. Make sure to save a lot by pressing 💾 or `Ctrl + S`. Beside that, you also need to translate the `assets/bbs/lang/en_us.json` from BBS mod's `.jar`.
+
+Once you're done, click the 📁 icon and **SEND ALL** of the files in that folder, and the translated `assets/bbs/lang/en_us.json` file, to me, McHorse, on my [Discord server](https://discord.gg/NpNvNtyrrH).
