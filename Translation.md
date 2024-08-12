@@ -1,7 +1,23 @@
+Welcome to translation page! We have following languages already translated:
+
+|Language name|Translator|
+|------|------|
+|Chinese Simplified `zh_cn`|Chunk7|
+|Chinese Traditional `zh_tw`|Chunk7|
+|English `en_us`|McHorse|
+|Deutsch `de_de`|CheesyKirah|
+|Spanish `es_es`|El_Redstoniano|
+|Greek `el_gr`|Ninja2die|
+|Russian `ru_ru`|Kirkus, McHorse|
+|Portuguese Brazil `pt_br`|Cristian (Little.Froggy)|
+|Ukrainian `uk_ua`|Kirkus|
+
+## Translation guide
+
 If you want to translate BBS mod in your language, you can do it simply by opening the language editor:
 
 1. Open Dashboard menu (`0` key by default)
 2. Press `F6`
 3. Scroll down, and click **Open language editor...**
 
-There you can start translating. Make sure to save a lot by pressing 💾 or `Ctrl + S`. Once you're done, click the 📁 icon and send all of the files in that folder to me, McHorse, on my [Discord server](https://discord.gg/NpNvNtyrrH).
+There you can start translating. Make sure to save a lot by pressing 💾 or `Ctrl + S`. Once you're done, click the 📁 icon and **send all** of the files in that folder to me, McHorse, on my [Discord server](https://discord.gg/NpNvNtyrrH).
