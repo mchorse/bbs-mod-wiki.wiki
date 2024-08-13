@@ -12,3 +12,4 @@ I don't have any plans to have compatibilities with other mods. If other mod cra
 * **Blur+**. Messes up preview in the film editor.
 * **Dynamic FPS**. Flickers screen when Minecraft is out of focus.
 * **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless.
+* **ImmediatelyFast**. When a model block placed in an inventory, that model block breaks item rendering in inventory.
