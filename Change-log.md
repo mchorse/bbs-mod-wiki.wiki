@@ -15,7 +15,7 @@ Hot fix update with Onion skin, lots of tweaks and bug fixes.
 * Added **From camera...** context option in the replay list to generate a replay from current camera
 * Added **Open replay list** keybind to film editor `Right Shift`
 * Added **Free** camera mode in film editor, which lets you control camera in flight mode as you want
-* Added `\`` keybind in film editor to cycle between editor panels (`Shift` to go back)
+* Added \` (backtick) keybind in film editor to cycle between editor panels (`Shift` to go back)
 * Changed form picking/editing from context menus to buttons in replays list
 * Fixed keyframe editors for envelopes and remapper don't immediately enter the track
 * Fixed looping option recording one frame in film editor
