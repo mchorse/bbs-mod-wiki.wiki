@@ -1,5 +1,53 @@
 This page documents changes between BBS mod versions.
 
+# 1.0.1
+
+Hot fix update with Onion skin, lots of tweaks and bug fixes.
+
+## Film editor
+
+* Added onion skin (second icon in the preview):
+    * `O` keybind to toggle onion skin
+    * Amount of frames and colors for previous and next keyframes
+    * Whether to render onion skin for one replay or all
+    * Pick which form property will be used as a guide for onion skin
+* Added **Play film** context menu option when right clicking Play/Pause icon under film preview
+* Added **From camera...** context option in the replay list to generate a replay from current camera
+* Added **Open replay list** keybind to film editor `Right Shift`
+* Added **Free** camera mode in film editor, which lets you control camera in flight mode as you want
+* Added `\`` keybind in film editor to cycle between editor panels (`Shift` to go back)
+* Changed form picking/editing from context menus to buttons in replays list
+* Fixed keyframe editors for envelopes and remapper don't immediately enter the track
+* Fixed looping option recording one frame in film editor
+* Fixed `Ctrl + Z` not working after deleting a replay (make sure to exit replay overlay first though)
+* Fixed horizontal layout resize handle placement
+* Fixed path's default interpolations to hermite
+
+## Keyframe editor
+
+* Added possibility to select multiple keyframe columns with `Shift + Alt + LMB`
+* Added `Ctrl + ,` and `Ctrl + .` to select all keyframes from the left or the right of the mouse cursor (respectively)
+* Fixed editing forced duration not applying the value to all keyframes
+
+## Miscellaneous
+
+* Added speed label appear in model block panel
+* Added `base_pre` and `base_post` to procedural animators
+* Added `Shift + P` keybind to open texture picker
+* Added **Edit** context menu item to edit form in form picker
+* Added color picker to extruded form
+* Added **Open morphing panel** global keybind `B`
+* Changed player models to have culling disabled by default
+* Changed save texture textbox cursor to select the filename
+* Improved item stack editor
+* Fixed `audio/` folder isn't created by default
+* Fixed possibility to roll the camera in model block panel
+* Fixed open model folder context menu item isn't available everywhere
+* Fixed TNT not triggering
+* Fixed some particles not rendering with shaders
+* Fixed in-world audio kept playing after stopping recording/playing scene
+* Fixed rendering with `F4`: gray screen due to `1366x768`, solid color with shaders and unplayable file with even screen resolution
+
 # `1.0-ea6`
 
 Hotfix update for some important bug fixes. 
