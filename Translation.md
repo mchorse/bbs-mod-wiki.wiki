@@ -7,9 +7,13 @@ Welcome to translation page! We have following languages already translated:
 |English `en_us`|McHorse|
 |Deutsch `de_de`|CheesyKirah|
 |Spanish `es_es`|El_Redstoniano|
+|French `fr_fr`|Caméléon Gamer, Nioum|
 |Greek `el_gr`|Ninja2die|
-|Russian `ru_ru`|Kirkus, McHorse|
 |Portuguese Brazil `pt_br`|Cristian (Little.Froggy)|
+|Portuguese Portugal `pt_pt`|Cristian (Little.Froggy)|
+|Russian `ru_ru`|Kirkus, McHorse|
+|Thai `th_th`|Sam Su\~☕ (แซมซู\~)|
+|Turkish `tr_tr`|Rüyaperest|
 |Ukrainian `uk_ua`|Kirkus|
 
 ## Translation guide
