@@ -1,5 +1,44 @@
 This page documents changes between BBS mod versions.
 
+# 1.0.2
+
+Another bug fix update. There are a couple of neat features like keyframeable user particle variables, picking adjacent/parent limbs, and French, Portuguese (Portugal) and Thai translations.
+
+* Added French (`fr_fr`) by Caméléon Gamer and Nioum
+* Added Portuguese (Portugal) (`pt_pt`) by Cristian (Little.Froggy)
+* Added Thai (`th_th`) by Sam Su\~ (แซมซู\~)
+* Added teleport player to camera context item option under Teleport player option
+* Added keyframable user particle variables (`variable.emitter_user_1` - `variable.emitter_user_6`)
+* Added position particle variables `variable.particle_x`, `variable.particle_y`, and `variable.particle_z`
+* Added alternative jump animation (`jump_alt`)
+* Added next variables (`${next_x}`, `${next_y}`, `${next_z}`) to command action clip in BBS mod's settings
+* Added damage control toggle in BBS mod's settings
+* Added **Freeze when paused** option under play/pause button
+* Added button to resize texture in texture editor
+* Added ability to pick adjacent and parents bones with `Alt + LMB` and `Shift + LMB`
+* Added onion skin saving
+* Added ability to `Ctrl + LMB` in audio color code editor to quickly create colored sections
+* Added **Freeze models** option in BBS mod's settings
+* Added transform hotkeys (GSR) for transform editing in other places
+* Added UI scale option to forms
+* Changed billboard and extruded form preview in UI
+* Fixed crash with onion skin group with no replay
+* Fixed crash when reloading audio
+* Fixed `query.limb_swing` and `query.limb_swing_amount` variables
+* Fixed free camera not having sound
+* Fixed particle bug with paused keyframes
+* Fixed replay names aren't being used in anchor, orbit and look panels
+* Fixed axes are too big in model block editor
+* Fixed `F9` not possible to toggle in model block form editor
+* Fixed audio editor saving color codes not updating the waveform
+* Fixed path points cancel scrolling
+* Fixed Pick/Edit buttons state in replay list upon initial creation
+* Fixed crash when texture is null in texture picker
+* Fixed `Ctrl + LMB` body part bone crashes when no form selected
+* Fixed adding keyframe clip from player recording
+* Fixed zoom when too zoomed in zoom out slowly
+* Remove clamping from envelope keyframes
+
 # 1.0.1
 
 Hot fix update with Onion skin, lots of tweaks and bug fixes.
@@ -31,12 +70,15 @@ Hot fix update with Onion skin, lots of tweaks and bug fixes.
 
 ## Miscellaneous
 
+* Added Spanish (`es_es`) translation by El_Redstoniano
 * Added speed label appear in model block panel
 * Added `base_pre` and `base_post` to procedural animators
 * Added `Shift + P` keybind to open texture picker
 * Added **Edit** context menu item to edit form in form picker
 * Added color picker to extruded form
 * Added **Open morphing panel** global keybind `B`
+* Added `Ctrl + LMB` a limb in form editor changes the body part
+* Added auto chunk refresh when toggling Global toggle for a model block
 * Changed player models to have culling disabled by default
 * Changed save texture textbox cursor to select the filename
 * Improved item stack editor
@@ -47,6 +89,11 @@ Hot fix update with Onion skin, lots of tweaks and bug fixes.
 * Fixed some particles not rendering with shaders
 * Fixed in-world audio kept playing after stopping recording/playing scene
 * Fixed rendering with `F4`: gray screen due to `1366x768`, solid color with shaders and unplayable file with even screen resolution
+* Fixed Tutorials button link not working
+* Fixed when textbox placeholder text is too long not fitting
+* Fixed crash with action clips when there are no item keyframes
+* Fixed double rendering in model block
+* Fixed constant interpolation not working with the last keyframe
 
 # `1.0-ea6`
 
