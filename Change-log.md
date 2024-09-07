@@ -21,7 +21,12 @@ Another bug fix update. There are a couple of neat features like keyframeable us
 * Added **Freeze models** option in BBS mod's settings
 * Added transform hotkeys (GSR) for transform editing in other places
 * Added UI scale option to forms
+* Added support for transparency in subtitle clip
+* Added headwear as a separate group for models
+* Added Select by same value (`L`) hot key in keyframe editor
 * Changed billboard and extruded form preview in UI
+* Changed picking a texture in texture keyframes changes texture to all selected instead of to just the currently selected
+* Changed fix trackpad in pose editor to have increment of 1.0 in order to quickly toggle the state
 * Fixed crash with onion skin group with no replay
 * Fixed crash when reloading audio
 * Fixed `query.limb_swing` and `query.limb_swing_amount` variables
@@ -37,6 +42,18 @@ Another bug fix update. There are a couple of neat features like keyframeable us
 * Fixed `Ctrl + LMB` body part bone crashes when no form selected
 * Fixed adding keyframe clip from player recording
 * Fixed zoom when too zoomed in zoom out slowly
+* Fixed crash with duplicate film
+* Fixed **Pick | Edit** buttons' status in model block editor
+* Fixed overlay panels can be dragged out of the screen
+* Fixed different byte rate audio exporting incorrectly with Render audio clips
+* Fixed crash with GSR when editing transform
+* Fixed text rendering issues when item or block form get rendered in UI
+* Fixed vertical scroll is limited to 20 layers in clips timeline
+* Fixed can't rotate camera if clicking at the model block's hitbox
+* Fixed name list when Alt + LMB picking multiple actors
+* Fixed rendering bug that tore models, items and blocks in all directions 
+* Fixed crash with undo/redo due to incorrectly handling current replay
+* Fixed tick field in a keyframe panel
 * Remove clamping from envelope keyframes
 
 # 1.0.1
