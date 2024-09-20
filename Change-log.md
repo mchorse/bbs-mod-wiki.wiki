@@ -1,5 +1,51 @@
 This page documents changes between BBS mod versions.
 
+# 1.0.3
+
+Neat update that features bug and crash fixes as well as new features like ...
+
+## Forms
+
+* Added **Mob** form, which allows you to use entities added by Minecraft or mods (not **100%** of them get rendered correctly or animated)
+* Added formatting codes support with `[` to user form category titles
+* Added ability to modify user form categories' forms directly (without copying) only in morphing panel
+* Added saving of form categories visibility (toggling visibility will persist after shutting down Minecraft)
+
+## Editors
+
+* Added `,` and `.` hot keys to clip editor to set fade in and fade out for clips, respectively
+* Added `V` hot key to keyframe editor to scale keyframes horizontally
+* Added icons to form properties when right clicking on a replay in film editor
+* Added local/global translation to transform editor
+
+## Miscellaneous
+
+* Added bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper)
+* Added **Curve** clip, which at the moment can only animate sun angle, every unit in keyframe editor is `1000` of units of whatever `/time set <...>` operates in
+* Added `Ctrl + F` hot key to texture picker, which opens a panel with all texture paths found in assets
+* Added `/bbs morph_entity` command which morphs the player into the mob they are looking at
+* Added an icon button to morph into a mob form the player currently looking at
+* Added a warning for Optifabric users to not expect BBS mod to work with Optifine
+* Added axes preview to film editor when editing pose or transform keyframes
+* Added icons to all transform editor
+* Added shading option to billboard form
+* Added billboard (look at camera) option to label form
+* Added model settings to ElevenLabs
+* Added `F8` hot key in model block panel's form editor to toggle between in-world and in UI form rendering
+* Added undo/redo history panel to film editor
+* Changed how `paused` particle form keyframe works (before: right keyframe's value first, now: left keyframe's value first)
+* Changed axes to display like in Blockbuster mod (in local mode they rotate with the origin, but without they don't get rotated, so you could see which fields you have to drag to move the bone)
+* Fixed **Enabled** option not being respected by action editor
+* Fixed morphing panel not respecting BBS mod's background settings
+* Fixed `Escape` key closes menu when editing a form in the morphing panel
+* Fixed player's form reset in multiplayer
+* Fixed camera movement when picking a form in model block panel
+* Fixed steady particle rate not working with accumulative model
+* Fixed forced duration isn't previewed in the graph editor
+* Fixed onion skin being displayed at current tick
+* Fixed lighting issue with item form in the picker during night
+* Fixed scene still playing in the world when entering film editor
+
 # 1.0.2
 
 Another bug fix update. There are a couple of neat features like keyframeable user particle variables, picking adjacent/parent limbs, and French, Portuguese (Portugal) and Thai translations.
