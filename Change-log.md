@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # 1.0.3
 
-Neat update that features bug and crash fixes as well as new features like ...
+Neat update that features bug and crash fixes as well as new features like mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor and more!
 
 ## Forms
 
