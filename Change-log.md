@@ -11,6 +11,7 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Fixed lighting issue with item form in the picker during night
 * Added shading option to billboard form
 * Added billboard (look at camera) option to label form
+* Added context menu options to move body part up and down in its body part list
 
 ## Editors
 
