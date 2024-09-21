@@ -4,6 +4,9 @@ This page documents changes between BBS mod versions.
 
 Neat update that features bug and crash fixes as well as new features like mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor and more!
 
+* Added Indonesian 🇮🇩 by Nikashi
+* Added Vietnamese 🇻🇳 by Diobede
+
 ## Forms
 
 * Added bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper)
@@ -42,6 +45,7 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added `Ctrl + F` hot key to texture picker, which opens a panel with all texture paths found in assets
 * Added a warning for Optifabric users to not expect BBS mod to work with Optifine
 * Added model settings to ElevenLabs
+* Added `/bbs on_head` command to copy main item's stack to head
 * Changed how `paused` particle form keyframe works (before: right keyframe's value first, now: left keyframe's value first)
 * Fixed **Enabled** option not being respected by action editor
 * Fixed morphing panel not respecting BBS mod's background settings
