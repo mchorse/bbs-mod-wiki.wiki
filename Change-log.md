@@ -26,9 +26,14 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added undo/redo history panel to film editor
 * Added icons to all transform editor
 * Added `F8` hot key in model block panel's form editor to toggle between in-world and in UI form rendering
+* Added copy/paste context menu items in film editor's replays list
+* Added **Looping** option to replay to specify the looping region (you still need to adjust the length of the scene for film to work indefinitely)
 * Changed axes to display like in Blockbuster mod (in local mode they rotate with the origin, but without they don't get rotated, so you could see which fields you have to drag to move the bone)
+* Changed Alt + R (reload actions) to also reload replays state
 * Fixed forced duration isn't previewed in the graph editor
 * Fixed onion skin being displayed at current tick
+* Fixed interpolations not updating for all selected keyframes when editing numeric arguments (4 number fields)
+* Fixed free camera mode not allowing changing the camera speed with mouse wheel
 
 ## Morphing
 
@@ -38,6 +43,7 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added `/bbs morph_entity` command which morphs the player into the mob they are looking at
 * Added an icon button to morph into a mob form the player currently looking at
 * Fixed player's form reset in multiplayer
+* Fixed morphed players constantly walking in multiplayer
 
 ## Miscellaneous
 
@@ -46,6 +52,11 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added a warning for Optifabric users to not expect BBS mod to work with Optifine
 * Added model settings to ElevenLabs
 * Added `/bbs on_head` command to copy main item's stack to head
+* Added URL texture support (in the texture picker, you can insert URL where `assets:...` is, it's also better in comparison to Blockbuster's as it has a fix for downloading **Imgur** images, and it now stores cache of all URLs in `config/bbs/url_cache/`)
+* Added a warning when camera is needed for specific features (like before recording a video)
+* Added button in texture manager's list to extract frames from a texture atlas
+* Added NBT field to entity selectors
+* Added `Y` global keybind to teleport player to current replay at the current tick
 * Changed how `paused` particle form keyframe works (before: right keyframe's value first, now: left keyframe's value first)
 * Fixed **Enabled** option not being respected by action editor
 * Fixed morphing panel not respecting BBS mod's background settings
@@ -53,6 +64,8 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Fixed camera movement when picking a form in model block panel
 * Fixed steady particle rate not working with accumulative model
 * Fixed scene still playing in the world when entering film editor
+* Fixed random crash within film editor (due to `ConcurrentModificationException`)
+* Removed circular interpolation (last icon) because it was broken and unused
 
 # 1.0.2
 
