@@ -4,6 +4,8 @@ This page documents changes between BBS mod versions.
 
 Neat update that features bug and crash fixes as well as new features like mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor and more!
 
+**Important**: this update isn't released to public yet. It's in early access, and can be only accessed by [Patreon](https://patreon.com/McHorse/) and [Boosty](https://boosty.to/mchorse) subscribers in [BBS mod Discord server](https://discord.gg/NpNvNtyrrH)'s #sp-dev-builds. You need a role to access that channel, so make sure to connect your Discord account on Patreon/Boosty.
+
 * Added Indonesian 🇮🇩 by Nikashi
 * Added Vietnamese 🇻🇳 by Diobede
 
@@ -11,10 +13,10 @@ Neat update that features bug and crash fixes as well as new features like mob f
 
 * Added bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper)
 * Added **Mob** form, which allows you to use entities added by Minecraft or mods (not **100%** of them get rendered correctly or animated)
-* Fixed lighting issue with item form in the picker during night
 * Added shading option to billboard form
 * Added billboard (look at camera) option to label form
 * Added context menu options to move body part up and down in its body part list
+* Fixed lighting issue with item form in the picker during night
 
 ## Editors
 
