@@ -11,6 +11,6 @@ I don't have any plans to have compatibilities with other mods. If other mod cra
 * **OptiFabric**. Bone picker mechanism gets sabotaged for some reason when OptiFabric is installed.
 * **Blur+**. Messes up preview in the film editor.
 * **Dynamic FPS**. Flickers screen when Minecraft is out of focus.
-* **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless.
+* **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless. It also messes up with **Record Current Replay** keybind.
 * **ImmediatelyFast**. When a model block placed in an inventory, that model block breaks item rendering in inventory.
 * **ResolutionControl+**. When resolution is changed, mobs will be shifted in a weird way in film editor's preview.
