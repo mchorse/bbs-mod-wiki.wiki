@@ -72,6 +72,67 @@ Following variables can be used within Blockbench's animations:
 
 This is WIP page. Important note: the joystick variables are legacy names for variables controlled by game controller. Nowadays, these variables are solely as extra variables for animation from film editor.
 
+## `config.json`
+
+In the model's folder, you can create a file named `config.json` that allows you to setup extra options for the model. Following options exist:
+
+|Name|Description|
+|-|-|
+|`procedural` (boolean)|Enables procedural animation mode for the model. See below for more information!|
+|`culling` (boolean)|Toggles backface culling for the model, by default it's **enabled**.|
+|`pose_group` (string)|Allows you to specify pose group for the model. If you have multiple models that share the same group structure, you can reuse saved poses by specifying the pose group for a single model. See below for more information.|
+|`items_main` (array of strings)|Allows you to specify group(s) where the main slot item will be rendered. See below for more information.|
+|`items_off` (array of strings)|Allows you to specify group(s) where the offhand slot item will be rendered. See below for more information.|
+|`ui_scale` (float)|Specifies the scale factor when rendered in UI.|
+|`scale` (array of 3 floats)|Specifies the default scale factors (XYZ).|
+|`sneaking_pose` (object)|Specifies the pose that will be applied to the model when sneaking when `procedural` mode is enabled. See below for more information.|
+
+### `procedural`
+
+When `procedural` is enabled, the model will be animated using hardcoded animation that looks like Minecraft models. At the moment, the limbs are hardcoded, following groups have animations:
+
+|Name|Description|
+|-|-|
+|`anchor`|Animates rotation when player is in water, elytra flying or using riptide. It should be vertically in the center of the model.|
+|`head`|Animates the direction in which head is looking. If it's oriented in a non standard position, the head won't be automatically oriented where the look is. It just uses head yaw and pitch of the entity.|
+|`left_arm`|Animates left arm: the swing during walking and a little offset when entity holds an item in that arm.|
+|`right_arm`|Animates right arm: the swing during walking and a little offset when entity holds an item in that arm.|
+|`left_leg`|Animates left leg swing during walking.|
+|`right_leg`|Animates right leg swing during walking.|
+
+There is special case for attack (swiping) animation to work. For swiping animation to work, you have to have `torso`, `left_arm` and `right_arm` groups present. Then the swiping animation will be properly displayed.
+
+Finally, `"sneaking_pose"` is applied to procedural animation when an entity is crouching (sneaking). You can setup a pose for sneaking animation in model block, right click on the limbs/bones list, and copy the pose. Then you can paste into `"sneaking_pose"` that JSON, and it should apply correctly.
+
+### `pose_group`
+
+In BBS mod, when you right click on the list of limbs, you'll see poses context menu where you can copy, paste, reset, save or pick a saved pose.
+
+Let's say we have four models `player_steve`, `player_fred`, `player_alex`, `player_claire` that have the same bone structure.
+
+For every other model than `player_steve`, you can specify `player_steve` as a pose group:
+
+```json
+{
+    "pose_group": "player_steve"
+}
+```
+
+Then all of these models will share same poses.
+
+### `items_main` and `items_off`
+
+With those `items_main` and `items_off`, you can specify in which limbs main and off hand items will be rendered.
+
+Imagine your model is a chicken, and at the tips of the wing bones, you have `left_wing_item` and `right_wing_item`.
+
+```json
+{
+    "items_main": ["right_wing_item"],
+    "items_off": ["left_wing_item"]
+}
+```
+
 ## Packing models into the mod
 
 With BBS mod, it's possible to pack models and textures into the mod, so that you could much more easily share them with your friends, players or workers. It's really simple! 
