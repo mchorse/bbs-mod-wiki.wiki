@@ -9,9 +9,28 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added Indonesian 🇮🇩 by Nikashi
 * Added Vietnamese 🇻🇳 by Diobede
 
-## Forms
+## Audio
+
+* Changed audio color code editor to its own panel
+* Fixed audio waveform rendering incorrectly when it's too long (pixel-wise)
+* Fixed audio editor cursor not moving before playback
+* Fixed NPE crash in audio editor when no audio sound
+
+## Commands
+
+* Added `/bbs cheats` command
+* Added `/bbs config set` command
+* Added `/bbs on_head` command to copy main item's stack to head
+
+## Models
 
 * Added bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper)
+* Added `player/eyes` and `player/eyes_1px` to BBS mod
+* Fixed error loading model when there is no `.geo.json` file
+* Fixed `poses.json` not working with hardcoded models
+
+## Forms
+
 * Added **Mob** form, which allows you to use entities added by Minecraft or mods (not **100%** of them get rendered correctly or animated)
 * Added shading option to billboard form
 * Added billboard (look at camera) option to label form
@@ -19,48 +38,64 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added model form state triggers that allow you to trigger single animations or change specific properties by pressing key
 * Added context menu option to generate `/bbs morph` command
 * Added color and lighting to pose transformations
-* Added `player/eyes` and `player/eyes_1px` to BBS mod
 * Added color property to block and item forms
+* Added context menu option to share forms between players
 * Fixed lighting issue with item form in the picker during night
-* Fixed billboard forms appearing opaque
+* Fixed billboard forms appearing opaque (no transparency)
 * Fixed body part management incorrectly handling empty or exact same body parts
 * Fixed items and block forms onion skin not being applied
-* Fixed Z-fighting for bended models
-* Fixed `poses.json` not working with hardcoded models
 
-## Editors
+## Camera
+
+* Added **Curve** clip, which at the moment can only animate sun angle, every unit in keyframe editor is `1000` of units of whatever `/time set <...>` operates in
+* Added the icon of which camera mode is currently activated in the preview
+* Added a warning when camera is needed for specific features (like before recording a video)
+* Added `E` keybind to quickly open keyframe editor in clips (remapper, keyframe)
+* Added clip snapping
+* Changed orbit camera to allow arbitrary WASD movement
+* Changed behavior when pasting or creating clips to fit empty space instead of overlapping them
+* Fixed free camera mode not allowing changing the camera speed with mouse wheel
+* Fixed exiting model block locking camera
+* Fixed accidental camera clip editing when picking another clip
+* Fixed toggling flight mode during playback makes camera twitch
+* Fixed camera movement when picking a form in model block panel
+* Fixed scene's camera still playing after exiting the world
+* Fixed **Enabled** option not being respected by action editor
+* Fixed keyframe clip offsetting when editing during pause
+* Fixed clip handle dragging not colliding with other clips
+* Fixed pasting clips crashing for wrong type of clip editor
+* Fixed translate clip's components not being filled in
+* Removed circular interpolation (last icon) because it was broken and unused
+
+## Keyframes
 
 * Added `,` and `.` hot keys to clip editor to set fade in and fade out for clips, respectively
 * Added `V` hot key to keyframe editor to scale keyframes horizontally
+* Added clip position preview to keyframe editor
+* Fixed interpolations not updating for all selected keyframes when editing numeric arguments (4 number fields)
+* Fixed forced duration isn't previewed in the graph editor
+* Fixed forced duration being negative
+
+## Film editor
+
 * Added icons to form properties when right clicking on a replay in film editor
-* Added local/global translation to transform editor
 * Added axes preview to film editor when editing pose or transform keyframes
-* Added undo/redo history panel to film editor
-* Added icons to all transform editor
-* Added `F8` hot key in model block panel's form editor to toggle between in-world and in UI form rendering
 * Added copy/paste context menu items in film editor's replays list
 * Added **Looping** option to replay to specify the looping region (you still need to adjust the length of the scene for film to work indefinitely)
-* Added the icon of which camera mode is currently activated in the preview
-* Added key to teleport player to model block
-* Added `F8` key to toggle XYZ axes
-* Added `E` keybind to quickly open keyframe editor in clips (remapper, keyframe)
-* Added an option to toggle replay reset upon video recording
-* Added clip position preview to keyframe editor
-* Added clip snapping
+* Added name tags to replays
+* Added an option to toggle replay reset upon video recording (right click Record video button)
 * Added player morphing when recording outside
-* Added context menu option to share forms between players
-* Changed axes to display like in Blockbuster mod (in local mode they rotate with the origin, but without they don't get rotated, so you could see which fields you have to drag to move the bone)
 * Changed Alt + R (reload actions) to also reload replays state
-* Changed audio color code editor to its own panel
-* Changed orbit camera to allow arbitrary WASD movement
-* Fixed forced duration isn't previewed in the graph editor
+* Fixed random crash within film editor (due to `ConcurrentModificationException`)
+
+## Editors
+
+* Added `F7` hot key in model block panel's form editor to toggle between in-world and in UI form rendering
+* Added key to teleport player to model block
+* Added teleporting back to original position
+* Changed axes to display like in Blockbuster mod (in local mode they rotate with the origin, but without they don't get rotated, so you could see which fields you have to drag to move the bone)
 * Fixed onion skin being displayed at current tick
-* Fixed interpolations not updating for all selected keyframes when editing numeric arguments (4 number fields)
-* Fixed free camera mode not allowing changing the camera speed with mouse wheel
-* Fixed translate clip's components not being filled in
-* Fixed pasting clips crashing for wrong type of clip editor
-* Fixed clip handle dragging not colliding with other clips
-* Fixed exiting model block locking camera
+* Fixed `Ctrl + G` not working overshadowed by transform's `G`
 
 ## Morphing
 
@@ -71,6 +106,8 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added an icon button to morph into a mob form the player currently looking at
 * Fixed player's form reset in multiplayer
 * Fixed morphed players constantly walking in multiplayer
+* Fixed morphing panel not respecting BBS mod's background settings
+* Fixed `Escape` key closes menu when editing a form in the morphing panel
 
 ## Server-client assets sync
 
@@ -79,54 +116,39 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added `/bbs server assets` and `/bbs server asset_manager <player>`
 * Added watch dog on the client which would send the assets to the server when the player is an asset manager
 
-## Miscellaneous
+## Undo/redo
 
-* Added **Curve** clip, which at the moment can only animate sun angle, every unit in keyframe editor is `1000` of units of whatever `/time set <...>` operates in
+* Added undo/redo history panel to film editor
+* Changed film editor undo capacity to `100`
+* Fixed crash with undo/redo with films whose name has `.`
+* Fixed extra undo when grabbing
+
+## UI tweaks
+
+* Added highlight when onion skin is enabled
 * Added `Ctrl + F` hot key to texture picker, which opens a panel with all texture paths found in assets
 * Added a warning for Optifabric users to not expect BBS mod to work with Optifine
-* Added model settings to ElevenLabs
-* Added `/bbs on_head` command to copy main item's stack to head
+* Added context menu item to paste player's item in the main slot to item stack editor
+* Added local/global translation to transform editor
+* Added `F8` key to toggle XYZ axes
+* Added icons to all transform editor
+* Fixed scrolling jumping in some cases when filling data
+* Fixed camera speed with 60+ FPS
+
+## Miscellaneous
+
 * Added URL texture support (in the texture picker, you can insert URL where `assets:...` is, it's also better in comparison to Blockbuster's as it has a fix for downloading **Imgur** images, and it now stores cache of all URLs in `config/bbs/url_cache/`)
-* Added a warning when camera is needed for specific features (like before recording a video)
+* Added model settings to ElevenLabs
 * Added button in texture manager's list to extract frames from a texture atlas
 * Added NBT field to entity selectors
 * Added `Y` global keybind to teleport player to current replay at the current tick
-* Added `/bbs config set` command
-* Added teleporting back to original position
-* Added `/bbs cheats` command
-* Added name tags to replays
-* Added context menu item to paste player's item in the main slot to item stack editor
 * Added option to add attack clip on swipe action
-* Added highlight when onion skin is enabled
 * Changed how `paused` particle form keyframe works (before: right keyframe's value first, now: left keyframe's value first)
-* Changed behavior when pasting or creating clips to fit empty space instead of overlapping them
-* Changed film editor undo capacity to `100`
-* Fixed **Enabled** option not being respected by action editor
-* Fixed morphing panel not respecting BBS mod's background settings
-* Fixed `Escape` key closes menu when editing a form in the morphing panel
-* Fixed camera movement when picking a form in model block panel
 * Fixed steady particle rate not working with accumulative model
 * Fixed scene still playing in the world when entering film editor
-* Fixed random crash within film editor (due to `ConcurrentModificationException`)
-* Fixed error loading model when there is no `.geo.json` file
 * Fixed colorful name tags not working with entity selector
-* Fixed scene's camera still playing after exiting the world
 * Fixed play and record film keybinds not working when films panel isn't opened
-* Fixed keyframe clip offsetting when editing during pause
-* Fixed forced duration being negative
-* Fixed crash with undo/redo with films whose name has `.`
-* Fixed axes display inverted mode in film editor
-* Fixed audio waveform rendering incorrectly when it's too long (pixel-wise)
-* Fixed audio editor cursor not moving before playback
 * Fixed missing error texture when `error.png` can't be loaded
-* Fixed `Ctrl + G` not working
-* Fixed camera speed with 60+ FPS
-* Fixed NPE crash in audio editor when no audio sound
-* Fixed toggling flight mode during playback makes camera twitch
-* Fixed accidental camera clip editing when picking another clip
-* Fixed scrolling jumping in some cases when filling data
-* Fixed extra undo when grabbing
-* Removed circular interpolation (last icon) because it was broken and unused
 
 # 1.0.2
 
