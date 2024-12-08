@@ -18,6 +18,8 @@ Neat update that features bug and crash fixes as well as new features like basic
 
 ## OBJ models
 
+Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58JYppO2g). 💖
+
 * Added basic OBJ model support
 * Added shape keys to OBJ models
 * Added `shape_keys` keyframe track to model form
@@ -127,6 +129,12 @@ Neat update that features bug and crash fixes as well as new features like basic
 * Fixed `Escape` key closes menu when editing a form in the morphing panel
 
 ## Server-client assets sync
+
+Commissioned by [Checkpoint](https://www.youtube.com/channel/UCm99c6g9MKBL4lNTlWrjyFQ). 💖
+
+To enable it on the server, execute `/bbs config tweaks.server_id "your_server_id"`, and then upload to server's `config/bbs/assets/`. These files will be sent to `config/bbs/server/your_server_id/` to every client. 
+
+You can additionally pick one person to be able to change files on the server by executing `/bbs server asset_manager <player_username>`, and this person can press F6 > Models in dashboard, update files and the files will be updated.
 
 * Added a system to synchronize assets (models, audio, particles, textures) from server to client
 * Added `/bbs server assets` and `/bbs server asset_manager <player>`
