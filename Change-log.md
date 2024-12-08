@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # 1.0.3
 
-Neat update that features bug and crash fixes as well as new features like mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor and more!
+Neat update that features bug and crash fixes as well as new features like basic OBJ and shape keys, server-client assets synchronization, mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor, keyframe tools and much more!
 
 **Important**: this update isn't released to public yet. It's in early access, and can be only accessed by [Patreon](https://patreon.com/McHorse/) and [Boosty](https://boosty.to/mchorse) subscribers in [BBS mod Discord server](https://discord.gg/NpNvNtyrrH)'s #sp-dev-builds. You need a role to access that channel, so make sure to connect your Discord account on Patreon/Boosty.
 
@@ -15,6 +15,12 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Fixed audio waveform rendering incorrectly when it's too long (pixel-wise)
 * Fixed audio editor cursor not moving before playback
 * Fixed NPE crash in audio editor when no audio sound
+
+## OBJ models
+
+* Added basic OBJ model support
+* Added shape keys to OBJ models
+* Added `shape_keys` keyframe track to model form
 
 ## Commands
 
@@ -47,12 +53,14 @@ Neat update that features bug and crash fixes as well as new features like mob f
 
 ## Camera
 
+* Added **Tracker** clip, by Chryfi, which allows attaching camera to replay's form body parts
 * Added **Curve** clip, which at the moment can only animate sun angle, every unit in keyframe editor is `1000` of units of whatever `/time set <...>` operates in
 * Added the icon of which camera mode is currently activated in the preview
 * Added a warning when camera is needed for specific features (like before recording a video)
 * Added `E` keybind to quickly open keyframe editor in clips (remapper, keyframe)
 * Added clip snapping
-* Changed orbit camera to allow arbitrary WASD movement
+* Added **Snap to ticks** option to allow clip snapping to snap to tick markers
+* Changed orbit camera to allow arbitrary WASD movement, holding Z allows you to orbit around the center point
 * Changed behavior when pasting or creating clips to fit empty space instead of overlapping them
 * Fixed free camera mode not allowing changing the camera speed with mouse wheel
 * Fixed exiting model block locking camera
@@ -65,16 +73,23 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Fixed clip handle dragging not colliding with other clips
 * Fixed pasting clips crashing for wrong type of clip editor
 * Fixed translate clip's components not being filled in
+* Fixed model block panel not resetting model block that was removed
 * Removed circular interpolation (last icon) because it was broken and unused
 
 ## Keyframes
 
 * Added `,` and `.` hot keys to clip editor to set fade in and fade out for clips, respectively
 * Added `V` hot key to keyframe editor to scale keyframes horizontally
+* Added `B` hot key to keyframe editor to stack (duplicate) keyframes horizontally
 * Added clip position preview to keyframe editor
+* Added option to convert Blockbench animation to pose keyframes
+* Added `[` and `]` hot keys to select/jump to left and right keyframes
+* Change pose and transform editors to apply to all keyframes relatively
+* Changed viewport to stay the same when changing a replay
 * Fixed interpolations not updating for all selected keyframes when editing numeric arguments (4 number fields)
 * Fixed forced duration isn't previewed in the graph editor
 * Fixed forced duration being negative
+* Fixed keyframe scroll to doesn't get calculated correctly when jumping to selected keyframe
 
 ## Film editor
 
@@ -85,6 +100,8 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added name tags to replays
 * Added an option to toggle replay reset upon video recording (right click Record video button)
 * Added player morphing when recording outside
+* Added when right clicking in replay editor with held Shift, picking Move replay to... option will position replay in the center of the block
+* Added **Axes scale** option
 * Changed Alt + R (reload actions) to also reload replays state
 * Fixed random crash within film editor (due to `ConcurrentModificationException`)
 
@@ -111,10 +128,10 @@ Neat update that features bug and crash fixes as well as new features like mob f
 
 ## Server-client assets sync
 
-* Added **Unlimited packet size** option (previously known as Max packet size)
 * Added a system to synchronize assets (models, audio, particles, textures) from server to client
 * Added `/bbs server assets` and `/bbs server asset_manager <player>`
 * Added watch dog on the client which would send the assets to the server when the player is an asset manager
+* Fixed error with packet size (aka `36787` error) by splitting big packets into smaller chunks
 
 ## Undo/redo
 
@@ -134,6 +151,7 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added icons to all transform editor
 * Fixed scrolling jumping in some cases when filling data
 * Fixed camera speed with 60+ FPS
+* Fixed scrollbars being too slow at low FPS
 
 ## Miscellaneous
 
@@ -143,13 +161,14 @@ Neat update that features bug and crash fixes as well as new features like mob f
 * Added NBT field to entity selectors
 * Added `Y` global keybind to teleport player to current replay at the current tick
 * Added option to add attack clip on swipe action
+* Added `.flac` and `.aiff` audio file importers
 * Changed how `paused` particle form keyframe works (before: right keyframe's value first, now: left keyframe's value first)
 * Fixed steady particle rate not working with accumulative model
 * Fixed scene still playing in the world when entering film editor
 * Fixed colorful name tags not working with entity selector
 * Fixed play and record film keybinds not working when films panel isn't opened
 * Fixed missing error texture when `error.png` can't be loaded
-
+* Fixed actions configuration looping option
 # 1.0.2
 
 Another bug fix update. There are a couple of neat features like keyframeable user particle variables, picking adjacent/parent limbs, and French, Portuguese (Portugal) and Thai translations.
