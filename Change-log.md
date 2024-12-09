@@ -8,6 +8,7 @@ Neat update that features bug and crash fixes as well as new features like basic
 
 * Added Indonesian 🇮🇩 by Nikashi
 * Added Vietnamese 🇻🇳 by Diobede
+* Added Polish 🇵🇱 by Legoego19
 
 ## Audio
 
