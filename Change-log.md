@@ -60,6 +60,7 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 * Added the icon of which camera mode is currently activated in the preview
 * Added a warning when camera is needed for specific features (like before recording a video)
 * Added `E` keybind to quickly open keyframe editor in clips (remapper, keyframe)
+* Added `,` and `.` hot keys to clip editor to set fade in and fade out for clips, respectively
 * Added clip snapping
 * Added **Snap to ticks** option to allow clip snapping to snap to tick markers
 * Changed orbit camera to allow arbitrary WASD movement, holding Z allows you to orbit around the center point
@@ -80,7 +81,6 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 
 ## Keyframes
 
-* Added `,` and `.` hot keys to clip editor to set fade in and fade out for clips, respectively
 * Added `V` hot key to keyframe editor to scale keyframes horizontally
 * Added `B` hot key to keyframe editor to stack (duplicate) keyframes horizontally
 * Added clip position preview to keyframe editor
@@ -92,6 +92,7 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 * Fixed forced duration isn't previewed in the graph editor
 * Fixed forced duration being negative
 * Fixed keyframe scroll to doesn't get calculated correctly when jumping to selected keyframe
+* Fixed tick field bugging after pressing increment buttons a couple of times
 
 ## Film editor
 
