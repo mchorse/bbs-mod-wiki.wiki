@@ -1,6 +1,6 @@
 This page documents changes between BBS mod versions.
 
-# 1.0.3
+# 1.1
 
 Neat update that features bug and crash fixes as well as new features like basic OBJ and shape keys, server-client assets synchronization, mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor, keyframe tools and much more!
 
