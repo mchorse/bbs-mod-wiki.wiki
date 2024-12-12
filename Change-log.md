@@ -79,6 +79,7 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 * Fixed translate clip's components not being filled in
 * Fixed model block panel not resetting model block that was removed
 * Removed circular interpolation (last icon) because it was broken and unused
+* Fixed FOV sliding for a frame when there is a sudden FOV change on `1.20.1`
 
 ## Keyframes
 
