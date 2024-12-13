@@ -88,6 +88,7 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 * Added clip position preview to keyframe editor
 * Added option to convert Blockbench animation to pose keyframes
 * Added `[` and `]` hot keys to select/jump to left and right keyframes
+* Added back Bezier interpolation for numeric keyframes
 * Change pose and transform editors to apply to all keyframes relatively
 * Changed viewport to stay the same when changing a replay
 * Fixed interpolations not updating for all selected keyframes when editing numeric arguments (4 number fields)
