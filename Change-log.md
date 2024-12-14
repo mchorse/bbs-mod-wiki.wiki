@@ -4,8 +4,6 @@ This page documents changes between BBS mod versions.
 
 Neat update that features bug and crash fixes as well as new features like basic OBJ and shape keys, server-client assets synchronization, mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor, keyframe tools and much more!
 
-**Important**: this update isn't released to public yet. It's in early access, and can be only accessed by [Patreon](https://patreon.com/McHorse/) and [Boosty](https://boosty.to/mchorse) subscribers in [BBS mod Discord server](https://discord.gg/NpNvNtyrrH)'s #sp-dev-builds. You need a role to access that channel, so make sure to connect your Discord account on Patreon/Boosty.
-
 * Added Indonesian 🇮🇩 by Nikashi
 * Added Vietnamese 🇻🇳 by Diobede
 * Added Polish 🇵🇱 by Legoego19
