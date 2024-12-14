@@ -181,6 +181,8 @@ You can additionally pick one person to be able to change files on the server by
 * Fixed play and record film keybinds not working when films panel isn't opened
 * Fixed missing error texture when `error.png` can't be loaded
 * Fixed actions configuration looping option
+* Fixed damage control not detecting block changes by `/fill` or other commands
+
 # 1.0.2
 
 Another bug fix update. There are a couple of neat features like keyframeable user particle variables, picking adjacent/parent limbs, and French, Portuguese (Portugal) and Thai translations.
