@@ -110,6 +110,7 @@ Commissioned by [FavreMySabre](https://www.youtube.com/channel/UCE8AXzs4x8VDoC58
 * Added **Axes scale** option
 * Changed Alt + R (reload actions) to also reload replays state
 * Fixed random crash within film editor (due to `ConcurrentModificationException`)
+* Fixed held items interfering with limb/form picking in film editor
 
 ## Editors
 
