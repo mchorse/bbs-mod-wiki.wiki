@@ -1,8 +1,21 @@
 This page contains a HUGE documentation regarding to BBS mod. Hidden features, stuff you should know, time codes to videos, etc. This is basically like a goldmine of information about BBS mod. I hope that you'll find it very useful!
 
+**ProTip™**: use `Ctrl + F` with a keyword to find what you are looking for.
+
 # Forms
 
+**Form** is a thing in BBS mod that lets you change the appearance of something in BBS mod. Forms can be used in model blocks, entity selectors and films in order to change how a model block looks, what forms entities appear as, and what actors as replays you have in the film.
+
 * [Anchor form demonstration](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=11s) — this form doesn't really do anything, besides being a placeholder for other forms to attach to. Due to the nature of forms and body parts, you can use it for your benefit to place a form that has weird pivot point and rotation into an anchor form, adjust the location of the form in the local space of the anchor form, and then you'll get a form that has way more comfortable conditions to work with!
+
+# Model blocks
+
+Model blocks are blocks that lets you place forms in the world as a block. Beside that, they can also be picked up as decorative items.
+
+* [Using model blocks](https://www.youtube.com/watch?v=9GfIJcKeoZI) — this tutorial is fully dedicated to showing how to use model blocks. Here is a breakdown of the tutorial:
+    * [Getting a model block](https://www.youtube.com/watch?v=9GfIJcKeoZI&t=18s) — model block can be found in its own item category in creative inventory.
+    * [Editing a model block](https://www.youtube.com/watch?v=9GfIJcKeoZI&t=30s) — this section shows how to work with model block's menu: you can fly around with the camera, pick model blocks from the list, or clicking them directly in the world, moving them with `Ctrl + G`, and showcase of the **Global** toggle, and what it does.
+    * [Editing model block's item appearance](https://www.youtube.com/watch?v=9GfIJcKeoZI&t=142s) — model block's configuration can also be displayed when it's being held as an item. This section shows the editor that lets you configure transformations for the model block's item. 
 
 # Models
 
@@ -14,8 +27,21 @@ This page contains a HUGE documentation regarding to BBS mod. Hidden features, s
     * [Importing `.vox` (MagicaVoxel) models] — BBS mod also supports `.vox` models, but don't go too crazy with the amount of voxels. BBS mod doesn't have an optimization to render these fast, and due to the way Minecraft rendering works in newer versions, they don't support caching geometry on GPU, making OBJ and MagicaVoxel model rendering slow.
 * [Converting `.geo.json` models into `.bbs.json`](https://youtu.be/dUkak8Tp2o8?t=504) — just for convenience to have models as a single file, you can convert a `.geo.json` model into `.bbs.json` format.
 
+# Keyframes
+
+* [Animated textures keyframes](https://www.youtube.com/watch?v=NuE3Uwy7JDw) - this tutorial shows how to import a GIF with multiple frames, and then using `texture` track property to interpolate between frame numbers that has format `_NUMBER.png` (for example: `pixel_1.png`, `pixel_2.png`, etc.) between two keyframes. So given there are `10` frames as a sequence of PNGs like `house_1.png` through `house_10.png`, you can pick left keyframe as `house_1.png` and the right as `house_2.png`, and it would create an animation between these two keyframes (by animating `_1` to `_10`). Interpolations work there as well!
+
+# UI
+
+* [F9 keybind](https://youtu.be/rBJKvb50zGA?t=30) — `F9` keybind within BBS mod's menus allow you to toggle a panel that lets you see most of the available hot keys you can use! This way, you can see _hidden_ features available only through keybinds.
+* [F6 utility panel](https://youtu.be/rBJKvb50zGA?t=77) — `F6` keybind opens a utility panel that has some useful features, like opening most important folders (`.minecraft`, models, and audio), reload certain aspects of BBS mod (like models, textures, audio, etc.), etc.
+* [Uniform scaling in transforms](https://youtu.be/rBJKvb50zGA?t=211) — you can press `Space` key at the end of scale fields, or drag LMB and then RMB to edit all scale fields uniformly.
+
 # Miscellaneous
 
+Random features that don't specifically can be placed in a single category but useful to know about!
+
+* [Color coding audio files] — BBS mod has a panel, where you can pick an audio file located in `config/bbs/assets/audio/` folder, where you can color code the audio file with different colors. These color codes can be helpful to differentiate between different parts of the dialogue, if your audio track is to cluttered.
 * [Making PBR textures for use with Iris/Oculus mod](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=124s) — this clip shows how to quickly setup a `_s.png` texture that would let you to define materials (like make parts of the texture shine) for a texture.
 * [Motion blur without shaders via ffmpeg](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=329s) — this clip shows how you can configure BBS mod to add higher quality motion blur at the expense of render time. It also works without shaders!
 * [Entity selectors](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=703s) — this clip shows a feature in BBS mod (that was also present in Metamorph) which allows you to target specific mobs to replace their appearance with a form.
