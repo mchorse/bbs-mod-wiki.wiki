@@ -56,7 +56,7 @@ Random features that don't specifically can be placed in a single category but u
 * [Making PBR textures for use with Iris/Oculus mod](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=124s) — this clip shows how to quickly setup a `_s.png` texture that would let you to define materials (like make parts of the texture shine) for a texture.
 * [Motion blur without shaders via ffmpeg](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=329s) — this clip shows how you can configure BBS mod to add higher quality motion blur at the expense of render time. It also works without shaders!
 * [Entity selectors](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=703s) — this clip shows a feature in BBS mod (that was also present in Metamorph) which allows you to target specific mobs to replace their appearance with a form.
-* [Media conversion](https://www.youtube.com/watch?v=LWD-S5ckFeU) — BBS mod has a pretty neat feature where you can grab certain files types, and BBS mod will do some processing to turn that data into something more suitable to work with. This clip shows how BBS mod can convert different media formats. At the moment of writing this document, BBS mod `1.1` supports:
+* [Media conversion](https://www.youtube.com/watch?v=LWD-S5ckFeU) — BBS mod has a pretty neat feature where you can drag and drop certain file types onto Minecraft window when BBS mod's dashboard is opened, then BBS mod will do some processing to turn that data into something more suitable to work with. This clip shows how BBS mod can convert different media formats. At the moment of writing this document, BBS mod `1.1` supports:
     * GIF to PNG sequence.
     * `.mp3`/`.mp4`/`.flac`/`.aiff` to `.wav`.
     * Any `.wav` to 16bit mono `.wav`.
