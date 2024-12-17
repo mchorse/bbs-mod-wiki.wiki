@@ -38,6 +38,11 @@ Model blocks are blocks that lets you place forms in the world as a block. Besid
 
 * [Animated textures keyframes](https://www.youtube.com/watch?v=NuE3Uwy7JDw) — this tutorial shows how to import a GIF with multiple frames, and then using `texture` track property to interpolate between frame numbers that has format `_NUMBER.png` (for example: `pixel_1.png`, `pixel_2.png`, etc.) between two keyframes. So given there are `10` frames as a sequence of PNGs like `house_1.png` through `house_10.png`, you can pick left keyframe as `house_1.png` and the right as `house_2.png`, and it would create an animation between these two keyframes (by animating `_1` to `_10`). Interpolations work there as well!
 * [`anchor` keyframe track](https://www.youtube.com/watch?v=DyW6TYggpPU) — this tutorial shows how to use `anchor` keyframe to pick up, put down and hand object(s). It can be used for more things, but the main property is that it allows you to keyframe replay's attachment (i.e. to which replay does a replay attaches to). 
+* [Keyframes column and left and right selection](https://youtu.be/I8XeBztXp5g?t=217) — by clicking while holding and `Alt` and `Shift`, you select to select keyframes in a multi-column. By pressing `Ctrl + ,` or `Ctrl + .`, it
+
+# Film editor
+
+* [Onion skin](https://youtu.be/I8XeBztXp5g?t=18) — this feature is very useful for animating to see where the character is by showing semi-transparent ghosts of the replay. It's especially useful to view where the legs will be in order to place legs in the correct place when animating.
 
 # UI
 
