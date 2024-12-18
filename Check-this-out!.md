@@ -16,6 +16,7 @@ This page contains a HUGE documentation regarding to BBS mod. Hidden features, s
     * [Body part](https://www.youtube.com/watch?v=S_f_tKP34K8&t=583s) — forms offer a mechanism called body parts, which lets you attach forms to other forms. Every form can have body parts. It's extremely useful as you can combine multiple forms into one form, and save it later into user categories as a preset.
     * [Hitbox](https://www.youtube.com/watch?v=S_f_tKP34K8&t=750s) — you can setup and enable hitbox for the forms, which would let you change player's hitbox when morphed into this configured form.
     * [Hotkeys](https://www.youtube.com/watch?v=S_f_tKP34K8&t=800s) — finally, you can also add a single hotkey to the form that would let you quickly morph into it, when saved to recent or user form categories.
+* [Mob form](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=19s) — mob form allows you to use mobs registered by Minecraft. Edit one of the mob forms, and pick any from the list. Majority of mobs should work, however, there is no guarantee that every one will work 100% correctly. Some may have missing 
 * [Anchor form demonstration](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=11s) — this form doesn't really do anything, besides being a placeholder for other forms to attach to. Due to the nature of forms and body parts, you can use it for your benefit to place a form that has weird pivot point and rotation into an anchor form, adjust the location of the form in the local space of the anchor form, and then you'll get a form that has way more comfortable conditions to work with!
 * [User form categories](https://youtu.be/rBJKvb50zGA?t=485) — this section shows you how to create a user form category. In user form categories, you can save custom forms indefinitely. They are stored in `config/bbs/settings/forms/` as `.json` files. The name of the file denotes the order in which will show up in the form picker.
 
@@ -79,6 +80,14 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
     * [Uniform scaling in transforms](https://youtu.be/rBJKvb50zGA?t=211) — you can press `Space` key at the end of scale fields, or drag LMB and then RMB to edit all scale fields uniformly.
     * [Interactive editing for transform](https://youtu.be/rBJKvb50zGA?t=522) — you can press `G`. `S`, or `R` to enter interactive translate, scale or rotate mode, respectively. Pressing the same key again changes the axis in an order, i.e. `G` once is X axis, `G` again is Y axis, `G` again is Z axis, and `G` again. Pressing `X`, `Y` or `Z` allows you to select specific axis.
     * [Global/local translation modes](https://youtu.be/7XIcdkQMRMo?t=618) — by pressing translation icon, or right click and click **Switch to local**, you can enter local translation, which makes it easier positioning an object toward the rotation direction.
+* **Texture picker** — this UI element allows you to select a texture from places BBS mod can load from. There are a couple of cool UX features that it offers.
+    * [`Ctrl + F` finder](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1512s) — by pressing `Ctrl + F` in texture picker, you can see the list appear where you can see all available textures all at once. 
+    * You can use arrows up and down to move the selection. Moving to the bottom or the top of the list, cycles to the top or the bottom. `Enter` can be pressed to confirm.
+    * You can type letters when texture picker opened, and it will jump to the first entry in the list.
+    * There are a couple of useful icons in the top right corner:
+        * 📁 (folder icon) allows you to open the folder in which folder you're currently in.
+        * ✏️ (pencil icon) allows you to quickly edit the texture.
+    * URLs can be pasted into the text field to load a texture from internet.
 
 # Miscellaneous
 
