@@ -95,7 +95,10 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
 
 # Film editor
 
-* [Film editor](https://www.youtube.com/watch?v=udkzrtb9IPA).
+* [Film editor](https://www.youtube.com/watch?v=udkzrtb9IPA) — this tutorial covers basics of the film editor. Here is the breakdown of the tutorial.
+    * [Installing ffmpeg](https://www.youtube.com/watch?v=udkzrtb9IPA&t=21s) — `ffmpeg` is a utility program that makes it very easy to work with different media formats. `ffmpeg` is used by BBS mod to convert images downloaded from URL, media importers, and for video recording.
+    * [UI layout](https://www.youtube.com/watch?v=udkzrtb9IPA&t=230s) — this section breaks down film editor's layout.
+    * [Recording replays](https://www.youtube.com/watch?v=udkzrtb9IPA&t=649s) — following chapters cover how to manage replays and record characters in the film editor and outside in the world.
 * [Onion skin](https://youtu.be/I8XeBztXp5g?t=18) — this feature is very useful for animating to see where the character is by showing semi-transparent ghosts of the replay. It's especially useful to view where the legs will be in order to place legs in the correct place when animating.
 * [Pose and transform axes](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=558s) — when you edit a pose or a transform, you can see RGB lines. These lines represent where the X, Y and Z axes are. You can use that information to understand which translate, scale or rotate slider to adjust. `F8` can be used to toggle the axes, if they get in the way. In BBS mod's settings, you can change axes scale under **Appearance** category.
 
@@ -117,7 +120,7 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
     * There are a couple of useful icons in the top right corner:
         * 📁 (folder icon) allows you to open the folder in which folder you're currently in.
         * ✏️ (pencil icon) allows you to quickly edit the texture.
-    * URLs can be pasted into the text field to load a texture from internet.
+    * URLs can be pasted into the text field to load a texture from internet. `ffmpeg` has to be install for this feature to work.
 
 # Miscellaneous
 
@@ -127,7 +130,7 @@ Random features that don't specifically can be placed in a single category but u
 * [Making PBR textures for use with Iris/Oculus mod](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=124s) — this clip shows how to quickly setup a `_s.png` texture that would let you to define materials (like make parts of the texture shine) for a texture.
 * [Motion blur without shaders via ffmpeg](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=329s) — this clip shows how you can configure BBS mod to add higher quality motion blur at the expense of render time. It also works without shaders!
 * [Entity selectors](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=703s) — this clip shows a feature in BBS mod (that was also present in Metamorph) which allows you to target specific mobs to replace their appearance with a form.
-* [Media conversion](https://www.youtube.com/watch?v=LWD-S5ckFeU) — BBS mod has a pretty neat feature where you can drag and drop certain file types onto Minecraft window when BBS mod's dashboard is opened, then BBS mod will do some processing to turn that data into something more suitable to work with. This clip shows how BBS mod can convert different media formats. At the moment of writing this document, BBS mod `1.1` supports:
+* [Media conversion](https://www.youtube.com/watch?v=LWD-S5ckFeU) — BBS mod has a pretty neat feature where you can drag and drop certain file types onto Minecraft window when BBS mod's dashboard is opened, then BBS mod will do some processing to turn that data into something more suitable to work with. `ffmpeg` has to be install for this feature to work. This clip shows how BBS mod can convert different media formats. At the moment of writing this document, BBS mod `1.1` supports:
     * GIF to PNG sequence.
     * `.mp3`/`.mp4`/`.flac`/`.aiff` to `.wav`.
     * Any `.wav` to 16bit mono `.wav`.
