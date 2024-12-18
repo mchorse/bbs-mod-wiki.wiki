@@ -2,6 +2,22 @@ This page contains a HUGE documentation regarding to BBS mod. Hidden features, s
 
 **ProTip™**: use `Ctrl + F` with a keyword to find what you are looking for.
 
+# Camera
+
+* [Camera editor tutorial](https://youtu.be/V5rhDxHwlfY?si=1TOR3A1xByD4easm) — this tutorial fully covers camera editor at the moment it was released. Here is a breakdown of the tutorial with time codes:
+    * [Flight mode](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=7s) — is a mode that lets you move the camera around in **Camera** and **Free** camera modes. You can left click and drag to tilt and pan (vertically and horizontally) the camera, middle mouse click and drag to change FOV, and right mouse click and drag to roll. Scrolling mouse wheel to change the speed.
+    * [Clips management](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=198s) — this section covers how to manage clips: how to add, copy/paste, remove, move around, etc.
+    * [Idle clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=476s) — statically places camera.
+    * [Dolly clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=496s) — moves the camera in specific direction at given distance.
+    * [Path clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=563s) — given multiple points, it will traverse the camera throughout all of these points given the interpolation.
+    * [Keyframe clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=655s) — camera path can be edited through keyframes.
+    * [Translate clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=753s) — relatively translates (position of) the camera. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the coordinate, it will replace the value.
+    * [Angle clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=822s) — relatively offset the camera angles. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the angles.
+    * [Drag clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=895s) — smooths out the movement. 
+* [Tracker clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1296s) — this clip, developed by [Chryfi](https://github.com/chryfi), allows you to attach the camera to specific replay's body part and/or limb.
+* [Curve clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1380s) — this clip allows you to animate sun rotation through keyframes.
+* [Clip snapping](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1017s) — useful clips editor UX, while dragging around clips, you'll see that clips will snap to edges of other clips. This makes it easier to place clips. Holding `Alt` disables collision and snapping.
+
 # Forms
 
 **Form** is a thing in BBS mod that lets you change the appearance of something in BBS mod. Forms can be used in model blocks, entity selectors and films in order to change how a model block looks, what forms entities appear as, and what actors as replays you have in the film.
