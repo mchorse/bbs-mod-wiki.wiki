@@ -44,6 +44,19 @@ Model blocks are blocks that lets you place forms in the world as a block. Besid
     * [Setting up advanced shape keys with composite BBS model](https://www.youtube.com/watch?v=cLs9B3QE5eI&t=494s) — with OBJs models, it's also possible for attach OBJ parts to `.bbs.json` model. I.e. if you have a group called `bone`, and in the OBJ you exported some mesh as `bone`, that mesh from OBJ will be added as a mesh in BBS JSON model, meaning it could be have the same pivot point, and be animated through animations tab! Shape keys will be applied through the same mechanism as described in the previous section.
 * [Converting `.geo.json` models into `.bbs.json`](https://youtu.be/dUkak8Tp2o8?t=504) — just for convenience to have models as a single file, you can convert a `.geo.json` model into `.bbs.json` format.
 
+# Particles
+
+BBS mod supports a subset of features of Bedrock particle format. You can also use either [Snowstorm particle editor](https://snowstorm.app/) or BBS mod's particle editor to create or edit particle effects.
+
+* [Particle form tutorial](https://www.youtube.com/watch?v=V_Bf5kWo95I) — this tutorial shows how to import and use particles from Snowstorm. Here is breakdown:
+    * [Importing with custom texture](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=40s).
+    * [Importing with default texture](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=134s).
+    * [`paused` keyframe track](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=213s) — with `paused` keyframe track it's possible to control emission, whether it's playing or paused.
+    * [`texture` keyframe trcak](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=272s) — the texture for particles can be changed, unlike in Blockbuster mod.
+    * [User emitter variables](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=296s) — BBS mod offers exclusive `variable.emitter_user_1` through `variable.emitter_user_6` variables that can be animated in film editor's timeline, which can affect numerous particle and emitter fields that accept MoLang. This could be a quite powerful tool if used creatively!
+
+Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg), and a [Snowstorm class](https://www.youtube.com/watch?v=uSLLqF8hAuE) for more educational content about Bedrock Particle system.
+
 # Keyframes
 
 * [Animated textures keyframes](https://www.youtube.com/watch?v=NuE3Uwy7JDw) — this tutorial shows how to import a GIF with multiple frames, and then using `texture` track property to interpolate between frame numbers that has format `_NUMBER.png` (for example: `pixel_1.png`, `pixel_2.png`, etc.) between two keyframes. So given there are `10` frames as a sequence of PNGs like `house_1.png` through `house_10.png`, you can pick left keyframe as `house_1.png` and the right as `house_2.png`, and it would create an animation between these two keyframes (by animating `_1` to `_10`). Interpolations work there as well!
