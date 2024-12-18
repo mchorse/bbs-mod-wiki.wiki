@@ -95,6 +95,7 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
 
 # Film editor
 
+* [Film editor](https://www.youtube.com/watch?v=udkzrtb9IPA).
 * [Onion skin](https://youtu.be/I8XeBztXp5g?t=18) — this feature is very useful for animating to see where the character is by showing semi-transparent ghosts of the replay. It's especially useful to view where the legs will be in order to place legs in the correct place when animating.
 * [Pose and transform axes](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=558s) — when you edit a pose or a transform, you can see RGB lines. These lines represent where the X, Y and Z axes are. You can use that information to understand which translate, scale or rotate slider to adjust. `F8` can be used to toggle the axes, if they get in the way. In BBS mod's settings, you can change axes scale under **Appearance** category.
 
