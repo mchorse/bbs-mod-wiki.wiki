@@ -13,7 +13,15 @@ This page contains a HUGE documentation regarding to BBS mod. Hidden features, s
     * [Keyframe clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=655s) — camera path can be edited through keyframes.
     * [Translate clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=753s) — relatively translates (position of) the camera. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the coordinate, it will replace the value.
     * [Angle clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=822s) — relatively offset the camera angles. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the angles.
-    * [Drag clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=895s) — smooths out the movement. 
+    * [Drag clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=895s) — smooths out the movement.
+    * [Shake clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1026s) — shakes the camera using sine/cosine. Toggles at the bottom allows you to choose which aspects of the camera shake will be applied to.
+    * [Math clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1087s) — allows you to apply some math expression to selected aspects of the camera. You can see the syntax for math expressions [here](https://github.com/mchorse/aperture/wiki/Math-Expressions).
+    * [Look clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1163s) — orient the camera toward a replay, block or forward.
+    * [Orbit clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1227s) — attach the camera to a replay that lets you make camera orbit around the replay.
+    * [Remapper clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1358s) — changes the way time applies to camera clips underneath remapper. 
+    * [Audio clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1463s) — adds an audio track that can be heard and synchronized to.
+    * [Subtitle clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1528s) — adds a text label that will be displayed on top.
+    * [Envelopes](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1654s) — this mechanism allows you to transition between multiple clips. It works only on clips that modify camera position, and subtitle clip.
 * [Tracker clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1296s) — this clip, developed by [Chryfi](https://github.com/chryfi), allows you to attach the camera to specific replay's body part and/or limb.
 * [Curve clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1380s) — this clip allows you to animate sun rotation through keyframes.
 * [Clip snapping](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1017s) — useful clips editor UX, while dragging around clips, you'll see that clips will snap to edges of other clips. This makes it easier to place clips. Holding `Alt` disables collision and snapping.
