@@ -102,7 +102,27 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
     * [Recording replays](https://www.youtube.com/watch?v=udkzrtb9IPA&t=649s) — following chapters cover how to manage replays and record characters in the film editor and outside in the world.
 * [Onion skin](https://youtu.be/I8XeBztXp5g?t=18) — this feature is very useful for animating to see where the character is by showing semi-transparent ghosts of the replay. It's especially useful to view where the legs will be in order to place legs in the correct place when animating.
 * [Pose and transform axes](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=558s) — when you edit a pose or a transform, you can see RGB lines. These lines represent where the X, Y and Z axes are. You can use that information to understand which translate, scale or rotate slider to adjust. `F8` can be used to toggle the axes, if they get in the way. In BBS mod's settings, you can change axes scale under **Appearance** category.
-* **Viewport** — 
+* **Viewport** — viewport is the part of the screen in the film editor that is responsible for previewing what you see from the camera's POV. On the bottom of the viewport, there are icons that do following stuff:
+    * **Replays** — here you can manage replays (actors) and their properties.
+    * [Onion skin](https://youtu.be/I8XeBztXp5g?t=18) — here you can access additional onion skin settings.
+    * **Play/pause** — left clicking the icon, or pressing `Space`, toggles film's playback. Right clicking the icon gives you a couple of options:
+        * **Play the film outside** — closes the camera editor and plays the film outside of the film panel in the world. 
+        * **Freeze when paused** — allows you to toggle pause feature, that makes replays static during pause. **The upside**: it's easier to animate models. **The downside**: it's hard to work with particles.
+    * **Teleport** — left clicking the icon teleports player entity to camera's current position. Right clicking the icon offers an option to enable film editor option that spam teleports the player entity to camera's position, which helps a bit with chunk loading.
+    * **Toggle flight mode** — toggles flight mode. You can press `F` key to toggle flight mode with keyboard.
+    * **Toggle control mode** — toggles actor control mode, which lets you control current replay with WASD, sneaking, jumping, sprinting and mouse. To exit actor control mode, press `H` key.
+    * **Toggle orbit mode** — allows you to change the camera mode. Here are what every mode does:
+        * **Camera** — places the camera according to what you have in the camera clip editor.
+        * **Free** — lets you place and control the camera with flight mode wherever you want.
+        * **Orbit** — lets you control the camera around the current replay without flight mode. Fligth mode can only be used to change the speed of the camera with scroll wheel. Holding `Z` and dragging middle mouse button allows you to orbit around the origin point of the replay. 
+        * **First-person** — lets you to see from first-person POV of the replay (no HUD).
+        * **Third-person (back)** — lets you to see from third-person from behind of the replay.
+        * **Third-person (front)** — lets you to see from third-person from front of the replay.
+    * **Record video** — left clicking starts video recording process. Right clicking the icon offers a couple of options:
+        * **Take a screenshot** — makes a screenshot of current frame in the preview. The resolution of the screensot depends on the resolution set in Settings (left bottom icon) > Video recording > **Edit settings...** > Frame resolution.
+        * **Open videos folder...** — opens the folder where videos will be exported to.
+        * **Render audio (from audio clips)** — all audio clips in the film will be exported as a `.wav` into the videos folder.
+        * **Reset replays upon recording** — toggles whether all of the replays will be recreated upon recording. Most of the time it's useful, because it resets the animations and particles, however, in rare cases, if the replay reset messes up with replays (for example there is some random jitter for a couple of frames, or in case with mob forms, there is a visible unpleasant reset), it's better to disable this option.
 
 # UI
 
