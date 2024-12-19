@@ -153,6 +153,7 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
         * 📁 (folder icon) allows you to open the folder in which folder you're currently in.
         * ✏️ (pencil icon) allows you to quickly edit the texture.
     * URLs can be pasted into the text field to load a texture from internet. `ffmpeg` has to be install for this feature to work.
+* **Pose editor** — in the model form editor, or `pose` track keyframe editor, you can see a list of limbs that are available for posing. However, right clicking that list opens a context menu that lets you manage poses. You can copy, paste, reset and save poses as a preset. List below `Name...` text field lets you pick poses that were previously saved. Poses are saved in `config/bbs/assets/models/MODEL_NAME/poses.json`. Similar mechanism is available for shape keys editor.
 
 # Keybinds
 
