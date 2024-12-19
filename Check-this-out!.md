@@ -168,6 +168,16 @@ You can find multiple BBS mod keybinds in `Options > Controls > Key Binds...`. H
 * **Record video** (`F4` key) — toggle video recording with tick synchronization in the world.
 * [Teleport to current replay](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1628s) (`Y` key) — teleports to currently selected replay at the cursor in currently opened film in film editor.
 
+## Server-client assets sync
+
+[Video clip showcasing the feature in action](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1709s). To enable it on the server, execute `/bbs config tweaks.server_id "your_server_id"`. Make sure to come up with some unique ID, so it couldn't clast potentially with other people's servers. 
+
+Shutdown the server, and upload to server's `config/bbs/assets/` folder the assets you want to be synchronized. These files will be sent to `config/bbs/server/your_server_id/` to every client when they log on, not every time though, only when they are changed on the server (there is a `.cache.json` file that keeps track of last modified dates). 
+
+You can additionally pick one person to be able to change files on the server by executing `/bbs server asset_manager <player_username>`, and this person can press `F6 > Models` in dashboard, update files and the files will be updated.
+
+This system doesn't show the progress of downloaded files, so be patient if you have files whose file size exceed 1MB! Beside that, this system doesn't protect your files from being stolen (by encrypting them for example)! This system **designed for private production servers** and not for public ones!
+
 # Miscellaneous
 
 Random features that don't specifically can be placed in a single category but useful to know about!
