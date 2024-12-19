@@ -1,5 +1,7 @@
 This page contains a HUGE documentation regarding to BBS mod. Hidden features, stuff you should know, time codes to videos, etc. This is basically like a goldmine of information about BBS mod. I hope that you'll find it very useful!
 
+All of this information should be up-to-date with latest version `1.1`. Some of the features **will not** work with older versions, obviously.
+
 **ProTip™**: use `Ctrl + F` with a keyword to find what you are looking for.
 
 # Camera
@@ -40,9 +42,16 @@ This page contains a HUGE documentation regarding to BBS mod. Hidden features, s
     * [Body part](https://www.youtube.com/watch?v=S_f_tKP34K8&t=583s) — forms offer a mechanism called body parts, which lets you attach forms to other forms. Every form can have body parts. It's extremely useful as you can combine multiple forms into one form, and save it later into user categories as a preset.
     * [Hitbox](https://www.youtube.com/watch?v=S_f_tKP34K8&t=750s) — you can setup and enable hitbox for the forms, which would let you change player's hitbox when morphed into this configured form.
     * [Hotkeys](https://www.youtube.com/watch?v=S_f_tKP34K8&t=800s) — finally, you can also add a single hotkey to the form that would let you quickly morph into it, when saved to recent or user form categories.
-* [Mob form](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=19s) — mob form allows you to use mobs registered by Minecraft. Edit one of the mob forms, and pick any from the list. Majority of mobs should work, however, there is no guarantee that every one will work 100% correctly. Some may have missing 
+* [Mob form](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=19s) — mob form allows you to use mobs registered by Minecraft. Edit one of the mob forms, and pick any from the list. Majority of mobs should work, however, there is no guarantee that every one will work 100% correctly. Some may have missing animations, specific features, or they can even crash due to the way it works, or reads NBT data.
+    * [Getting a mob form from a mob you're currently looking at](https://youtu.be/7XIcdkQMRMo?t=92) — if you need a mob form that isn't in the list, and you don't know what kind of NBT you need for the mob to appear in specific way, i.e. baby animals, mobs, or villagers, or Enderman holding specific block, you can use either `/bbs morph_entity` command and look at the entity, or look at the entity in the world, press `B` key to open morphing panel, and click on the T-posing character icon in the bottom right. Both will morph you into a mob form you're looking at... or will crash, if it's a problematic mob that doesn't play with mob form well.
 * [Anchor form demonstration](https://www.youtube.com/watch?v=dUkak8Tp2o8&t=11s) — this form doesn't really do anything, besides being a placeholder for other forms to attach to. Due to the nature of forms and body parts, you can use it for your benefit to place a form that has weird pivot point and rotation into an anchor form, adjust the location of the form in the local space of the anchor form, and then you'll get a form that has way more comfortable conditions to work with!
 * [User form categories](https://youtu.be/rBJKvb50zGA?t=485) — this section shows you how to create a user form category. In user form categories, you can save custom forms indefinitely. They are stored in `config/bbs/settings/forms/` as `.json` files. The name of the file denotes the order in which will show up in the form picker.
+
+# Morphing
+
+As opposed to forms, morphing is the mechanism in BBS mod that lets you take an appearance of a form. Morphing in BBS mod is pretty straightforward. Open the morphing panel with `B` key in the world, or open BBS mod's dashboard, click on morphing panel (chicken icon), and click on any of the forms in the list. There you go, you morphed into a form!
+
+Beside morphing through the list, you can use `/bbs morph <player> [form_data]` command. However, with this approach, you can only do it through command blocks (`/give @s minecraft:command_block` and `/give @s minecraft:lever`), and you can generate a `/bbs morph` command by right clicking on any form in the form picker, and clicking **Copy /bbs morph command...**, then you can paste that command from you copy-paste buffer into command block, adjust the player target, and press the lever.
 
 # Model blocks
 
