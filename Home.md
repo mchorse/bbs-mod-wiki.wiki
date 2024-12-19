@@ -2,7 +2,7 @@ Welcome to BBS mod Wiki! Here you can find additional technical information that
 
 ## What is BBS mod?
 
-**BBS mod** is a Minecraft mod for Fabric 1.20.4 which aims to assist content creators in creating cinematic (machinimas) or roleplay videos. If you know about Blockbuster mod, think of BBS mod as Blockbuster mod's spiritual successor.
+**BBS mod** is a Minecraft mod for Fabric `1.20.4` and `1.20.1` which aims to assist content creators in creating cinematic (machinimas) or roleplay videos. If you know about Blockbuster mod, think of BBS mod as Blockbuster mod's spiritual successor.
 
 I don't have any plans to have compatibilities with other mods. If other mod crashes with **BBS mod**, or causes issues with other mod, or other mod causes issues with **BBS mod**, then _it is what it is_. The only mods that **BBS mod** is aimed to be compatible with are **Sodium** and **Iris**.
 
