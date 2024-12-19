@@ -123,6 +123,7 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
         * **Open videos folder...** — opens the folder where videos will be exported to.
         * **Render audio (from audio clips)** — all audio clips in the film will be exported as a `.wav` into the videos folder.
         * **Reset replays upon recording** — toggles whether all of the replays will be recreated upon recording. Most of the time it's useful, because it resets the animations and particles, however, in rare cases, if the replay reset messes up with replays (for example there is some random jitter for a couple of frames, or in case with mob forms, there is a visible unpleasant reset), it's better to disable this option.
+* **Looping** — pressing `L` key lets you enable toggle mode. You can check the bottom right corner for 🔄️ icon if looping is enabled. By default, looping will loop the playback of the currently selected clip. You can use `[` and `]` keys, or `Alt + LMB` and `Alt + RMB`, to set custom looping region. When looping is enabled, and there is a custom looping region, pressing **Record video** will record only what's in the custom looping region. You can reset custom looping region by pressing `[` and `]` simultaneously, or `Alt + MMD` (Middle Mouse Button).
 
 # UI
 
