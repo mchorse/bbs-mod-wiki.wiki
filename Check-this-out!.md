@@ -59,13 +59,13 @@ Model blocks are blocks that lets you place forms in the world as a block. Besid
     * [Importing a static model with one texture and no animations](https://www.youtube.com/watch?v=WcLZ5LKG0wE&t=38s).
     * [Importing an animated model with one texture](https://www.youtube.com/watch?v=WcLZ5LKG0wE&t=136s).
     * [Setting up the head rotations for animated models](https://youtu.be/WcLZ5LKG0wE?t=230) — unfortunately, this process isn't automatic, so this section shows how to use `query.head_yaw` and `query.head_pitch` variables to make the character's head move. 
-    * [Importing Chameleon mod models](https://www.youtube.com/watch?v=WcLZ5LKG0wE&t=281s) — you can get Chameleon models on [McHorse's Pub Discord server](https://discord.gg/qfxrqUF) in **#ch-models** channel.
+    * [Importing Chameleon mod models](https://www.youtube.com/watch?v=WcLZ5LKG0wE&t=281s) — you can get Chameleon models on [McHorse's Pub Discord server](https://discord.gg/qfxrqUF) in **#ch-models** channel. Keep in mind, that _Chameleon models_ are just **Bedrock** or **GeckoLib** format models consisting out of `.geo.json` and `.animation.json` files along side one texture!
     * [Importing `.vox` (MagicaVoxel) models](https://youtu.be/WcLZ5LKG0wE?t=356) — BBS mod also supports `.vox` models, but don't go too crazy with the amount of voxels. BBS mod doesn't have an optimization to render these fast, and due to the way Minecraft rendering works in newer versions, they don't support caching geometry on GPU, making OBJ and MagicaVoxel model rendering slow.
     * In the beginning of the video, I failed to mention why do you need **Texture stitcher** plugin. That plugin allows you to turn multiple textures in your model into one. If your model has multiple textures, by default, it won't load the texture correctly, but you can fix this by right clicking anywhere in the **Textures** section, and pick the last option with a label **Stitch all textures**, this will combine all textures into one, which you can export with the model to work in BBS mod.
 * [OBJ and shape keys](https://www.youtube.com/watch?v=cLs9B3QE5eI) — this tutorial is dedicated to importing basic OBJ models and setting up shape keys for them. Here is a breakdown of the video:
     * **Limitations**: newer versions of Minecraft, starting with `1.14` or `1.17`, changed the way models are rendered, and now there is no way to cache models in order to speed up high-poly models rendering as opposed to `1.12.2` without breaking compatibility with essential mods like Sodium and Iris. For this exact reason, you have to keep vertex count in your models to a minimum. `1000` vertices should be the max until proper optimization will be found!
     * [Importing basic OBJ model](https://www.youtube.com/watch?v=cLs9B3QE5eI&t=105s) — for simple static models that have low poly count and a single texture, it's possible to import them into Blender, and then export the model as `.obj`. Disable **Materials**, because the `.mtl` file will not be accounted at all, and add the model's texture (it has to be a PNG), and that should be it!
-    * [Setting up shape keys](https://www.youtube.com/watch?v=cLs9B3QE5eI&t=327s) — shape keys are the same OBJ model that has different position, UVs, and/or normal for the same model. Shape keys can't work if new vertices were added or removed. The won't work correctly also if the order of vertices was changed. They go to model's `shapes/` as `.obj` files.
+    * [Setting up shape keys](https://www.youtube.com/watch?v=cLs9B3QE5eI&t=327s) — shape keys are the same OBJ model that has different position, UVs, and/or normal for the same model. Shape keys can't work if new vertices were added or removed. The won't work correctly also if the order of vertices was changed. They go to model's `shapes/` folder as `.obj` files.
     * [Setting up advanced shape keys with composite BBS model](https://www.youtube.com/watch?v=cLs9B3QE5eI&t=494s) — with OBJs models, it's also possible for attach OBJ parts to `.bbs.json` model. I.e. if you have a group called `bone`, and in the OBJ you exported some mesh as `bone`, that mesh from OBJ will be added as a mesh in BBS JSON model, meaning it could be have the same pivot point, and be animated through animations tab! Shape keys will be applied through the same mechanism as described in the previous section.
 * [Converting `.geo.json` models into `.bbs.json`](https://youtu.be/dUkak8Tp2o8?t=504) — just for convenience to have models as a single file, you can convert a `.geo.json` model into `.bbs.json` format.
 * **Factory models** — a couple of models are included in BBS mod.
@@ -84,7 +84,7 @@ BBS mod supports a subset of features of Bedrock particle format. You can also u
     * [`texture` keyframe trcak](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=272s) — the texture for particles can be changed, unlike in Blockbuster mod.
     * [User emitter variables](https://www.youtube.com/watch?v=V_Bf5kWo95I&t=296s) — BBS mod offers exclusive `variable.emitter_user_1` through `variable.emitter_user_6` variables that can be animated in film editor's timeline, which can affect numerous particle and emitter fields that accept MoLang. This could be a quite powerful tool if used creatively!
 
-Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg), and a [Snowstorm class](https://www.youtube.com/watch?v=uSLLqF8hAuE) for more educational content about Bedrock Particle system.
+Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg), and a [Snowstorm class](https://www.youtube.com/watch?v=uSLLqF8hAuE) for more educational content about Bedrock particle system.
 
 # Keyframes
 
@@ -144,6 +144,20 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
         * 📁 (folder icon) allows you to open the folder in which folder you're currently in.
         * ✏️ (pencil icon) allows you to quickly edit the texture.
     * URLs can be pasted into the text field to load a texture from internet. `ffmpeg` has to be install for this feature to work.
+
+# Keybinds
+
+You can find multiple BBS mod keybinds in `Options > Controls > Key Binds...`. Here is what they do:
+
+* **Dashboard** (`0` key) — opens the main BBS mod screen where all of the editing magic happens!
+* **Demorph** (`.` key) — removes form you are currently morphed into.
+* **Model block editor** (`Home` key) — when you hold a model block, it opens an [editor](https://www.youtube.com/watch?v=9GfIJcKeoZI&t=142s) that lets you edit model block's item transforms and forms.
+* **Open current replays** (`Right Shift` key) — opens film editor panel in the dashboard with replays list opened. It's equivalent of pressing `0` and then `Right Shift` when film editor panel is opened.
+* **Open morphing menu** (`B` key) — opens morphing panel in the dashboard, which give you quick access to change your morphed form.
+* **Play film** (`Right Control` key) — plays current film opened in film editor menu in the world.
+* **Record current replay** (`Right Alt` key) — starts recording (with countdown) of player's actions and movement for currently selected replay in the film editor from start.
+* **Record video** (`F4` key) — toggle video recording with tick synchronization in the world.
+* [Teleport to current replay](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1628s) (`Y` key) — teleports to currently selected replay at the cursor in currently opened film in film editor.
 
 # Miscellaneous
 
