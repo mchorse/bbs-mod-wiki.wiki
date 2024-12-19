@@ -15,3 +15,10 @@ I don't have any plans to have compatibilities with other mods. If other mod cra
 * **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless. It also messes up with **Record Current Replay** keybind.
 * **ImmediatelyFast**. When a model block placed in an inventory, that model block breaks item rendering in inventory.
 * **ResolutionControl+**. When resolution is changed, mobs will be shifted in a weird way in film editor's preview.
+
+## Incompatibility with Forge and Sinytra Connector
+
+Due to the way Sinytra Connector works, or possible skill issue on my part, BBS mod `1.20.1` build has following issues when used on Forge:
+
+1. Actor control movement doesn't work in film editor.
+2. Factory models like player models, MichaelCreeper_'s bendable models and eyes rigs don't work out of the box. BBS mod circumvents that by copying the files manually to `config/bbs/assets/models/player/...`, but if there will be any changes to those models, you'll have to remove those folders to update the files. Or manually grab the files from BBS mod's jar in `assets/bbs/assets/models/player/` and replace accordingly.
