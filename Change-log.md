@@ -1,5 +1,92 @@
 This page documents changes between BBS mod versions.
 
+# 1.2
+
+Big update that features a dozen of bug and crash fixes as well as new new features like vanilla armor rendering for player models, actor option, basic BBS gun, model rendering optimization, floating point tick for keyframes, and more!
+
+Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model rendering optimization possible!
+
+## Camera
+
+* Added dolly zoom clip (originally implemented by MiaoNLI) from Aperture
+* Added **Clip preview** option to toggle preview of currently selected clip in keyframe editor
+
+## Forms
+
+* Added Vanilla particle (`bbs:vanilla_particle`) form that lets you emit particles from Minecraft's particle system
+* Added **Pick model...** button to model form editor (holding `Ctrl` when clicking on the model in the list also changes texture to picked model's default texture)
+* Added body part preview to anchor form when there are body parts
+* Changed `lighting` form property from boolean (True/False) to float allowing animate transition
+* Changed body part to be hidden when bone list is empty
+* Fixed anchor lines in label form editor not being filled in the UI
+* Fixed colors and animations not working for item and block forms (like fire block being static)
+
+## Models
+
+* Added `low_body` group to all player models, allowing to rotate the body and up from the bottom
+* Added ability to add spaces to cause a break with label form
+* Added model rendering optimization (thanks to HollowHorizon and ZoGa) making rendering high poly count models (also applies to extruded forms) extremely fast in comparison to what it was
+* Added pose flipping (can be found by right clicking the bone list and clicking on ↔️ looking icon), the way it works is by looking at following patterns of limb names: `left.*`, `left_*`, `right.*`, `right_*`, `*.left`, `*_left`, `*.right`, `*_right`, and the same thing by replacing `left` with `l` and `right` with `r`. If limb's name is in any formats, then it can do a swap of transformations
+* Added vanilla armor rendering to player models
+* Fixed crash with models which shape keys mismatch vertex count with base OBJ model
+* Fixed model rendering issues with shader packs' POM (Parallax Occlusion Mapping)
+* Fixed poses and shape keys presets not reloading upon model reloading
+
+## Keyframes
+
+* Added **Round up ticks** context menu item to round (to closest integer) ticks for all selected keyframes
+* Changed keyframes' tick from integer to floating point, allowing animate in between ticks and making scale operation way more smoother. Holding `Shift` when creating or dragging keyframes will allow you to move selected keyframe(s) in between ticks, by default it's whole numbers though
+* Fixed crash with changing certain types of keyframes (like user1-user6 for particle forms)
+* Fixed item stack and block state keyframe editors not saving in undo/redo
+* Fixed select all keyframes to the left not selecting first keyframes
+
+## Film editor
+
+* Added **Actor** option to replays (sponsored by Joll) that allows you to replace replay as an actor, which opens opportunity to: hitting an actor, die, triggering pressure plates, picking up items, mod compatibility with certain features (dynamic lights when holding a torch with LambDynamicLights mod, Wakes splashes, etc.), etc.
+* Added `F1` visibility toggle to film panel (press `Space` to toggle playback)
+* Added `item_head`, `item_chest`, `item_legs`, and `item_feet` keyframe tracks
+* Added ability to exit actor control mode with `Escape` key
+* Added context menu item to **Record video** button to quickly access video settings in film editor
+* Added tooltip to press the toggle key to disable actor control mode
+* Changed icons for third person camera modes
+* Changed orbit camera angles and distance won't be reset upon undo/redo
+* Changed orbit camera to be able vertically adjust when holding `Z` key during orbiting
+* Changed outdated tooltip for picking different camera modes
+* Changed when switching between panels, flight mode gets disabled
+* Fixed GSR editing not working when the UI element not visible on the screen in film editor
+* Fixed GSR keybinds not working with relative multi-keyframe editing
+* Fixed visible mouse movement when in actor control mode
+
+## UI
+
+* Added **Scrolling smoothness** option to toggle smooth scrolling
+* Added horizontal scroll to keyframe and clips editors (works with trackpads or mouses with horizontal scroll buttons)
+* Added uniform scale toggle (click the icon to the left of scale row fields) to transform UI
+* Changed when using pose editor, the picked limb will be saved until picked other limb or pose editor can't find the saved limb in the list
+* Fixed smooth scrollbars being broken in `1.1`
+
+## Miscellaneous
+
+* Added **Enabled** option to entity selectors
+* Added BBS gun item with basic options:
+    * BBS gun can be found in BBS mod's creative tab, editing options is done by pressing `Home` key while holding a BBS gun
+    * Shooting options: launch, launch power, additive launching, scatter (horizontal and vertical), and projectile count
+    * Projectile options: form, transform, use target, life span, speed, friction, gravity, rotations (yaw and pitch) and scaling fading (in/out)
+    * Impact options: form, bounces, bounce damping, vanish, damage, knockback, and collision (blocks and entities)
+    * Commands: when firing, on impact, on death, and on tick (with tick frequency)
+* Added `/bbs boom <x> <y> <z> <radius> <fire>` command to create explosion
+* Added `webp` to `png` in the media importer system
+* Added ability to load textures from Minecraft's resource system (only in `minecraft` domain)
+* Added button **Execute default commands** in utility panel (`F6` in dashboard) to execute default `/gamerule` commands to disable: `doDaylightCycle`, `doWeatherCycle`, `doWardenSpawning`, `doMobSpawning`, and `doTraderSpawning`
+* Fixed Forge not finding factory models (and remove copy models code)
+* Fixed being able to input nothing to create an empty data entry
+* Fixed color code editing (handles can be streched outward)
+* Fixed crash due to BBS mod's block renderer not supporting Sodium's vertex buffer writer
+* Fixed entity selectors not adequately update to NBT changes
+* Fixed teleporting player in different features
+* Removed annoying popup with version change
+* Removed next variables
+
 # 1.1
 
 Huge update that features a ton of bug and crash fixes as well as new features like basic OBJ and shape keys, server-client assets synchronization, mob form, bendable player models by [MichaelCreeper_](https://x.com/MichaelCreeper), local translation for transformation controls, axes preview in film editor, keyframe tools and much more!
