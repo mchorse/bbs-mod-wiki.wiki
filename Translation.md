@@ -7,7 +7,7 @@ Welcome to translation page! We have following languages already translated:
 |English `en_us`|McHorse|
 |Deutsch `de_de`|CheesyKirah|
 |Spanish `es_es`|El_Redstoniano|
-|French `fr_fr`|Caméléon Gamer, Nioum|
+|French `fr_fr`|Nioum|
 |Greek `el_gr`|Ninja2die|
 |Polish `pl_pl`|Legoego19|
 |Portuguese Brazil `pt_br`|Cristian (Little.Froggy)|
