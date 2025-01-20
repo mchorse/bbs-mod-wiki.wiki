@@ -15,6 +15,7 @@ Welcome to translation page! We have following languages already translated:
 |Russian `ru_ru`|Kirkus, McHorse|
 |Thai `th_th`|Sam Su\~☕ (แซมซู\~)|
 |Turkish `tr_tr`|Rüyaperest|
+|Vietnamese `vi_vt`|Diobede|
 |Ukrainian `uk_ua`|Kirkus|
 
 ## Translation guide
