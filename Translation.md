@@ -12,7 +12,7 @@ Welcome to translation page! We have following languages already translated:
 |Polish `pl_pl`|Legoego19, PabloNotEscobar|
 |Portuguese Brazil `pt_br`|Cristian (Little.Froggy)|
 |Portuguese Portugal `pt_pt`|Cristian (Little.Froggy)|
-|Russian `ru_ru`|Kirkus, McHorse|
+|Russian `ru_ru`|McHorse, Kirkus|
 |Thai `th_th`|Sam Su\~☕ (แซมซู\~)|
 |Turkish `tr_tr`|Rüyaperest|
 |Vietnamese `vi_vt`|Diobede|
