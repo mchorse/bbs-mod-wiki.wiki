@@ -4,7 +4,7 @@ This page documents changes between BBS mod versions.
 
 Big update that features a dozen of bug and crash fixes as well as new new features like copy/paste presets, vanilla armor rendering for player models, actor option, basic BBS gun, model and video rendering optimization, floating point tick for keyframes, record outside from any tick, and more!
 
-Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model rendering optimization possible! Special thanks to [Rüyaperest](https://www.youtube.com/@Ruyaperest) for inspiring to work BBS gun!
+Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model and video rendering optimization possible! Special thanks to [Rüyaperest](https://www.youtube.com/@Ruyaperest) for inspiring to work BBS gun!
 
 ## Camera
 
