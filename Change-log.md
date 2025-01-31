@@ -2,14 +2,17 @@ This page documents changes between BBS mod versions.
 
 # 1.2
 
-Big update that features a dozen of bug and crash fixes as well as new new features like vanilla armor rendering for player models, actor option, basic BBS gun, model rendering optimization, floating point tick for keyframes, and more!
+Big update that features a dozen of bug and crash fixes as well as new new features like copy/paste presets, vanilla armor rendering for player models, actor option, basic BBS gun, model and video rendering optimization, floating point tick for keyframes, record outside from any tick, and more!
 
-Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model rendering optimization possible!
+Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model rendering optimization possible! Special thanks to [Rüyaperest](https://www.youtube.com/@Ruyaperest) for inspiring to work BBS gun!
 
 ## Camera
 
 * Added dolly zoom clip (originally implemented by MiaoNLI) from Aperture
 * Added **Clip preview** option to toggle preview of currently selected clip in keyframe editor
+* Fixed font color's alpha affecting transform in subtitle clip
+* Fixed tracker clip one tick behind
+* Fixed clicking clips shifting due to clip snapping
 
 ## Forms
 
@@ -31,10 +34,13 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Fixed crash with models which shape keys mismatch vertex count with base OBJ model
 * Fixed model rendering issues with shader packs' POM (Parallax Occlusion Mapping)
 * Fixed poses and shape keys presets not reloading upon model reloading
+* Fixed model not reloading when editing `config.json` file
 
 ## Keyframes
 
 * Added **Round up ticks** context menu item to round (to closest integer) ticks for all selected keyframes
+* Added **Filter tracks...** context option to hide unwanted keyframe tracks
+* Added **Spread keyframes** context option (and a keybind `Alt + B`) to spread keyframes in between more than 3 selected keyframes equal distance apart
 * Changed keyframes' tick from integer to floating point, allowing animate in between ticks and making scale operation way more smoother. Holding `Shift` when creating or dragging keyframes will allow you to move selected keyframe(s) in between ticks, by default it's whole numbers though
 * Fixed crash with changing certain types of keyframes (like user1-user6 for particle forms)
 * Fixed item stack and block state keyframe editors not saving in undo/redo
@@ -48,6 +54,7 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Added ability to exit actor control mode with `Escape` key
 * Added context menu item to **Record video** button to quickly access video settings in film editor
 * Added tooltip to press the toggle key to disable actor control mode
+* Added **Outside** option to `Ctrl + R` to record outside from current tick
 * Changed icons for third person camera modes
 * Changed orbit camera angles and distance won't be reset upon undo/redo
 * Changed orbit camera to be able vertically adjust when holding `Z` key during orbiting
@@ -55,6 +62,7 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Changed when switching between panels, flight mode gets disabled
 * Fixed GSR editing not working when the UI element not visible on the screen in film editor
 * Fixed GSR keybinds not working with relative multi-keyframe editing
+* Fixed GSR not correctly cancelling with multiple keyframes
 * Fixed visible mouse movement when in actor control mode
 
 ## UI
@@ -64,6 +72,12 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Added uniform scale toggle (click the icon to the left of scale row fields) to transform UI
 * Changed when using pose editor, the picked limb will be saved until picked other limb or pose editor can't find the saved limb in the list
 * Fixed smooth scrollbars being broken in `1.1`
+
+## Presets
+
+There is a new presets system available in keyframe editor, clips editor, body parts, texture picker and BBS gun editor. You can save copied data as a preset, and then reuse it later. It's useful to speed up process for commonly used elements, like specific animations (waving), clips (shake, transitions, etc.), etc. They are stored in `config/bbs/settings/presets/`.
+
+* Added preset system to keyframe editor, clips editor, body parts, texture picker and BBS gun editor
 
 ## Miscellaneous
 
@@ -78,12 +92,19 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Added `webp` to `png` in the media importer system
 * Added ability to load textures from Minecraft's resource system (only in `minecraft` domain)
 * Added button **Execute default commands** in utility panel (`F6` in dashboard) to execute default `/gamerule` commands to disable: `doDaylightCycle`, `doWeatherCycle`, `doWardenSpawning`, `doMobSpawning`, and `doTraderSpawning`
+* Added optimizations to video rendering (thanks to HollowHorizon and Minema mod)
+* Added **Render all** and **Can be clicked** options to BBS mod's settings
+* Added **Default form** section to item editor menu
+* Added **Enabled** option to model blocks
 * Fixed Forge not finding factory models (and remove copy models code)
+* Fixed Forge bug with actor control not working
 * Fixed being able to input nothing to create an empty data entry
 * Fixed color code editing (handles can be streched outward)
 * Fixed crash due to BBS mod's block renderer not supporting Sodium's vertex buffer writer
 * Fixed entity selectors not adequately update to NBT changes
 * Fixed teleporting player in different features
+* Fixed particle effects crashing due to MoLang syntax error
+* Fixed mob forms not rendering damage tint
 * Removed annoying popup with version change
 * Removed next variables
 
