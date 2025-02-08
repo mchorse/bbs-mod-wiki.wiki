@@ -8,12 +8,15 @@ I don't have any plans to have compatibilities with other mods. If other mod cra
 
 ## Incompatible mods
 
+Majority of these were reported by users. I haven't personally checked these, so keep that in mind.
+
 * **Distant Horizons**. The way BBS mod's viewport isn't compatible with DH's rendering pipeline.
 * **OptiFabric**. Bone picker mechanism gets sabotaged for some reason when OptiFabric is installed.
 * **Blur+**. Messes up preview in the film editor.
 * **Dynamic FPS**. Flickers screen when Minecraft is out of focus.
 * **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless. It also messes up with **Record Current Replay** keybind.
 * **ResolutionControl+**. When resolution is changed, mobs will be shifted in a weird way in film editor's preview.
+* **Legacy4J**. Messes up with form preview picker scrolling and GUI scale.
 
 ## Incompatibility with Forge and Sinytra Connector
 
