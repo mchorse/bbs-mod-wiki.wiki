@@ -4,7 +4,7 @@ This page documents changes between BBS mod versions.
 
 Big update that features a dozen of bug and crash fixes as well as new new features like copy/paste presets, vanilla armor rendering for player models, actor option, basic BBS gun, model and video rendering optimization, floating point tick for keyframes, record outside from any tick, and more!
 
-Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, and ZoGa sponsoring and HollowHorizon's expertise for making model and video rendering optimization possible! Special thanks to [Rüyaperest](https://www.youtube.com/@Ruyaperest) for inspiring to work BBS gun!
+Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRADrYmaGqVZA) for sponsoring actor entity mechanism, ZoGa sponsoring and HollowHorizon's expertise for making model and video rendering optimization, and [ChillinWithDylan](https://www.youtube.com/@ChillinWithDylanYT/featured) for sponsoring S&B/Emoticons model format porting possible! Special thanks to [Rüyaperest](https://www.youtube.com/@Ruyaperest) for inspiring to work BBS gun!
 
 ## Camera
 
@@ -31,10 +31,13 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Added model rendering optimization (thanks to HollowHorizon and ZoGa) making rendering high poly count models (also applies to extruded forms) extremely fast in comparison to what it was
 * Added pose flipping (can be found by right clicking the bone list and clicking on ↔️ looking icon), the way it works is by looking at following patterns of limb names: `left.*`, `left_*`, `right.*`, `right_*`, `*.left`, `*_left`, `*.right`, `*_right`, and the same thing by replacing `left` with `l` and `right` with `r`. If limb's name is in any formats, then it can do a swap of transformations
 * Added vanilla armor rendering to player models
+* Added S&B model format (`.bobj`) support
+* Added Emoticons models
 * Fixed crash with models which shape keys mismatch vertex count with base OBJ model
 * Fixed model rendering issues with shader packs' POM (Parallax Occlusion Mapping)
 * Fixed poses and shape keys presets not reloading upon model reloading
 * Fixed model not reloading when editing `config.json` file
+* Fixed MichaelCreeper_'s bendable models' UVs
 
 ## Keyframes
 
@@ -63,13 +66,16 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Fixed GSR editing not working when the UI element not visible on the screen in film editor
 * Fixed GSR keybinds not working with relative multi-keyframe editing
 * Fixed GSR not correctly cancelling with multiple keyframes
+* Fixed GSR resetting rotation incorrectly
 * Fixed visible mouse movement when in actor control mode
+* Fixed replay's **Loop** option not working in the world
 
 ## UI
 
 * Added **Scrolling smoothness** option to toggle smooth scrolling
 * Added horizontal scroll to keyframe and clips editors (works with trackpads or mouses with horizontal scroll buttons)
 * Added uniform scale toggle (click the icon to the left of scale row fields) to transform UI
+* Added **Cycle editors** (`\`` key by default) keybind to form editor and item menu editor
 * Changed when using pose editor, the picked limb will be saved until picked other limb or pose editor can't find the saved limb in the list
 * Fixed smooth scrollbars being broken in `1.1`
 
@@ -96,6 +102,7 @@ There is a new presets system available in keyframe editor, clips editor, body p
 * Added **Render all** and **Can be clicked** options to BBS mod's settings
 * Added **Default form** section to item editor menu
 * Added **Enabled** option to model blocks
+* Added **Rewind** option to camera editor settings
 * Fixed Forge not finding factory models (and remove copy models code)
 * Fixed Forge bug with actor control not working
 * Fixed being able to input nothing to create an empty data entry
@@ -105,6 +112,8 @@ There is a new presets system available in keyframe editor, clips editor, body p
 * Fixed teleporting player in different features
 * Fixed particle effects crashing due to MoLang syntax error
 * Fixed mob forms not rendering damage tint
+* Fixed particle system block expiration components not working
+* Fixed model block and BBS gun messing with model variables
 * Removed annoying popup with version change
 * Removed next variables
 
