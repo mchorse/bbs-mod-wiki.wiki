@@ -75,7 +75,7 @@ Special thanks to [Joll and Conc](https://www.youtube.com/channel/UClcqpZhHYcoRA
 * Added **Scrolling smoothness** option to toggle smooth scrolling
 * Added horizontal scroll to keyframe and clips editors (works with trackpads or mouses with horizontal scroll buttons)
 * Added uniform scale toggle (click the icon to the left of scale row fields) to transform UI
-* Added **Cycle editors** (`\`` key by default) keybind to form editor and item menu editor
+* Added **Cycle editors** (backtick key by default) keybind to form editor and item menu editor
 * Changed when using pose editor, the picked limb will be saved until picked other limb or pose editor can't find the saved limb in the list
 * Fixed smooth scrollbars being broken in `1.1`
 
