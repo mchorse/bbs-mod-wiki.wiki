@@ -1,5 +1,25 @@
 This page documents changes between BBS mod versions.
 
+# 1.2.1
+
+Small update with bug fixes. It's mostly a clean up update after 1.2, however, one notable feature is fixing visual glitches with film editor's preview with Distant Horizons. Big thanks to Helgust from [AMVS Universe](https://www.youtube.com/@AMVSUniverse1/featured) for clues to fixing the preview... however, it's still not fully fixed. Check out [this video for more information](https://youtu.be/lTq71MyML5I).
+
+* Added **Overlays** toggle to recording category to disable recording overlays (countdown, current tick, and camera frustum preview)
+* Added automatic **Use target** being enabled when picking any particle forms as body parts
+* Fixed **Play film outside** not spawning actors
+* Fixed armor slots not being synced
+* Fixed skins folder not being generated
+* Fixed OBJ models texture not working
+* Fixed forced duration
+* Fixed BOBJ model animation jitter at the end (due to animations having non-full tick length)
+* Fixed BOBJ model animation apply incorrect interpolation
+* Fixed held item rotations with Emoticons models
+* Fixed trident/shield item rendering with Emoticons
+* Fixed interpolating color keyframe interpolation with hermite
+* Fixed crash by removing a keyframe clip and still being able to edit it
+* Fixed film editor's preview with **Distant Horizons**
+* Reduced file size by extracting BOBJ animations from all Emoticons models
+
 # 1.2
 
 Big update that features a dozen of bug and crash fixes as well as new new features like copy/paste presets, vanilla armor rendering for player models, actor option, basic BBS gun, model and video rendering optimization, floating point tick for keyframes, record outside from any tick, and more!
