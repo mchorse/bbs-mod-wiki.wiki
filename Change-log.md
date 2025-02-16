@@ -1,5 +1,16 @@
 This page documents changes between BBS mod versions.
 
+# 1.2.2
+
+Small update with more bug fixes. There were some bugs introduced in 1.2.1, so this update fixes them. Chroma blocks were added.
+
+* Added 8 chroma blocks
+* Added FOV slider and toggle to **Tracker** clip
+* Added audio player to **Pick a sound event** overlay panel
+* Added transform flipping on X axis when pasting by holding `Shift` key
+* Fixed recording with F4 crash the first time
+* Fixed category names lacking text formatting in **Remove category** overlay
+
 # 1.2.1
 
 Small update with bug fixes. It's mostly a clean up update after 1.2, however, one notable feature is fixing visual glitches with film editor's preview with Distant Horizons. Big thanks to Helgust from [AMVS Universe](https://www.youtube.com/@AMVSUniverse1/featured) for clues to fixing the preview... however, it's still not fully fixed. Check out [this video for more information](https://youtu.be/lTq71MyML5I).
