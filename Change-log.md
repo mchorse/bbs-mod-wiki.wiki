@@ -1,5 +1,22 @@
 This page documents changes between BBS mod versions.
 
+# 1.2.3
+
+Small update with more bug fixes. Update highlight support for `.mcmeta` file for animated textures, and copy/pasting transforms with keybinds.
+
+* Added basic `.mcmeta` texture animation support
+* Added `Ctrl + C` and `Ctrl + V` (copy/paste) when hovering over transform fields
+* Added **Slim** toggle to mob form to switch between wide and slim player models
+* Added `Ctrl + LMB` on a limb in film editor to pick adjacent limbs
+* Added `-` and `=` hotkeys to pick previous/next replay in film editor
+* Fixed shading option not displaying when shaders are enabled
+* Fixed mob form with player mob ID displaying name tag
+* Fixed mob form with player mob ID not displaying in film editor
+* Fixed audio playback in sound overlay audio player
+* Fixed mob forms not syncing items to equipment slots
+* Fixed `query.life_time` model animation variable
+* Fixed loading grayscale (with no alpha) PNGs
+
 # 1.2.2
 
 Small update with more bug fixes. There were some bugs introduced in 1.2.1, so this update fixes them. Chroma blocks were added.
@@ -7,7 +24,7 @@ Small update with more bug fixes. There were some bugs introduced in 1.2.1, so t
 * Added 8 chroma blocks
 * Added FOV slider and toggle to **Tracker** clip
 * Added audio player to **Pick a sound event** overlay panel
-* Added transform flipping on X axis when pasting by holding `Shift` key
+* Added transform flipping on X  axis when pasting by holding `Shift` key
 * Fixed recording with F4 crash the first time
 * Fixed category names lacking text formatting in **Remove category** overlay
 
