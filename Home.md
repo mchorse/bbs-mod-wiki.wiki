@@ -16,6 +16,7 @@ Majority of these were reported by users. I haven't personally checked these, so
 * **TaCZ**. Interferes with actor control in the film editor, rendering WASD control useless. It also messes up with **Record Current Replay** keybind.
 * **ResolutionControl+**. When resolution is changed, mobs will be shifted in a weird way in film editor's preview.
 * **Legacy4J**. Messes up with form preview picker scrolling and GUI scale.
+* **Effective**. Breaks film editor's preview in newer versions.
 
 ## Quirks with other mods
 
