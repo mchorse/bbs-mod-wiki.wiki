@@ -1,4 +1,45 @@
-This page documents changes between BBS mod versions.
+This page documents changes between BBS mod versions. 
+
+# 1.2.4
+
+Small update still focused on fixing bugs and crashes, but also has a couple of neat features! Highlights of this update are: new **Trail** form, folder navigation in `minecraft` root folder, BBS gun zoom options, `Ctrl + C`/`Ctrl + V` in transform field, and `.mcmeta` animated texture support!
+
+* Added **Slim** toggle to mob form to change between 3px and 4px wide arm player models
+* Added `Ctrl + C` and `Ctrl + V` to transform UI (cursor must be hovered)
+* Added `.mcmeta` animated texture support
+* Added `Ctrl + LMB` limb in film editor that offers adjacent limbs
+* Added pick next/previous replay hot keys (`Page up` and `Page down`)
+* Added `v.get([particle_index], property)` and `v.set([particle_index], property, value)` functions to particles to assign custom properties to a particle
+* Added HP, movement speed and step height options to forms
+* Added BBS gun zoom options
+* Added texture scale option to particle system
+* Added folder navigation to root `minecraft` folder
+* Added **Trail** form (passed by yancie, and originally developed by cerberus)
+* Added **Speed** and **Angle speed** settings to control flight speeds
+* Added holding `Shift` when pasting transform flips the transform on X axis
+* Added `Pick` and `Edit` keybinds to item editor menu to quickly pick the form
+* Added **Apply to children** context menu item for Fix, Color and Lighting UI elements in pose editor
+* Added **Move film** context menu to hamburger icon in film editor to move all replays and camera relatively
+* Changed command action clip to execute as an actor, if actor toggle is enabled
+* Changed **Increment arrows** option hides arrow instead of disabling them
+* Changed default flight mode movement and angle speed
+* Changed interaction with BBS gun not causing arm hit animation anymore
+* Changed pose editor to use the first limb in the list instead of the last one from film editor
+* Changed pressing `Right Alt` to stop recording outside no longer opens the film menu
+* Changed **Action** clip's command level from `4` to `2`
+* Fixed billboard form's **Shading** option breaks with shaders
+* Fixed player mob form name tag appearing
+* Fixed player mob form not visible in film editor
+* Fixed audio playback in sound overlay audio player
+* Fixed `query.life_time` MoLang variable not working in models
+* Fixed crashing with 1bit grayscale PNGs
+* Fixed forms get duplicated due to item form
+* Fixed Emoticons/`.bobj` model rendering with shaders being extra bright
+* Fixed crash with particles having unknown mode
+* Fixed crash with pasting keyframes sometimes
+* Fixed flight mode to be enabled when switching between path points
+* Fixed model animations 360+ degree winding when transitioning between different animations
+* Fixed shading rendering issues (body parts are becoming lighter/darker) when scaling limbs
 
 # 1.2.3
 
