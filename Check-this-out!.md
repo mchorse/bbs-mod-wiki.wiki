@@ -20,13 +20,6 @@ BBS mod isn't natively supported on Forge, but you can run `1.20.1` version on F
 
 Keep in mind that Sinytra mods **are incompatible with Optifine**, so you should use other mods like [Embeddium](https://modrinth.com/mod/embeddium) and [Oculus](https://modrinth.com/mod/oculus) to replace Optifine's optimization and shader pack features.
 
-### Known Forge + Sinytra bugs with BBS mod
-
-Due to the way Sinytra Connector works, or possible skill issue on my part, BBS mod `1.20.1` build has following issues when used on Forge:
-
-1. Actor control movement doesn't work in film editor.
-2. Factory models like player models, MichaelCreeper_'s bendable models and eyes rigs don't work out of the box. BBS mod circumvents that by copying the files manually to `config/bbs/assets/models/player/...`, but if there will be any changes to those models, you'll have to remove those folders to update the files. Or manually grab the files from BBS mod's jar in `assets/bbs/assets/models/player/` and replace accordingly.
-
 # Camera
 
 * [Camera editor tutorial](https://youtu.be/V5rhDxHwlfY?si=1TOR3A1xByD4easm) — this tutorial fully covers camera editor at the moment it was released. Here is a breakdown of the tutorial with time codes:
