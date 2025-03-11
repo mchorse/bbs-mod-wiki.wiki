@@ -21,6 +21,7 @@ Small update still focused on fixing bugs and crashes, but also has a couple of 
 * Added **Apply to children** context menu item for Fix, Color and Lighting UI elements in pose editor
 * Added **Move film** context menu to hamburger icon in film editor to move all replays and camera relatively
 * Added **Uniform scale** option that allows you to force uniform scaling when all scale coordinates are the same
+* Added **Click sounds** option that switches click sound to old BBS Studio sound
 * Changed command action clip to execute as an actor, if actor toggle is enabled
 * Changed **Increment arrows** option hides arrow instead of disabling them
 * Changed default flight mode movement and angle speed
