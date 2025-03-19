@@ -6,6 +6,8 @@ All of this information should be up-to-date with latest version `1.1`. Some of 
 
 # Installing
 
+Video tutorial: https://youtu.be/O7g-el24Yq8
+
 ## Fabric
 
 Install [Fabric loader](https://wiki.fabricmc.net/player:tutorials:start#installing_fabric_loader) for Minecraft `1.20.1` or `1.20.4`. Download Fabric API (for `1.20.4` [version](https://modrinth.com/mod/fabric-api/versions?g=1.20.4) or for `1.20.1` [version](https://modrinth.com/mod/fabric-api/versions?g=1.20.1)).
