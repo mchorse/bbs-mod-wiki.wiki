@@ -1,5 +1,30 @@
 This page documents changes between BBS mod versions. 
 
+# 1.2.5
+
+Just bug fixes, updates to Chinese (Chunk7), Turkish (Rüyaperest), and Vietnamese (Diobede) languages, and Hungarian 🇭🇺 translation by csabee! 
+
+* Added Hungarian 🇭🇺 translation by csabee 
+* Added back `Ctrl`/`Alt` modifiers to camera angle speed
+* Added **Local** option for vanilla particle form
+* Change actor's tracking rate from `3` to `1` ticks
+* Fixed Render audio clips feature rendering also audio clips that are enabled
+* Fixed **Move to** hotkey not appearing in **F9** menu
+* Fixed actor control incorrect rotation and position when toggling
+* Fixed audio keeps playing after finishing recording
+* Fixed camera jittering in orbit, firts and third person camera modes
+* Fixed chalkboard's color picker not letting clicking buttons
+* Fixed copy pasting transforms to multiple keyframes
+* Fixed extra 2 doesn't get inserted
+* Fixed flipbook animated coordinates going beyond max frames
+* Fixed label form formatting when carry over line
+* Fixed replays appear in first-person
+* Fixed trail form glitching in inventory
+* Fixed tracker clip is influenced by incorrect replay with BOBJ models
+* Updated Chinese (CN & TW) by Chunk7
+* Updated Turkish by Rüyaperest
+* Updated Vietnamese by Diobede
+
 # 1.2.4
 
 Small update still focused on fixing bugs and crashes, but also has a couple of neat features! Highlights of this update are: new **Trail** form, folder navigation in `minecraft` root folder, and BBS gun zoom options!
