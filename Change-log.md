@@ -1,5 +1,22 @@
 This page documents changes between BBS mod versions. 
 
+# 1.2.6
+
+Bug fixes, and updates to French (Nioum), Polish (Legoego19), and Portuguese (Cristian aka Little.Froggy) languages.
+
+* Added `/bbs structures save <name> <from> <to>` to save a structure without using structure blocks
+* Changed video frame capturing to double-buffered (should fix video recording for some people)
+* Changed dragging left corner of the audio clip keeps the audio in place
+* Changed film saving process using atomic file system operation (hopefully Mrs. Getsuya's work won't get lost anymore)
+* Fixed form properties not being animated while recording in the world
+* Fixed BBS mod exclusive particle system variables not being highlighted in the expression editor
+* Fixed `-` and `+` expressions erroring (now they are evaluated to `0`)
+* Fixed XYZ offset affecting vanilla particles' velocity
+* Fixed custom texture for mob forms replacing texture of wearables (like armor, items, etc.)
+* Updated French by Nioum
+* Updated Polish by Legoego19
+* Updated Portuguese (BR & PT) by Cristian aka Little.Froggy
+
 # 1.2.5
 
 Just bug fixes, updates to Chinese (Chunk7), Turkish (Rüyaperest), and Vietnamese (Diobede) languages, and Hungarian 🇭🇺 translation by csabee! 
