@@ -1,5 +1,31 @@
 This page documents changes between BBS mod versions. 
 
+# 1.2.7
+
+Final community update. This update mostly fixes critical issues and adds features to make it easier to work with multiple actors.
+
+* Added **Adjust values** to keyframe editor (allows to adjust values relatively to the most left or the most right selected keyframe)
+* Added ability to edit multiple replays at the same time in the replay list. Editing values below will edit that property for all of the currently selected replays (shadow, form, label, etc.). Additional feature for multi-editing include:
+    * Added **Offset replay(s) time** to shift all keyframes given a math expression
+    * Added **Process replay(s)** to process given replay properties with a math expression
+    * Added **Paste keyframes...** to paste keyframes currently in the copy-paste buffer at current tick with ability to randomize offset by @FunkyFight
+* Added `Shift + LMB` to select list elements in a row in multi-lists
+* Added **Insert space** context menu option (right click ||| looking top right icon)
+* Added video recording overlay (when recording video with F4) by @FunkyFight
+* Added background gradient to audio waveforms
+* Added **From model block...** option in replay list
+* Added baking of MTL textures to one texture for OBJ models
+* Changed duplicating replays to by default prompt how many times to duplicate, and holding Shift when duplicating will not show that prompt
+* Fixed first frame being outdated when recording video
+* Fixed **Apply to children** in film editor
+* Fixed crash with pressing `Space` in audio editor
+* Fixed crash when editing body parts
+* Fixed trail form preview is gone
+* Fixed `Ctrl + F` in texture picker resets multi-skin
+* Fixed `config/bbs/assets/audio/` folder isn't created by default
+* Fixed actions not correctly positioned with outside recording from tick
+* Fixed body yaw not applied when toggling control mode
+
 # 1.2.6
 
 Bug fixes, and updates to French (Nioum), Polish (Legoego19), and Portuguese (Cristian aka Little.Froggy) languages.
