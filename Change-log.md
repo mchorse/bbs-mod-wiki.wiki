@@ -4,6 +4,8 @@ This page documents changes between BBS mod versions.
 
 Final community update. This update mostly fixes critical issues and adds features to make it easier to work with multiple actors.
 
+Thanks for everyone who supported BBS mod by providing financial support, translating it, promoting it, or helping in the community! 💖
+
 * Added **Adjust values** to keyframe editor (allows to adjust values relatively to the most left or the most right selected keyframe)
 * Added ability to edit multiple replays at the same time in the replay list. Editing values below will edit that property for all of the currently selected replays (shadow, form, label, etc.). Additional feature for multi-editing include:
     * Added **Offset replay(s) time** to shift all keyframes given a math expression
