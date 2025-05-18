@@ -17,6 +17,9 @@ Thanks for everyone who supported BBS mod by providing financial support, transl
 * Added background gradient to audio waveforms
 * Added **From model block...** option in replay list
 * Added baking of MTL textures to one texture for OBJ models
+* Added ability to see currently available URL domains (`http` and `https` folders) in the texture picker
+* Added `Shift + Alt` clicking the replay will force picking the first replay (if there are multiple in a row)
+* Added `Alt` and hovering will display coordinates of blocks in film editor's preview
 * Changed duplicating replays to by default prompt how many times to duplicate, and holding Shift when duplicating will not show that prompt
 * Fixed first frame being outdated when recording video
 * Fixed **Apply to children** in film editor
@@ -27,6 +30,7 @@ Thanks for everyone who supported BBS mod by providing financial support, transl
 * Fixed `config/bbs/assets/audio/` folder isn't created by default
 * Fixed actions not correctly positioned with outside recording from tick
 * Fixed body yaw not applied when toggling control mode
+* Fixed error with `.mcmeta` files when loading via URL (by prohibiting loading)
 
 # 1.2.6
 
