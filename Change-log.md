@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # 1.2.7
 
-Final community update. This update mostly fixes critical issues and adds features to make it easier to work with multiple actors.
+Final community update. This update mostly fixes critical issues and adds features to make it easier to work with multiple replays.
 
 Thanks for everyone who supported BBS mod by providing financial support, translating it, promoting it, or helping in the community! 💖
 
