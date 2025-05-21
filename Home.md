@@ -35,3 +35,31 @@ Prior to version `1.2`, due to the way Sinytra Connector works, or possible skil
 
 1. Actor control movement doesn't work in film editor.
 2. Factory models like player models, MichaelCreeper_'s bendable models and eyes rigs don't work out of the box. BBS mod circumvents that by copying the files manually to `config/bbs/assets/models/player/...`, but if there will be any changes to those models, you'll have to remove those folders to update the files. Or manually grab the files from BBS mod's jar in `assets/bbs/assets/models/player/` and replace accordingly.
+
+## Blockbuster mod vs BBS mod
+
+A lot of people in the past asked me what is the difference between Blockbuster mod and BBS mod, and whether BBS mod can do exactly same things that Blockbuster (and its complementary mods) can do. Let's start with the basic difference.
+
+| Property | Blockbuster mod | BBS mod |
+| -------- | --------------- | ------- |
+| **Minecraft version** | 1.12.2 (and previously 1.10.2 and 1.11.2) | 1.20.4 and 1.20.1 |
+| **Mod loader** | Forge | Fabric (works on Forge 1.20.1 via Sinytra Connector mods) |
+| **Additional mods** | Requires a lot of mods | Requires just Fabric API |
+
+### What Blockbuster mod can do that BBS mod can't?
+
+Blockbuster mod was developed for a longer time, and therefore has more features. Its advantage over BBS mod:
+
+* CGI features (mostly developed by Chryfi) — Blockbuster mod (and its complementary) has extra features to help applying additional VFX in After Effects or Blender, like 32-bit depth, keying, etc.
+* Sequencer morph — one of the factory features of Blockbuster mod is sequencer morph, which allows to animate morphs without player recording editor.
+* Structure morph — structure morph allows animating and using structures saved with structure block as morphs.
+* Shader curves — in Aperture mod, with shader packs, you can animate shader pack's parameters.
+* First-person playback — this feature makes it easier to record 1st person POVs, simulating roleplays.
+
+### What BBS mod can do that Blockbuster mod can't?
+
+Even though Blockbuster mod has more features, and BBS mod wasn't out for a long time, there are still unique features present in BBS mod that aren't in Blockbuster mod:
+
+* `anchor` keyframe property — this feature allows smoothly attach replays between different replays.
+* Model block transformations — this feature is useful for roleplays, you can change how model block and BBS gun look like in first person, third person, on the ground, and inventory. You can also have separate forms for different perspectives.
+* Trail form — this form allows creating trailing effects, looks impressive for swords or any fast moving actions.
