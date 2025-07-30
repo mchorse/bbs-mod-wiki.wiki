@@ -1,5 +1,80 @@
 This page documents changes between BBS mod versions. 
 
+<!-- 
+# 1.4.2
+
+* Added automatically set default particle texture
+* Added Enabled option to replay
+* Added `/gamerule bbsEditing` to prohibit editing of data server-side
+* Added `Ctrl` + mouse wheel to move cursor
+* Added `on_cpu` property that forces rendering models on CPU
+* Added absolute option to orbit clip
+* Added animatable option to forms to hide keyframe tracks
+* Added holding `Alt` when editing pose transform to override fully rather than difference
+* Added axes rendering to film preview
+* Added first person toggle to enable first person playback in the world
+* Added linear and mipmap options to billboard form
+* Added local velocity in particle editor
+* Added pause film global keybind
+* Added pose overlay to model forms
+* Added support for mouse keybinds
+* Added transform overlay track
+* Added OGG to WAV drag-and-drop
+* Added UX updates to trackpads
+    * Mouse wheel scrolling upon field without focus increments/decrements values
+    * Mouse wheel scrolling upon focus changes global amplitude
+    * Pressing `MMB` inverts value
+    * Typing non-number values into trackpad unfocused it
+* Added when clicking + while holding `Shift` in film, create with automatic name
+* Added when creating a film add an idle clip at current position
+* Added resetting a transform resets to all selected pose keyframes
+* Added saving a texture in the texture editor also picks the texture in the list
+* Added option to toggle mouse wheel scrolling on trackpads
+* Added download from URL in texture picker (right click textbox)
+* Added `Ctrl + V` to texture picker to fill in the URL from the copy paste buffer (see feature above)
+* Added `distance` track to keyframe clip (allows orbiting without orbit clip)
+* Added **Record microphone...** to camera clips editor (you can record VO in BBS mod)
+* Added open folder button to audio clip editor
+* Added basic mechanism for mob poses (no highlighting nor matrix caching, WIP)
+* Added breaking a model block in survival drops as an item
+* Added displaying replay's preview in the top right corner next to the label
+* Changed disabled replays will display gray in the list
+* Changed from model blocks from context menu to overlay list
+* Changed replay picking to framebuffer instead of hitboxes
+* Changed form searching ignore case
+* Changed texture manager panel to texture picker
+* Changed the way undo/redo filling data (should fix embedded view)
+* Changed the default clip's default layer from 0 to 7 and select it upon film creation
+* Changed camera clip's editor layout to horizontal
+* Fixed crash with disabled actor teleporting
+* Fixed crash with first person
+* Fixed editing clips underneath modifiers distorting original position
+* Fixed jittering during paused actor control
+* Fixed jittering of current replay when no control
+* Fixed mouse wheel trackpad interferring by adding delay between scrolling and value changing, and make smaller area
+* Fixed strange freeze with Sinytra Connector when updating files
+* Fixed trackpad fields now don't accept math expressions
+* Fixed underlying sampling clips affecting final position when editing underneath
+* Fixed yaw rotations with drag clip
+* Fixed last keyframe duplicated when recording via `Ctrl + R` or outside
+* Fixed yaw envelope interpolation
+* Fixed Snowstorm particle appear opaque when texture is transparent
+* Fixed stacking keyframes not copying fixed duration
+* Fixed the initial's idle clip position to copy current player's POV
+* Fixed mouse wheel not working for trackpads in scroll views
+* Fixed envelope fields disappear/fly away during editing
+* Fixed incorrect audio getting picked after VO recording when using paths
+* Fixed form's HP not being applied to replay actor entity
+* Fixed huge difference in angles not correctly for wraps around
+* Fixed mob form sliding
+* Improved clip dragging: collision and snapping
+* Improved list ordering to natural sorting in UI lists
+* Removed voice line editor (ElevenLabs TTS)
+* Updated `b.a` and `c.s` paths to assets for particles
+* Updated max held frames to **1000**
+* Updated partilce effect upon save
+-->
+
 # 1.2.7
 
 Final community update. This update mostly fixes critical issues and adds features to make it easier to work with multiple replays.
