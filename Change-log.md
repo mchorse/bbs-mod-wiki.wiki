@@ -1,12 +1,13 @@
 This page documents changes between BBS mod versions. 
 
-<!-- 
 # 1.4.2
+
+Feature dump. 
 
 * Added automatically set default particle texture
 * Added Enabled option to replay
 * Added `/gamerule bbsEditing` to prohibit editing of data server-side
-* Added `Ctrl` + mouse wheel to move cursor
+* Added `Ctrl` + mouse wheel to move cursor in the film editor
 * Added `on_cpu` property that forces rendering models on CPU
 * Added absolute option to orbit clip
 * Added animatable option to forms to hide keyframe tracks
@@ -73,7 +74,6 @@ This page documents changes between BBS mod versions.
 * Updated `b.a` and `c.s` paths to assets for particles
 * Updated max held frames to **1000**
 * Updated partilce effect upon save
--->
 
 # 1.2.7
 
