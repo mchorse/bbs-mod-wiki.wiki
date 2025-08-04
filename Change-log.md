@@ -4,6 +4,8 @@ This page documents changes between BBS mod versions.
 
 Feature dump. 
 
+Special thanks to translators, Chunk7 (Chinese simplified & traditional), CheesyKirah (German), csabee (Hungarian), Legoego19 (Polish), Cristian aka Little.Froggy (Portuguese Brazil & Portugal), El_Redstoniano (Spanish), Sam Su~ (Thai), Rüyaperest (Turkish), and Diobede (Vietnamese)!
+
 * Added automatically set default particle texture
 * Added Enabled option to replay
 * Added `/gamerule bbsEditing` to prohibit editing of data server-side
@@ -39,6 +41,7 @@ Feature dump.
 * Added basic mechanism for mob poses (no highlighting nor matrix caching, WIP)
 * Added breaking a model block in survival drops as an item
 * Added displaying replay's preview in the top right corner next to the label
+* Added resizing of sidebars to form editor panels
 * Changed disabled replays will display gray in the list
 * Changed from model blocks from context menu to overlay list
 * Changed replay picking to framebuffer instead of hitboxes
@@ -68,6 +71,7 @@ Feature dump.
 * Fixed form's HP not being applied to replay actor entity
 * Fixed huge difference in angles not correctly for wraps around
 * Fixed mob form sliding
+* Fixed damage control stopping before finishing recording
 * Improved clip dragging: collision and snapping
 * Improved list ordering to natural sorting in UI lists
 * Removed voice line editor (ElevenLabs TTS)
