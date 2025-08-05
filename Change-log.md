@@ -4,7 +4,7 @@ This page documents changes between BBS mod versions.
 
 Feature dump. 
 
-Special thanks to translators, Chunk7 (Chinese simplified & traditional), CheesyKirah (German), csabee (Hungarian), Legoego19 (Polish), Cristian aka Little.Froggy (Portuguese Brazil & Portugal), El_Redstoniano (Spanish), Sam Su~ (Thai), Rüyaperest (Turkish), and Diobede (Vietnamese)!
+Special thanks to translators, Chunk7 (Chinese simplified & traditional), Nioum (French), CheesyKirah (German), csabee (Hungarian), Legoego19 (Polish), Cristian aka Little.Froggy (Portuguese Brazil & Portugal), El_Redstoniano (Spanish), Sam Su~ (Thai), Rüyaperest (Turkish), and Diobede (Vietnamese)!
 
 * Added automatically set default particle texture
 * Added Enabled option to replay
