@@ -1,5 +1,14 @@
 This page documents changes between BBS mod versions. 
 
+# 1.4.3
+
+I forgot Nioum's French translations (my bad), so here is another update!
+
+* Added pose presets (~120) for default player models (`player/alex`, `player/alex_bends`, `player/steve`, `player/steve_bends`)
+* Fixed particles not taking in account PBR materials with shaders enabled
+* Updated tracking and render distance to 24 chunks for BBS gun projection
+* Updated French translation by Nioum
+
 # 1.4.2
 
 Feature dump. 
