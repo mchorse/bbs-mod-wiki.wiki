@@ -4,7 +4,7 @@ This diagram by **qualet** shows how to convert an elastic trick from Blockbuste
 
 ![Elastic](https://i.imgur.com/17Owcec.png)
 
-The elastic trick is what's known something like you can see in [Ethobot's Shorts](https://www.youtube.com/shorts/HXUuhs1YpV8) (watch the first 5 seconds, check out Daisy's bounciness animation). This is done by creating two morphs, one that scales down and widens the model by XZ axes, and another one that resets the pose. 
+The elastic trick is what's known something like you can see in [AnimalMace's Shorts](https://www.youtube.com/shorts/RQiO4Eivy3I) (watch the first 5 seconds, check out Daisy's bounciness animation). This is done by creating two morphs, one that scales down and widens the model by XZ axes, and another one that resets the pose. 
 
 Both of them have Elastic Out interpolations, and same duration, for example 35 ticks, but the shift between `Morph` actions is very small like 5 ticks. This creates bounciness effect. The way this trick works is limiting the overshoot in the first morph, so that you get only the juicy part of the animation, and then transitioning into a full Elastic Out:
 
