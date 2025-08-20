@@ -17,6 +17,7 @@ Majority of these were reported by users. I haven't personally checked these, so
 * **ResolutionControl+**. When resolution is changed, mobs will be shifted in a weird way in film editor's preview.
 * **Legacy4J**. Messes up with form preview picker scrolling and GUI scale.
 * **Effective**. Breaks film editor's preview in newer versions.
+* **Immersive Engineering**. Breaks film editor's preview.
 
 ## Quirks with other mods
 
