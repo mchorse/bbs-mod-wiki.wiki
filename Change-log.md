@@ -16,12 +16,12 @@ Random update. I wanted to include more features in this update, however I also 
 * Added pressing `Escape` to close an embedded view within clips editor
 * Added looping affects in-editor recording, stopping recording when it reaches the end of the looping range
 * Changed cutting a keyframe clip in the middle will clean up keyframes outside of relevant area
+* Changed ray tracing (for **Move replay to cursor** and other picking options) from `64` blocks to `512`
 * Fixed the media importer didn't recognize what to do with files if their extensions were in upper case (developed by @Sweatent)
 * Fixed Emoticons/S&B models appear black in preview
 * Fixed editing keyframe clip in flight mode would always use linear interpolation instead of the neighboring keyframe's interpolation
 * Fixed background doesn't support semi-transparent texture (fixed by @Diobedevn)
 * Fixed actions not shifting when using time offset option
-* Updated ray tracing (for **Move replay to cursor** and other picking options) from `64` blocks to `512`
 
 # 1.4.3
 
