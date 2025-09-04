@@ -1,4 +1,24 @@
-This page documents changes between BBS mod versions. 
+This page documents changes between BBS mod versions.
+
+# 1.5
+
+Another day, another update. More bug fixes, tweaks and features! The highlight of this update is the **BETA** version of shader curves. It's not thoroughly tested, but overall it works. This feature is disabled by default due to its uncertain stability. You can enable it in BBS mod's settings under Shader curves category.
+
+* Added **Shader curves** mechanism. It works through **Curve** clip. Only dynamic shader curve options work. By default, this mechanism is disabled
+    * Added `brightness` curve that lets you animate vanilla's gamma setting
+* Added **Scale** toggle to anchor property (to keep rotation and translation, but not scale). It doesn't work with **Translate** toggle, either toggle **Translate** or **Scale**, but both makes it work like as if **Translate** was enabled
+* Added **Horizontal clip editor** option to be able to bring back the old vertical layout for clip editor
+* Added internal Cyrillic to QWERTY conversion to search lists (`ауьфду_ылшт` translates to `female_skin` when searching)
+* Added searching to shape keys/pose context menu
+* Added flood fill (`Ctrl + B`) to texture editor
+* Added **Automatic keyframe insertion** option (right click on **Record replay...** button) to automatically insert entity properties (instead of manually pressing `I`)
+* Changed form sidebar resizing to be capped at 50% of the screen
+* Changed shape keys/pose context menu to be taller
+* Changed clip cutting for keyframe clip to get rid off unwanted keyframes out of bounds
+* Changed clip conversion works homogenously for all selected clips instead of just the current one
+* Fixed orbit camera keeps flying after releasing a key with cursor outside of preview area
+* Fixed recording outside overwriting existing actions (fixed by @Helgust)
+* Fixed PBR not working with `.mcmeta` (`.mcmeta` textures must corresponding `.mcmeta` _s/_n texture with same number of frames)
 
 # 1.4.4
 
