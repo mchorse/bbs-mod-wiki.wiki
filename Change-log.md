@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # 1.5
 
-Another day, another update. More bug fixes, tweaks and features! The highlight of this update is the **BETA** version of shader curves. It's not thoroughly tested, but overall it works. This feature is disabled by default due to its uncertain stability. You can enable it in BBS mod's settings under Shader curves category.
+Another day, another update. More bug fixes, tweaks and features! The highlight of this update is the **BETA** version of shader curves. It's not thoroughly tested, but overall it works.
 
 * Added **Shader curves** mechanism. It works through **Curve** clip. Only dynamic shader curve options work. By default, this mechanism is disabled
     * Added `brightness` curve that lets you animate vanilla's gamma setting
