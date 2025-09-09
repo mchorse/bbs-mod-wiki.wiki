@@ -2,6 +2,7 @@ Welcome to translation page! We have following languages already translated:
 
 |Language name|Translator|
 |------|------|
+|Arabic `ar_ar`|McMiro|
 |Chinese Simplified `zh_cn`|Chunk7|
 |Chinese Traditional `zh_tw`|Chunk7|
 |English `en_us`|McHorse|
