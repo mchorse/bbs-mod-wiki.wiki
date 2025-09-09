@@ -1,5 +1,15 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.1
+
+Quick hotfix for shader curves. 
+
+* Added Arabic translation by McMiro
+* Changed curve clip to support multiple keyframe tracks per clip
+* Fixed shader curves not working with Forge (Sinytra Connector mixin error)
+* Fixed shader curves not working with photon and Hysteria shaders
+* Fixed actions played for the recording replay (and lack of consideration for the countdown)
+
 # 1.5
 
 Another day, another update. More bug fixes, tweaks and features! The highlight of this update is the **BETA** version of shader curves. It's not thoroughly tested, but overall it works.
