@@ -12,6 +12,7 @@ Welcome to translation page! We have following languages already translated:
 |Greek `el_gr`|Ninja2die|
 |Hungarian `hu_hu`|csabee|
 |Indonesian `id_id`|Nikashi|
+|Korean `ko_kr`|Aura (aoa)|
 |Polish `pl_pl`|Legoego19, PabeloNotEscobar|
 |Portuguese Brazil `pt_br`|Cristian (Little.Froggy)|
 |Portuguese Portugal `pt_pt`|Cristian (Little.Froggy)|
