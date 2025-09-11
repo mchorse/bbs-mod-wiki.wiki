@@ -1,5 +1,20 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.2
+
+Language update. Beside language updates, there is also a feature from the Uniforms mod.
+
+* Added dynamic update when editing most of shader options (from [Uniforms mod](https://modrinth.com/mod/iris-uniforms))
+* Added Korean by Aura (aoa)
+* Updated Arabic by McMiro
+* Updated Chinese (Simplified and Traditional) by Chunk7
+* Updated French by Nioum
+* Updated Hungarian by csabee
+* Updated Portuguese (Brazil and Portugal) by Fanyel (Cristian)
+* Updated Spanish by El_Redstoniano
+* Updated Turkish by Rüyaperest
+* Updated Vietnamese by Diobede
+
 # 1.5.1
 
 Quick hotfix for shader curves. 
