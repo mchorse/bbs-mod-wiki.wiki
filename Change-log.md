@@ -1,5 +1,16 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.3
+
+Small update. I had more ideas how to improve shader curves.
+
+* Added billboard option to extruded forms
+* Added instant update of shader options
+* Added pressing **Escape** exits editing a curve
+* Added section and translations to list of curves
+* Changed trackpads to edit beyond 3 floating numbers
+* Updated Polish by Legoego19
+
 # 1.5.2
 
 Language update. Beside language updates, there is also a feature from the Uniforms mod.
