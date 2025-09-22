@@ -1,5 +1,16 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.4
+
+Small update. Random stuff and more shader curves fixes.
+
+* Added camera preview to film editor whenever you are in non **Camera** camera mode
+* Added option to paste an item from a hotbar for item stack UI element
+* Added **Text shadow** toggle to **Subtitle** clip
+* Added ability to rebind utility panel, overlay panel confirmation (`Ctrl + Enter`) and overlay panel close (`Escape`) keybinds
+* Changed, when a keyframe editor gets resized, the horizontal view range will stay the same
+* Fixed edited shader options don't appear in shader curves' list
+
 # 1.5.3
 
 Small update. I had more ideas how to improve shader curves.
