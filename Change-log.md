@@ -1,5 +1,13 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.5
+
+Response update to 1.5.4 bug with keyframe editor zooming when changing replays. 
+
+* Added track name property to forms, so that you could give display prefixes for forms (i.e. turning paths like `0/0/1/3/transform` into a custom prefix like `cool_board/transform`)
+* Changed pressing Open current replays keybind in the world doesn't open films list when another panel was opened
+* Fixed keyframe editor's viewport glitch upon changing replays
+
 # 1.5.4
 
 Small update. Random stuff and more shader curves fixes.
