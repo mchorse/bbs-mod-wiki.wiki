@@ -18,6 +18,7 @@ Majority of these were reported by users. I haven't personally checked these, so
 * **Legacy4J**. Messes up with form preview picker scrolling and GUI scale.
 * **Effective**. Breaks film editor's preview in newer versions.
 * **Immersive Engineering**. Breaks film editor's preview.
+* **Stellarity**. Turns film editor's preview black.
 
 ## Quirks with other mods
 
