@@ -1,6 +1,6 @@
 This page contains a HUGE documentation regarding to BBS mod. Hidden features, stuff you should know, time codes to videos, etc. This is basically like a goldmine of information about BBS mod. I hope that you'll find it very useful!
 
-All of this information should be up-to-date with latest version `1.1`. Some of the features **will not** work with older versions, obviously.
+All of this information should be up-to-date with latest version `1.5.5`. Some of the features **will not** work with older versions, obviously.
 
 **ProTip™**: use `Ctrl + F` with a keyword to find what you are looking for.
 
@@ -31,6 +31,7 @@ Keep in mind that Sinytra mods **are incompatible with Optifine**, so you should
     * [Dolly clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=496s) — moves the camera in specific direction at given distance.
     * [Path clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=563s) — given multiple points, it will traverse the camera throughout all of these points given the interpolation.
     * [Keyframe clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=655s) — camera path can be edited through keyframes.
+        * [`distance` track](https://www.youtube.com/watch?v=Cd332r4k_v8&t=724s) — this track allows you to move the camera in/out the direction where the camera looks, allowing you to create orbital like movement.
     * [Translate clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=753s) — relatively translates (position of) the camera. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the coordinate, it will replace the value.
     * [Angle clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=822s) — relatively offset the camera angles. Toggle fields at the bottom allows you toggle the mode from relative to absolute, i.e. instead of adding the angles.
     * [Drag clip](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=895s) — smooths out the movement.
@@ -44,6 +45,8 @@ Keep in mind that Sinytra mods **are incompatible with Optifine**, so you should
     * [Envelopes](https://www.youtube.com/watch?v=V5rhDxHwlfY&t=1654s) — this mechanism allows you to transition between multiple clips. It works only on clips that modify camera position, and subtitle clip.
 * [Tracker clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1296s) — this clip, developed by [Chryfi](https://github.com/chryfi), allows you to attach the camera to specific replay's body part and/or limb.
 * [Curve clip](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1380s) — this clip allows you to animate sun rotation through keyframes.
+    * [Shader curves](https://www.youtube.com/watch?v=EvXhA8Zn0zY&t=20s) — in addition to some tracks, whenever a shader pack is enabled (with Iris/Oculus mod present), its options can be animated via curve clip.
+    * [Multi-track editing](https://www.youtube.com/watch?v=nz43HXMjxrQ) — since `1.5.1`, instead of creating multiple curve clips to manage different properties, multiple curves are available in a single curve clip's keyframe editor.
 * [Dolly zoom clip](https://www.youtube.com/watch?v=36juXgd6lcM&t=1884s) — this clip allows vertigo effect in an easier way. The way it works is by animating the FOV in between, it also moves the camera so that the distance focus would be at the same scale. Finding the focus distance requires some trial and error, but overall it's relatively quick to pick optimal value.
 * [Clip snapping](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1017s) — useful clips editor UX, while dragging around clips, you'll see that clips will snap to edges of other clips. This makes it easier to place clips. Holding `Alt` disables collision and snapping.
 
@@ -105,6 +108,7 @@ Model blocks are blocks that lets you place forms in the world as a block. Besid
     * [Eyes rigs](https://youtu.be/x2xtP8ApAt0) — BBS mod comes with two eyes rigs: `2x2` and `2x1`.
     * Emoticons models — `.bobj` models from Emoticons mod with all of the emotes animations (but not props and particles).
 * [Pose flipping](https://www.youtube.com/watch?v=36juXgd6lcM&t=1584s) — poses can be flipped by right clicking the pose list and clicking the ↔️ icon.
+* [Pose overlay tracks](https://www.youtube.com/watch?v=Cd332r4k_v8&t=360s) — `pose_overlay` (and `transform_overlay`) were added to be able to animate in parallel multiple poses.
 
 # Particles
 
@@ -132,11 +136,14 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
     * [Orbit camera](https://www.youtube.com/watch?v=5IcL8DbkA2Y&t=1683s) — orbit camera is a very useful tool that lets you use camera more efficiently to see different angles and select necessary limbs.
 * [Floating point ticks](https://www.youtube.com/watch?v=36juXgd6lcM&t=1755s) — since `1.2`, animating keyframes allow also for placing keyframes in between ticks, giving you more control over timing, but also enhancing features like keyframe scaling (`V` keybind).
 * [Animated textures keyframes](https://www.youtube.com/watch?v=NuE3Uwy7JDw) — this tutorial shows how to import a GIF with multiple frames, and then using `texture` track property to interpolate between frame numbers that has format `_NUMBER.png` (for example: `pixel_1.png`, `pixel_2.png`, etc.) between two keyframes. So given there are `10` frames as a sequence of PNGs like `house_1.png` through `house_10.png`, you can pick left keyframe as `house_1.png` and the right as `house_2.png`, and it would create an animation between these two keyframes (by animating `_1` to `_10`). Interpolations work there as well!
-* [`anchor` keyframe track](https://www.youtube.com/watch?v=DyW6TYggpPU) — this tutorial shows how to use `anchor` keyframe to pick up, put down and hand object(s). It can be used for more things, but the main property is that it allows you to keyframe replay's attachment (i.e. to which replay does a replay attaches to). 
+* [`anchor` keyframe track](https://www.youtube.com/watch?v=DyW6TYggpPU) — this tutorial shows how to use `anchor` keyframe to pick up, put down and hand object(s). It can be used for more things, but the main property is that it allows you to keyframe replay's attachment (i.e. to which replay does a replay attaches to).
+    * [Translate option](https://www.youtube.com/watch?v=uz0_16Nay2c&t=187s) — this option allows you to attach to given target without applying scale or rotation.
+    * [Scale option](https://www.youtube.com/watch?v=EvXhA8Zn0zY&t=267s) — this option allows you to attach to given target without scale. If **Translate** is enabled, this option will be ignored.
 * [Keyframes column and left and right selection](https://youtu.be/I8XeBztXp5g?t=217) — by clicking while holding and `Alt` and `Shift`, you add to selection keyframes in a column. By pressing `Ctrl + ,` or `Ctrl + .`, you select all keyframes to the left, or to the right, respectively. Holding `Shift` with `Ctrl + ,` or `Ctrl + .` allows you to select only in the current track.
 * [Keyframe tools](https://www.youtube.com/watch?v=QvhwKVSMMJE) — this clip showcases some useful tools in keyframe editor: Generating poses from Blockbench animation by right clicking the top `pose` track, scaling keyframes horizontally by pressing `V` and dragging mouse horizontally, stacking (duplicating) keyframes horizontally by pressing `B` and dragging mouse horizontally, applying pose properties to all selected keyframes, preview of currently selected clip, and jump between keyframes with `[` and `]`.
 * [Fixating movement for poses](https://www.youtube.com/watch?v=udkzrtb9IPA&t=3286s) — with **Fix** option in the pose editor, you can fixate the movement. Putting `1` into the field fixates the movement, while `0` means no fixation. Numbers in between allow you to influence partially the fixation of the movement.
 * [Spread keyframes](https://www.youtube.com/watch?v=36juXgd6lcM&t=1730s) — selecting keyframes and then pressing `Alt + B` will spread keyframes in between the earliest and the latest at equal distance.
+* [Adjust values](https://www.youtube.com/watch?v=fekM19zp-NE&t=56s) — selected keyframes will be relatively adjusted by the value to the rightmost or leftmost keyframe. Works on multiple tracks!
 
 ## Presets
 
@@ -175,6 +182,14 @@ Check out an [old Snowstorm guide](https://www.youtube.com/watch?v=J1Ub1tbO9gg),
 * [Actor](https://www.youtube.com/watch?v=36juXgd6lcM&t=1094s) — enabling this toggle will result in replays being not just virtual entities, but actual entities that can be receive damage, and interact with the world (step on pressure plates, push other entities, emit light when torch held with LambDynamicLights mod, etc.). I would advise you against enabling this option when animating/recording your scene. It's best IMHO to enable it once you've finished the scene (recording and setting up the camera).
 * [Recording outside from any tick](https://www.youtube.com/watch?v=36juXgd6lcM&t=1421s) — within the film editor, you can record the actor from any tick, but you're limited to plain action. If you want to record from any tick outside, move the timeline cursor to the tick, press `Ctrl + R`, then press `R` (or click the most right icon). Record the action, and then stop recording by pressing `Right Alt` or open back the film editor.
 * [Filter tracks](https://www.youtube.com/watch?v=36juXgd6lcM&t=1516s) — right clicking the keyframe editor in film editor's replay editor, allows you to hide certain tracks that you don't need to see.
+* [Multi-replay management](https://www.youtube.com/watch?v=fekM19zp-NE&t=173s) — multiple replays can be selected, and their properties can be edited at once. In addition to that:
+    * [Offsetting replay's time](https://www.youtube.com/watch?v=fekM19zp-NE&t=333s) — selected replays' keyframes can be offset with a math expression.
+    * [Processing replays](https://www.youtube.com/watch?v=fekM19zp-NE&t=333s) — individual replays' properties can be processed with a math expression.
+    * [Pasting keyframes to multiple replays](https://www.youtube.com/watch?v=fekM19zp-NE&t=402s) — you can copy keyframes and paste them to multiple selected replays at current cursor.
+    * [Inserting space](https://www.youtube.com/watch?v=fekM19zp-NE&t=527s) — empty space (gap between keyframes) can be inserted for selected replays. Note: it does nothing about the camera though.
+* [Replay from a model block](https://www.youtube.com/watch?v=fekM19zp-NE&t=634s) — if you have a model block in the world, you can turn it into a replay with ease. One important detail: you have to remove or disable the model block in the world.
+* [Record the microphone](https://www.youtube.com/watch?v=Cd332r4k_v8&t=780s) — BBS mod can record the default microphone (the one picked as default in OS's audio settings) and insert it as an audio clip.
+* [Automatic keyframe insertion](https://www.youtube.com/watch?v=EvXhA8Zn0zY&t=508s) — enabling this option allows you to insert keyframes automatically (without having to press `I` for insertion) when you control the character.
 
 # UI
 
@@ -183,6 +198,7 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
 * [F9 keybind](https://youtu.be/rBJKvb50zGA?t=30) — `F9` keybind within BBS mod's menus allow you to toggle a panel that lets you see most of the available hot keys you can use! This way, you can see _hidden_ features available only through keybinds.
 * [F6 utility panel](https://youtu.be/rBJKvb50zGA?t=77) — `F6` keybind opens a utility panel that has some useful features, like opening most important folders (`.minecraft`, models, and audio), reload certain aspects of BBS mod (like models, textures, audio, etc.), etc.
 * [Track pad fields](https://youtu.be/rBJKvb50zGA?t=433) — these fields with, arrows on both sides, allow you to edit numerical fields with ease by left clicking, and dragging them horizontally. You can edit the values as text by clicking on the field, and typing out the desired value. `<` and `>` buttons allow you to increment the value, or **Up** and **Down** arrow keys to increment during typing. `Alt` and `Shift` keys allow you to weaken or amplify the edited value, respectively. `Ctrl` and left clicking the field allows you to round the value in the field. Pressing `-` when hovering cursor on the value allows you to negate it. Finally, you can evaluate math expressions while typing, see [this page](https://github.com/mchorse/aperture/wiki/Math-Expressions#operators) for all of the available functions and operations.
+    * [Mouse wheel UX tweaks](https://www.youtube.com/watch?v=Cd332r4k_v8&t=964s) — with mouse wheel, you can adjust the values of a track pad field incrementally. By holding drag, and mouse wheeling, you can change the global amplitude value allowing you to have more precision in configuration. These can be turned off in BBS mod's settings.
 * **Transformations fields** — these fields allow you edit translate, scale, and rotation. Right clicking the area allows you to copy, paste and reset the transform. 
     * [Uniform scaling in transforms](https://youtu.be/rBJKvb50zGA?t=211) — you can press `Space` key at the end of scale fields, or drag LMB and then RMB to edit all scale fields uniformly.
     * [Interactive editing for transform](https://youtu.be/rBJKvb50zGA?t=522) — you can press `G`. `S`, or `R` to enter interactive translate, scale or rotate mode, respectively. Pressing the same key again changes the axis in an order, i.e. `G` once is X axis, `G` again is Y axis, `G` again is Z axis, and `G` again. Pressing `X`, `Y` or `Z` allows you to select specific axis.
@@ -194,7 +210,10 @@ UIs and menus have a ton of UX features! Some of them are apparent, and some of 
     * There are a couple of useful icons in the top right corner:
         * 📁 (folder icon) allows you to open the folder in which folder you're currently in.
         * ✏️ (pencil icon) allows you to quickly edit the texture.
+            * [Reference texture editor](https://www.youtube.com/watch?v=uz0_16Nay2c&t=373s) — you can edit a second texture in the texture editor. This is useful when you want to edit the texture for the eyes rig, while having the skin texture as a reference.
+            * [Flood fill](https://www.youtube.com/watch?v=EvXhA8Zn0zY&t=418s) — texture editor has flood fill and color replacement tool, which makes it easier to fill a certain area, or replace a certain color across the entire canvas.
     * URLs can be pasted into the text field to load a texture from internet. `ffmpeg` has to be install for this feature to work.
+        * [Downloading textures from URL](https://www.youtube.com/watch?v=Cd332r4k_v8&t=1215s) — alternatively to pasting, you can directly download a texture from URL.
 * **Pose editor** — in the model form editor, or `pose` track keyframe editor, you can see a list of limbs that are available for posing. However, right clicking that list opens a context menu that lets you manage poses. You can copy, paste, reset and save poses as a preset. List below `Name...` text field lets you pick poses that were previously saved. Poses are saved in `config/bbs/assets/models/MODEL_NAME/poses.json`. Similar mechanism is available for shape keys editor.
 
 # Keybinds
@@ -210,6 +229,7 @@ You can find multiple BBS mod keybinds in `Options > Controls > Key Binds...`. H
 * **Record current replay** (`Right Alt` key) — starts recording (with countdown) of player's actions and movement for currently selected replay in the film editor from start.
 * **Record video** (`F4` key) — toggle video recording with tick synchronization in the world.
 * [Teleport to current replay](https://www.youtube.com/watch?v=7XIcdkQMRMo&t=1628s) (`Y` key) — teleports to currently selected replay at the cursor in currently opened film in film editor.
+* [Pause film](https://www.youtube.com/watch?v=Cd332r4k_v8&t=1111s) — pauses the currently playing scene (that was played with the **Play film** keybind).
 
 ## Server-client assets sync
 
