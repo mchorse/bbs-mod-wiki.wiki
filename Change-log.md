@@ -10,6 +10,8 @@ Lots of bug fixes, improved first person recording/playback, chroma sky, relativ
 
 ## First-person improvements
 
+The whole feature set was commissioned by **FinalBlock Studios**!
+
 * Added `fp_main` and `fp_offhand` to allow for first-person rendering of the model (works only with **non-BOBJ** models)
 * Added current inventory caching while recording and playing back in first-person
 * Added `selected_slot` track to replays for tracking of current active inventory slot for first-person playback (previous recordings will default to the first slot in the hotbar)
@@ -20,6 +22,8 @@ Lots of bug fixes, improved first person recording/playback, chroma sky, relativ
 * Fixed form properties not applying on the first person playback
 
 ## Chroma sky
+
+This feature was commissioned by **FinalBlock Studios** as well!
 
 * Added **Chroma sky** options to BBS mod's settings:
     * **Enabled** — toggles the chroma sky option that replaces the sky with a solid color
@@ -33,7 +37,7 @@ Lots of bug fixes, improved first person recording/playback, chroma sky, relativ
 * Added **Weather** curve that allows you to animate the weather (instead of using `/weather` command)
 * Added **Relative** option to replays allowing to animate replays relative to the camera
 * Added **Damage** action clip to inflict damage on the replay itself with **Actor** option enabled
-* Added **Shading** option to **Extruded** form
+* Added **Shading** option to **Extruded** form (commissioned by **Nightie**)
 * Changed films no longer are saved during video recording
 * Changed layout of **Replays** overlay panel
 * Changed BBS actor's entity command permissions from `0` to `4`, allowing it to virtually execute any commands
