@@ -6,6 +6,8 @@ Big update, but not substantially big enough for it to be `1.6`.
 
 Lots of bug fixes, improved first person recording/playback, chroma sky, relative replay option, etc.
 
+* Updated German translations up to `1.5.5` by CheesyKirah
+
 ## First-person improvements
 
 * Added `fp_main` and `fp_offhand` to allow for first-person rendering of the model (works only with **non-BOBJ** models)
@@ -43,7 +45,7 @@ Lots of bug fixes, improved first person recording/playback, chroma sky, relativ
 * Fixed cutting **Curve** clip incorrectly handle keyframe data
 * Fixed particle effects' certain properties wouldn't save correctly due to duplicate components
 * Fixed video export folder not being created
-* Fixed texture scale for particles not working without local position/rotation
+* Fixed texture scale for particles not working without local position/rotation (commissioned by **Rüyaperest**)
 * Fixed resized form tree not remembering the width
 
 ## Removed features
