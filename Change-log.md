@@ -1,5 +1,57 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.6
+
+Big update, but not substantially big enough for it to be `1.6`. 
+
+Lots of bug fixes, improved first person recording/playback, chroma sky, relative replay option, etc.
+
+## First-person improvements
+
+* Added `fp_main` and `fp_offhand` to allow for first-person rendering of the model (works only with **non-BOBJ** models)
+* Added current inventory caching while recording and playing back in first-person
+* Added `selected_slot` track to replays for tracking of current active inventory slot for first-person playback (previous recordings will default to the first slot in the hotbar)
+* Added hotbar capturing to video recording via `F4`
+* Added saving of the inventory for the first-person playback (and **Replace inventory** option by right clicking the triple bar icon in the top-right corner)
+* Added HP, hunger and XP recording (only the initial state) for first-person recording
+* Fixed first-person triggered in the film editor
+* Fixed form properties not applying on the first person playback
+
+## Chroma sky
+
+* Added **Chroma sky** options to BBS mod's settings:
+    * **Enabled** — toggles the chroma sky option that replaces the sky with a solid color
+    * **Color** — allows you to pick the keying color you'd like to be displayed for chroma sky
+    * **Terrain** — allows you to disable terrain rendering when chroma sky is enabled (allowing you to have a green screen room anywhere)
+    * **Billboard distance** — majority of shader packs have custom sky rendering that override vanilla sky, hence hiding chroma sky. Billboard distance allows you to configure the distance of a solid plane that will be rendered away from the camera of the chroma sky color (shader pack's **Bloom** option should be disabled in majority of cases for best result)
+
+## Miscellaneous
+
+* Added icon rendering to clips to help indicate which clip it is
+* Added **Weather** curve that allows you to animate the weather (instead of using `/weather` command)
+* Added **Relative** option to replays allowing to animate replays relative to the camera
+* Added **Damage** action clip to inflict damage on the replay itself with **Actor** option enabled
+* Added **Shading** option to **Extruded** form
+* Changed films no longer are saved during video recording
+* Changed layout of **Replays** overlay panel
+* Changed BBS actor's entity command permissions from `0` to `4`, allowing it to virtually execute any commands
+* Changed to be able use hotkeys when **Replays** overlay panel is opened
+* Changed `.mtl` baking feature is disabled whenever there is only one material found in the `.mtl` file
+* Changed path to `ffmpeg` now can be specified to the main `ffmpeg` folder instead of specifically to `bin/ffmpeg.exe` file
+* Fixed texture picker not scrolling to currently picked item when opening or searching for the texture
+* Fixed selection (weights) for simple variants of Emoticons models
+* Fixed cutting **Curve** clip incorrectly handle keyframe data
+* Fixed particle effects' certain properties wouldn't save correctly due to duplicate components
+* Fixed video export folder not being created
+* Fixed texture scale for particles not working without local position/rotation
+* Fixed resized form tree not remembering the width
+
+## Removed features
+
+* Removed **Circular** clip (use **Keyframe** clip with `distance` instead)
+* Removed **State triggers** editor. State triggers still are active for existing models, and they still work for recorded scenes, but they will be fully removed in the next update (`1.6` will feature a much powerful replacement for this feature)
+* Removed **Assets syncing feature** in favor [server sync add-on](https://modrinth.com/mod/bbs-server-sync-addon)
+
 # 1.5.5
 
 Response update to 1.5.4 bug with keyframe editor zooming when changing replays. 
