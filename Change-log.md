@@ -1,5 +1,16 @@
 This page documents changes between BBS mod versions.
 
+# 1.5.7
+
+Quick patch fix due to issues in the previous update. `1.6` is still being worked on!
+
+* Added **Additional overlays** option that enables to have more `pose` and `transform` overlays (commissioned by Choppa)
+* Fixed Curve clip not overlaying properties correctly and reading keys for shader curves
+* Fixed grabbing by scrollbar activates model viewport rotation
+* Fixed string form properties like `model`, `text`, etc. not being animated
+* Fixed entity selectors not rendering for mobs that have overridden `render` method
+* Updated Turkish translations up to `1.5.6` by Rüyaperest
+
 # 1.5.6
 
 Big update, but not substantially big enough for it to be `1.6`. 
