@@ -1,5 +1,42 @@
 This page documents changes between BBS mod versions.
 
+# 1.6
+
+Huge update! The main highlight of this update is animation states mechanism (which is an improved version of sequencer morphs from Blockbuster mod). Every form can be animated outside of film editor, and specific animation states can be triggered either by marking them as a **Main** animation state (will play by default), by pressing a key, or with a command (only for model blocks).
+
+Animation states mechanism is possible thanks to generous sponsors of this update: Clouser, Nioum, Ferited, Rüyaperest, AnTaluS, SergiDPlay, LOLOG, Alek, and FinalBlock Studios! 💖
+
+* Added **Undo/Redo** (`Ctrl + Z` / `Ctrl + Y`) to form editor
+* Added **Animation states** mechanism to all forms (basically Blockbuster's **Sequencer morph** replacement):
+    * Added animation state editor to form editor (can be opened by clicking 4 square icon or with `\` key)
+    * Added animation states that have following options:
+        * **ID**, allows to specify custom string that be used as an identifier to trigger that specific state via commands
+        * **Main**, marks the animation state as default one to play upon receiving it (whether it be on a morphed player, entity selector, model block, BBS gun or BBS gun's projectile). Having multiple "main" states allows the system to pick one random from all of the main animation states states
+        * **Keybind**, allows you to specify a keybind that will trigger this state upon pressing that key for the morphed player, model block's main form, or BBS gun's main form
+        * **Duration**, allows you to specify animation state's duration
+        * **Fade in**/**Fade out**, allows you to specify (in ticks) how long will the animation fade in or fade out from the previous or initial state of form's properties
+        * **Looping**, marks the animation state as looping. It turns the animation state into a toggleable animation, pressing the key once plays it on loop, pressing once more stops the playback
+        * **Offset**, allows you to specify looping offset (in ticks) to which it will rewind after the first rewind (meaning you can create an intro for the animation, and then create a looped segment after offset. For example: 0-35 ticks will be waving animation, so you set offset to 35, and the idle animation will be from 35-100)
+* Added drag-and-drop sorting in the replay list
+* Added a mechanism to load additional animations from `.bobj` files in the `config/bbs/assets/emotes/` folder for Emoticons models
+* Added zoom transform to BBS gun
+* Added `/bbs model_block refresh <random_range>` to force synchronize/desynchronize model blocks' playback
+* Added new backup mechanism that saves original copy every hour (at worst you can lose an hour of work now due to power outage instead of fully)
+* Changed BBS gun projectile's tick rate update to make it less jittery on higher speeds
+* Fixed BBS gun shooting in random direction with actor feature
+* Fixed shader options not being translated in the curve list
+* Fixed pose editor doesn't scroll to selected bone upon picking keyframe
+* Fixed keyframe selection get reset when picking a limb
+* Fixed `F9` not being triggered everywhere
+* Fixed `anchor` property working only with a single level (axes alignment is still important!)
+* Fixed crash when flipping a pose
+* Removed **State triggers** (they are converted to basic version of an animation state)
+* Updated language translations to latest version:
+    * French by Nioum
+    * Hungarian by csabee
+    * Portuguese (Brazil and Portugal) by Fanyel
+    * Turkish by Rüyaperest
+
 # 1.5.7
 
 Quick patch fix due to issues in the previous update. `1.6` is still being worked on!
