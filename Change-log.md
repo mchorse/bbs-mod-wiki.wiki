@@ -30,9 +30,12 @@ Animation states mechanism is possible thanks to generous sponsors of this updat
 * Fixed `F9` not being triggered everywhere
 * Fixed `anchor` property working only with a single level (axes alignment is still important!)
 * Fixed crash when flipping a pose
+* Fixed pasted (either via `Ctrl+C/V` or presets) or duplicated keyframes not respecting initial offset in multiple tracks
 * Removed **State triggers** (they are converted to basic version of an animation state)
 * Updated language translations to latest version:
+    * Chinese (Simplified and Traditional) by Chunk7
     * French by Nioum
+    * German by CheesyKirah
     * Hungarian by csabee
     * Portuguese (Brazil and Portugal) by Fanyel
     * Turkish by Rüyaperest
