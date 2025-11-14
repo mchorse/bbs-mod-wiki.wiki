@@ -37,7 +37,9 @@ Animation states mechanism is possible thanks to generous sponsors of this updat
     * French by Nioum
     * German by CheesyKirah
     * Hungarian by csabee
+    * Polish by Legoego19
     * Portuguese (Brazil and Portugal) by Fanyel
+    * Spanish by El_Redstoniano
     * Turkish by Rüyaperest
 
 # 1.5.7
