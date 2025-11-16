@@ -40,6 +40,7 @@ Animation states mechanism is possible thanks to generous sponsors of this updat
     * Polish by Legoego19
     * Portuguese (Brazil and Portugal) by Fanyel
     * Spanish by El_Redstoniano
+    * Thai by Sam Su~
     * Turkish by Rüyaperest
 
 # 1.5.7
