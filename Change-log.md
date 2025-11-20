@@ -1,5 +1,18 @@
 This page documents changes between BBS mod versions.
 
+# 1.6.1
+
+Quick patch hotfix thingy. Thanks to FunkyFight and Sweatent for contributing to BBS mod!
+
+* Added ability to change keyframe's shapes and colors (developed by FunkyFight)
+* Added an option to toggle between hourly and _10-minutely_ backups
+* Added HTTP-based assets synchronization mechanism
+* Changed `base_post` action to add instead of replace
+* Changed backup system to save every 10 minutes by default
+* Fixed zoom form not getting main animation state playback
+* Fixed exporting audio clips to a file sound quality (fixed by Sweatent)
+* Fixed (potentially) issue with films getting corrupted
+
 # 1.6
 
 Huge update! The main highlight of this update is animation states mechanism (which is an improved version of sequencer morphs from Blockbuster mod). Every form can be animated outside of film editor, and specific animation states can be triggered either by marking them as a **Main** animation state (will play by default), by pressing a key, or with a command (only for model blocks).
