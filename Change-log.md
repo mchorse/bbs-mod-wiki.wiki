@@ -1,5 +1,14 @@
 This page documents changes between BBS mod versions.
 
+# 1.6.2
+
+One more quick patch hotfix. This update fixes the corruption of films. Shout out to **Abhi Studios** for finding the root of the issue! 🔥
+
+* Added Relative option to Item drop action
+* Fixed backups with `.` in the name not correctly creating the folder
+* Fixed corruption of films due to "phantom limbs" in a pose
+* Fixed pose editor's default state not picking a limb
+
 # 1.6.1
 
 Quick patch hotfix thingy. Thanks to FunkyFight and Sweatent for contributing to BBS mod!
