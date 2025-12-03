@@ -1,5 +1,42 @@
 This page documents changes between BBS mod versions.
 
+# 1.7
+
+Huge update! 
+
+* Added gizmos (inspired by the gizmo feature in ElGatoPro's CML fork)
+* Added **Gizmo** option under **Appearance** to disable gizmo
+* Added 3D extruded player models (from ElGatoPro's CML fork)
+* Added model block **Look at** option (from ElGatoPro's CML fork)
+* Added **Audio** export option to video settings (enabling it will put together exported wave file from all audio clips with the video)
+* Added **Camera preview** option to disable camera frustum in the film editor
+* Added events where add-on develops can register event handlers for certain registration events (by TheUranofficial)
+* Added a keybind `Q` to toggle between local and global translation mode for transform fields
+* Added **Find ffmpeg.exe** button by right clicking on Encoder path's text field (**Windows only**)
+* Added a button to set duration of the animation state (and a keybind `Shift + S`) from the current cursor position
+* Added vanilla sounds extraction (by Sweatent)
+* Added likes to audio track picker (by Sweatent)
+* Added `Ctrl` modifier when zooming in/out in model viewer makes it faster to zoom in/out
+* Changed layout of keyframe shape and color fields to not mess with tick and forced duration
+* Changed in local translation mode, rotating with `R` (or gizmo) affects the second rotation (only with Gizmo enabled)
+* Changed embedded keyframe editors in the camera clips menu always having blank space to avoid resizing when selecting/deselecting keyframes
+* Fixed form keybinds crashing in the main menu
+* Fixed keyframe shape and color not carrying over during keyframe creation (fixed by FunkyFight)
+* Fixed an error in the log related to `L10n` during launch
+* Fixed replays not rendered with chroma sky and shaders
+* Fixed keyframe tracks don't update when body parts being changed
+* Fixed MoLang `true` and `false` being parsed correctly 
+* Fixed Encoder path can't be used from `PATH`
+* Fixed body part overlays (`transform` and `pose`) not receiving the correct color (fixed by @elgatopro300)
+* Updated languages:
+    * Chinese (Simple and Traditional) by Chunk7
+    * French by Nioum
+    * German by CheesyKirah
+    * Portuguese (Brazil and Portugal) by Fanyel
+    * Russian (fixed) by McHorse
+    * Ukrainian by Kirkus 
+    * Vietnamese by Diobede
+
 # 1.6.2
 
 One more quick patch hotfix. This update fixes the corruption of films. Shout out to **Abhi Studios** for finding the root of the issue! 🔥
