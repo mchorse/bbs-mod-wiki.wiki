@@ -32,6 +32,7 @@ Huge update!
     * Chinese (Simple and Traditional) by Chunk7
     * French by Nioum
     * German by CheesyKirah
+    * Hungarian by csabee
     * Portuguese (Brazil and Portugal) by Fanyel
     * Russian (fixed) by McHorse
     * Ukrainian by Kirkus 
