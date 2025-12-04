@@ -2,7 +2,7 @@ This page documents changes between BBS mod versions.
 
 # 1.7
 
-Huge update! 
+Huge update! It's so strange that BBS mod didn't have gizmos before, but now it does!
 
 * Added gizmos (inspired by the gizmo feature in ElGatoPro's CML fork)
 * Added **Gizmo** option under **Appearance** to disable gizmo
