@@ -36,6 +36,7 @@ Huge update! It's so strange that BBS mod didn't have gizmos before, but now it 
     * Portuguese (Brazil and Portugal) by Fanyel
     * Russian (fixed) by McHorse
     * Ukrainian by Kirkus 
+    * Urdu by Eleeter
     * Vietnamese by Diobede
 
 # 1.6.2
