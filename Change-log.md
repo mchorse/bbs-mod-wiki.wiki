@@ -4,6 +4,15 @@ This page documents changes between BBS mod versions.
 
 Huge update! It's so strange that BBS mod didn't have gizmos before, but now it does!
 
+It's worth mentioning, that there are two significant BBS mod forks were published, so it's worth checking them out:
+
+* BBS REFORGE ([Modrinth](https://modrinth.com/mod/mod-bbsreforge) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bbsreforge)) is a `1.21.1` port with a couple of minor features added.
+* BBS CML EDITION ([Modrinth](https://modrinth.com/mod/bbs-cml-edition)) is a fork with a handful of useful features, and an alpha (possibly unstable) `1.21.1` version.
+
+Also special thanks to Nioum and Rüyaperest for beta testing this version, and to translators mentioned below for translating BBS mod into different languages! 💖
+
+## Additions
+
 * Added gizmos (inspired by the gizmo feature in ElGatoPro's CML fork)
 * Added **Gizmo** option under **Appearance** to disable gizmo
 * Added 3D extruded player models (from ElGatoPro's CML fork)
@@ -17,9 +26,16 @@ Huge update! It's so strange that BBS mod didn't have gizmos before, but now it 
 * Added vanilla sounds extraction (by Sweatent)
 * Added likes to audio track picker (by Sweatent)
 * Added `Ctrl` modifier when zooming in/out in model viewer makes it faster to zoom in/out
+
+## Changes
+
 * Changed layout of keyframe shape and color fields to not mess with tick and forced duration
 * Changed in local translation mode, rotating with `R` (or gizmo) affects the second rotation (only with Gizmo enabled)
 * Changed embedded keyframe editors in the camera clips menu always having blank space to avoid resizing when selecting/deselecting keyframes
+* Changed keyframe editor with one track will not have an option to exit to dopesheet view (pressing `Escape` will close embedded keyframe editor immediately)
+
+## Fixes
+
 * Fixed form keybinds crashing in the main menu
 * Fixed keyframe shape and color not carrying over during keyframe creation (fixed by FunkyFight)
 * Fixed an error in the log related to `L10n` during launch
@@ -28,13 +44,22 @@ Huge update! It's so strange that BBS mod didn't have gizmos before, but now it 
 * Fixed MoLang `true` and `false` being parsed correctly 
 * Fixed Encoder path can't be used from `PATH`
 * Fixed body part overlays (`transform` and `pose`) not receiving the correct color (fixed by @elgatopro300)
+* Fixed `query.age` model variable not working in model block and BBS gun item
+* Fixed crashing when re-entering the keyframe editor in the curve clip
+
+## Translations
+
+* Removed Greek translations (they were present for too long without an update)
 * Updated languages:
     * Chinese (Simple and Traditional) by Chunk7
     * French by Nioum
     * German by CheesyKirah
     * Hungarian by csabee
+    * Polish by Legoego19
     * Portuguese (Brazil and Portugal) by Fanyel
     * Russian (fixed) by McHorse
+    * Thai by Nikashi
+    * Turkish by Rüyaperest
     * Ukrainian by Kirkus 
     * Urdu by Eleeter
     * Vietnamese by Diobede
