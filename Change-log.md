@@ -26,6 +26,8 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Added vanilla sounds extraction (by Sweatent)
 * Added likes to audio track picker (by Sweatent)
 * Added `Ctrl` modifier when zooming in/out in model viewer makes it faster to zoom in/out
+* Added **Axes preview** replay option (to display other replay's axes, it's useful for making it easier to sync axes for `anchor`ing)
+* Added changing global amplitude with mouse wheel when dragging gizmo or using GSR keybinds when posing
 
 ## Changes
 
@@ -33,6 +35,8 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Changed in local translation mode, rotating with `R` (or gizmo) affects the second rotation (only with Gizmo enabled)
 * Changed embedded keyframe editors in the camera clips menu always having blank space to avoid resizing when selecting/deselecting keyframes
 * Changed keyframe editor with one track will not have an option to exit to dopesheet view (pressing `Escape` will close embedded keyframe editor immediately)
+* Changed camera copy-paste position (RMB the **Teleport to camera** button) to be compatible with clip editors' position copy-paste
+* Changed GSR keybinds to use same factor for transformations (including Shift and Alt for amplifying and weakening the extent, respectively)
 
 ## Fixes
 
@@ -46,6 +50,7 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Fixed body part overlays (`transform` and `pose`) not receiving the correct color (fixed by @elgatopro300)
 * Fixed `query.age` model variable not working in model block and BBS gun item
 * Fixed crashing when re-entering the keyframe editor in the curve clip
+* Fixed video recording freezing in `F4` when hiding the HUD via `F1`
 
 ## Translations
 
