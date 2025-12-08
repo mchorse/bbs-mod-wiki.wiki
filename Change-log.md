@@ -28,6 +28,7 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Added `Ctrl` modifier when zooming in/out in model viewer makes it faster to zoom in/out
 * Added **Axes preview** replay option (to display other replay's axes, it's useful for making it easier to sync axes for `anchor`ing)
 * Added changing global amplitude with mouse wheel when dragging gizmo or using GSR keybinds when posing
+* Added removed **Circular** clip to **Keyframe** clip conversion
 
 ## Changes
 
