@@ -64,6 +64,7 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
     * Polish by Legoego19
     * Portuguese (Brazil and Portugal) by Fanyel
     * Russian (fixed) by McHorse
+    * Spanish by El_Redstoniano
     * Thai by Nikashi
     * Turkish by Rüyaperest
     * Ukrainian by Kirkus 
