@@ -1,5 +1,16 @@
 This page documents changes between BBS mod versions.
 
+# 1.7.1
+
+Fix update for the [The Ultimate BBS mod Guide](https://youtu.be/X7bTb7QI-V8) video.
+
+* Fixed Eyes rigs configuration
+* Fixed negative ticks can't be input into the tick field
+* Fixed `F8` toggle axes not working in the film editor
+* Fixed limitation (250 limbs) of limb picker (models with more than 250 limbs wouldn't get recognized)
+* Fixed crash with **Paste keyframes** in replay list
+* Fixed BBS gun scatter fields are having wrong labels
+
 # 1.7
 
 Huge update! It's so strange that BBS mod didn't have gizmos before, but now it does!
@@ -30,6 +41,7 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Added changing global amplitude with mouse wheel when dragging gizmo or using GSR keybinds when posing
 * Added removed **Circular** clip to **Keyframe** clip conversion
 * Added eyes rig with bends (2px tall and 1px tall)
+* Added old **Circular** clip to **Keyframe** clip conversion
 
 ## Changes
 
@@ -53,6 +65,7 @@ Also special thanks to Nioum and Rüyaperest for beta testing this version, and 
 * Fixed `query.age` model variable not working in model block and BBS gun item
 * Fixed crashing when re-entering the keyframe editor in the curve clip
 * Fixed video recording freezing in `F4` when hiding the HUD via `F1`
+* Fixed old films not loading due to **Circular** clip
 
 ## Translations
 
