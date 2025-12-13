@@ -7,7 +7,7 @@ Fix update for the [The Ultimate BBS mod Guide](https://youtu.be/X7bTb7QI-V8) vi
 * Fixed Eyes rigs configuration
 * Fixed negative ticks can't be input into the tick field
 * Fixed `F8` toggle axes not working in the film editor
-* Fixed limitation (250 limbs) of limb picker (models with more than 250 limbs wouldn't get recognized)
+* Fixed limitation of limb picker (models with more than 250 limbs wouldn't get recognized)
 * Fixed crash with **Paste keyframes** in replay list
 * Fixed BBS gun scatter fields are having wrong labels
 
