@@ -1,5 +1,13 @@
 This page documents changes between BBS mod versions.
 
+# 1.7.2
+
+Small fix update. There were a couple of minor things that were bugging me.
+
+* Changed trackpad fields to display 3 decimal places by default, but by holding `Alt` upon clicking the field will give you all of the decimal places
+* Fixed instant jump when resizing animation state or replay editor keyframe editor
+* Fixed **Use seconds**
+
 # 1.7.1
 
 Fix update for the [The Ultimate BBS mod Guide](https://youtu.be/X7bTb7QI-V8) video.
