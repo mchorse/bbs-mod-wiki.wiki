@@ -19,6 +19,7 @@ Majority of these were reported by users. I haven't personally checked these, so
 * **Effective**. Breaks film editor's preview in newer versions.
 * **Immersive Engineering**. Breaks film editor's preview.
 * **Stellarity**. Turns film editor's preview black.
+* **Simple Animated Guns**. Breaks film editor's preview resolution.
 
 ## Quirks with other mods
 
