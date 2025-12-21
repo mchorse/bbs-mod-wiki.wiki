@@ -1,5 +1,7 @@
 This page documents changes between BBS mod versions.
 
+IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge
+
 # 1.7.4
 
 Very crucial fix (made a `null` handling mistake when developing "Fixed axes for global transform not taking in account local translation"), I did mess up! Special thanks to Nioum for testing!
