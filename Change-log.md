@@ -1,5 +1,11 @@
 This page documents changes between BBS mod versions.
 
+# 1.7.4
+
+Very crucial fix (made a `null` handling mistake when developing "Fixed axes for global transform not taking in account local translation"), I did mess up! Special thanks to Nioum for testing!
+
+* Fixed stuff just crashing (opening a film, creating a body part, etc.)
+
 # 1.7.3 
 
 Another small fix update. I found more annoying stuff that was bugging me.
