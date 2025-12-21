@@ -6,7 +6,7 @@ Another small fix update. I found more annoying stuff that was bugging me.
 
 * Added tracking of last selected pose keyframe to select keyframes in the last edited track (i.e. if you edited a keyframe in `pose_overlay2`, deselected and clicked on the limb again, it will select closest keyframe in `pose_overlay2` instead of `pose`)
 * Fixed trackpad's text field not updating when using arrow up and arrow down increments
-* Fixed `.0` appearing in the grid tick markers when Use seconds is disabled
+* Fixed `.0` appearing in the grid tick markers when **Use seconds** is disabled
 * Fixed axes not appearing when editing pose and transform overlays
 * Fixed axes for global transform not taking in account local translation
 * Fixed keyframe shapes and colors not supported in the **Edit track x...**
