@@ -2,6 +2,16 @@ This page documents changes between BBS mod versions.
 
 IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge
 
+# 1.7.5 
+
+You wouldn't believe it... but I found more bugs.
+
+* Added **Create .mcmeta file** in texture picker (right click the text field on top, it's useful to create basic `.mcmeta` file for animated sprites)
+* Added automatic creation of `config/bbs/assets/textures/` folder
+* Added `bbs-addon` entry point to Fabric Loader (by @TheUranofficial)
+* Fixed axes always display local mode
+* Fixed `Alt + LMB` not working if you are currently selected a disabled replay
+
 # 1.7.4
 
 Very crucial fix (made a `null` handling mistake when developing "Fixed axes for global transform not taking in account local translation"), I did mess up! Special thanks to Nioum for testing!
