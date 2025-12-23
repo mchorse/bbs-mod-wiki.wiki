@@ -1,6 +1,13 @@
 This page documents changes between BBS mod versions.
 
-IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge
+IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge!
+
+# 1.7.6
+
+So close to `1.7.10`. I hope you will find more bugs. 😈
+
+* Fixed axes not displaying for body parts
+* Fixed clicking on body part poses not selecting their pose track
 
 # 1.7.5 
 
