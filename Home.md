@@ -66,3 +66,5 @@ Even though Blockbuster mod has more features, and BBS mod wasn't out for a long
 * `anchor` keyframe property — this feature allows smoothly attach replays between different replays.
 * Model block transformations — this feature is useful for roleplays, you can change how model block and BBS gun look like in first person, third person, on the ground, and inventory. You can also have separate forms for different perspectives.
 * Trail form — this form allows creating trailing effects, looks impressive for swords or any fast moving actions.
+* Converting media files / drag-and-dropping files — one of the most convenient features of BBS mod is an ability to convert (through `ffmpeg`) different media file formats (like `.mp3`, `.flac`, etc.) to native formats that BBS mod works best with.
+* Hermite interpolation for poses — one feature that makes BBS mod way better for animation is the presence of hermite interpolation, not only for camera, but also for other aspects, like poses, shape keys, etc.
