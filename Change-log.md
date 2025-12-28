@@ -2,6 +2,12 @@ This page documents changes between BBS mod versions.
 
 IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge!
 
+# 1.7.7
+
+Possibly the last official BBS mod update.
+
+* Fixed actor replays not making stepping sounds
+
 # 1.7.6
 
 So close to `1.7.10`. I hope you will find more bugs. 😈
