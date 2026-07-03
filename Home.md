@@ -21,6 +21,7 @@ Majority of these were reported by users. I haven't personally checked these, so
 * **Stellarity**. Turns film editor's preview black.
 * **Simple Animated Guns**. Breaks film editor's preview resolution.
 * **Modular Force Field System**. Makes forms' textures blurry.
+* **Polytone And Rainbow's Foliage Polytone**. Makes forms' textures blurry.
 
 ## Quirks with other mods
 
