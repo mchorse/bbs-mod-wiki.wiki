@@ -2,6 +2,257 @@ This page documents changes between BBS mod versions.
 
 IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge!
 
+# 2.0
+
+BBS 2 is something I wanted to implement for a long time, but my own skill was capping me. However, thanks to advancements in AI, and Wemppy's work, I managed to achieve this. This change log might be missing some thing, as the update had spanned basically thousand commits.
+
+As for compatibility with data from older versions: 
+
+- Models, for the most part, should be compatible.
+- Films, are not compatible due to changes in the format.
+- Presets, mostly compatible.
+
+## Forms
+
+- Added **Structure** form (can be saved via structure block or `/bbs structures save <name> <from> <to>`).
+- Added **Depenetrate** option to IK, to push back 2 length chains away from the controller.
+- Added proper IK support for 2 length chains.
+- Added `ik_no_bends` IK preset for non-bendable player models.
+- Added **Phantom** groups mechanism to model system that allows rendering the geometry as clickable areas to pick other parts in F5 debug view (via group overrides mechanism).
+- Added a panel for `bbs:particle` to allow edit user variables.
+- Added **Blend** support to the particles.
+- Added drag-and-drop to form list. Only recent and user categories allow reordering and moving forms to.
+- Added anchor panel (film editor only) to edit base form's anchor options.
+- Added swimming, flying and riding animations to both state model animator and `procedural` model animator.
+- Changed pose into pose transform tree (meaning per-limb is now forced).
+- Changed IK controllers to be drawn as spheres.
+- Removed **Framebuffer** form (for now).
+
+## Film editor
+
+- Added Timeline markers, `Alt + G` to add one.
+- Added keybinds to switch camera modes `1`-`5`.
+- Added keybinds to switch camera views `Alt + 1` - `Alt + 6` (front, back, left, right, top, and bottom). They work only in Orbit camera mode.
+- Added keybinds to toggle Auto-key (`T`) and Multiple editing (`Alt + T`).
+- Added gizmo control of the replay's properties when replay properties panel is opened.
+- Added keyframe layers to replay editor (replacing `pose_overlay`s and `transform_overlay`s tracks). They can be switched quickly through `Shift + 1` - `Shift + 5` keybinds.
+- Added Auto-key to automatically insert new keyframe tracks for edited properties in both camera and replay editors.
+- Added Multiple editing to apply delta calculations to all selected keyframes of the same type.
+- Added properties panel (replaced the element editor) with subpanels for editing film's, replay's, form's and clip's properties.
+- Added **Relative coordinates** to film's properties, which allows to easily move around the film.
+- Added audio device picker for microhphone recording.
+- Added replay trajectories when film played in the world (visible only in `F3`).
+- Added frames recorded and ETA label during video recording.
+- Added automatic action rewind.
+- Changed actor toggle control to use a puppet entity. It no longers requires emulation through player for acting within film editor.
+- Changed splash screen with useful links and recently edited content.
+- Changed default film editor layout.
+- Changed location of main replay properties (form picker, enabled, display name and name tag) into replay list.
+- Fixed first-person sneaking not working correctly (by @quaIett).
+- Removed Motion paths.
+- Removed Instant keyframes option.
+- Removed **Transform** recording group.
+
+### Camera editor
+
+- Added ability to animate majority of camera clip options with keyframe tracks.
+- Added **Movement**, **Forward** and **Image** camera clips.
+- Added flight-mode editing for **Movement**, **Tracker**, and **Look** clips.
+- Added context menu options for **Look** (pick block coordinates) and **Dolly zoom** (pick distance) clips.
+- Added dark handles in the clip to drag envelope fade in and fade out.
+- Changed the order and some colors of camera clips to look more harmonious.
+- Changed envelope modes to: fade in, normal, fade out and factor. Factor is the old keyframe mode, since you can keyframe the factor.
+- Changed flight mode panning into locked cursor, instead of dragging `LMB`.
+- Fixed clips on top of currently edited clip were not applied correctly when at the last tick.
+- Removed **Idle**, **Dolly**, **Path**, and **Keyframe** camera clips.
+- Removed **Free** camera mode (the flight behavior was merged into **Orbit** mode).
+
+## Keyframe editor
+
+- Added keyframe preview tooltips.
+- Added context menu options:
+	- **Simplify**, removes in between keyframes of the same value keyframes.
+- Added keybinds:
+	- `Alt + A`, adds a keyframe in the picked keyframe track.
+	- `Shift + Alt + A`, inserts a column of keyframes into current keyframe group. Alternatively, a column can be created with `Ctrl + Alt + LMB`.
+	- `Shift + S`, moves selected keyframes to current cursor location. It basically shifts left-most keyframe to cursor, and moves the rest by the same delta.
+	- `Ctrl + Shift + F`, flips selected pose limbs keyframes (instead of the entire pose). It also works on other keyframe types like color, numbers and booleans to invert the value.
+- Added keyframe groups with summary keyframe handles that can be: `LMB` to select, `Alt + LMB` to duplicate, `LMB` dragging to move around, and `Ctrl + LMB` to delete a whole column.
+- Added graph editors to `transform` and `pose_transform` types, where individual curves can be viewed. `Ctrl` and `Alt` lock dragging to X and Y axes, respectively.
+- Added invisible area to the right of the keyframe track that appears as a pencil icon with a primary color gradient to edit the keyframe track (alternative to **RMB > Edit track x...**).
+- Added keyframe culling (optimization) to graph and dopesheet views.
+- Changed keyframe selection / deselection workflow. Clicking on empty space no longer deselects all keyframes. Keyframes can be only deselected by pressing `Ctrl + D` or `Shift + LMB` (onto empty space).
+- Changed the location to edit keyframe interpolation, shape and color to context menu.
+- Changed clicking the track name from creating a keyframe to selecting all keyframes in that track.
+
+## Model blocks
+
+- Added equipment 6 slots.
+- Added context menu **Move camera here** to teleport the camera instaed of the player.
+- Changed design of the screen.
+
+## Model editor
+
+- Added a new dashboard panel to edit models. It's broken down to multiple modes:
+	- **Configuration** mode, which allows editing the `model.json`:
+		- **General** tab contains: Main (procedural, culling, CPU rendering), Setup (pose group, anchor group, default texture), Scale (default scale and default UI scale), and Look (enabled, head bone, pitch and angle limit).
+		- **Armor** tab allows you to enable rendering of specific armor parts of a vanilla armor, pick a bone where it will be rendered, and adjust the transformation.
+		- **Held items** tab allows adding multiple main hand and off hand renderers to different parts of geometry.
+		- **First person** tab allows you to setup and preview how will the model look in the first person for main and off hand.
+		- **Bones** tab has extra configuration for specific bones like Hidden (aka disabled bones), marking as Phantom group, Overriding (redirecting picking to another group) and Opposite (for flipping and mirroring).
+	- **Model** mode, which allows editing anchor points and other group properties. It also allows editing group hierarchy, but not geometry.
+	- **Animation** mode, which allows for basic animation editing: animation list management, length, and actual animation (with MoLang input supported).
+
+## Shader curves
+
+These were borrowed from @quaIett's [bbs-curvefixer-addon](https://github.com/quaIett/bbs-curvefixer-addon) with his permission.
+
+- Added Shader Configuration-like picker in **Curve** clip.
+- Added **Add all floats options** 
+- Fixed shader curves not working in the world.
+
+## Settings
+
+- Added following settings:
+	- Appearance > Disable smart culling.
+	- Appearance > Tabs.
+	- Appearance > Keyframe tooltip.
+	- Appearance > Cache form thumbnails.
+	- Personalization > Secondary color.
+	- Personalization > Hide tooltips.
+	- Personalization > Hide shadows.
+	- Transformation > Gizmo elements.
+	- Tutorials options > Help button.
+	- Video recording > Wait for chunks.
+	- Shader curves > Add all floats options.
+	- Particles > Depth sorting.
+- Removed following settings:
+	- Appearance > Auto clip name.
+	- Appearance > disabled_sheets.
+	- Appearance > recent_colors.
+	- Personalization > Background brightness.
+	- Personalization > Shadows.
+	- Personalization > Theme.
+	- Transformation > 3D rotate sphere.
+	- Transformation > Hide rotation rings.
+	- Transformation > Local transform by default.
+	- Transformation > 3D ray for R/G/S.
+	- Transformation > Translate key cycle.
+	- Transformation > Scale key cycle.
+	- Transformation > Rotation key cycle.
+	- Camera editor > Use seconds.
+	- Camera editor > Movement in orbit camera only in flight.
+	- Camera editor > Motion path.
+	- Camera editor > Horizontal clip editor.
+	- Camera editor > Resizable panels.
+	- Recording > Additional overlays.
+- Changed defaults:
+	- Appearance > Freeze models: Enabled
+	- Transformation > 3D sphere rotation mode: Trackball
+
+## UI
+
+- Added `ffmpeg` installer (Windows only). Installing `ffmpeg` on macOS (install [brew.sh](https://brew.sh/), `brew install ffmpeg`) and Linux (variant of `sudo apt-get install ffmpeg`) is easier. 
+- Added remembering which sections and keyframe groups were expanded / colapsed.
+- Added Welcome screen and Help system to BBS 2 more accessible to beginners.
+- Added ability to directly edit keybinds in the `F9` list.
+- Added Saturation and Value to color picker.
+- Changed long context menus for searchable and fully controllable with keyboard context menu lists in places to pick a group, body part, replay, etc..
+- Changed lots of different UI decisions, i.e. tweaks like: Lighting is now an icon toggle, icon bar is in the bottom right corner now (film, particle and model editors), expandable layouts, different margins/paddings in some places, too many to count, etc.
+- Fixed audio bar's tick shown as a float instead of as an integer.
+- Fixed audio track list not updating scroll size when editing the search field.
+- Fixed undo/redo keybinds still making sounds when there is nothing to undo or redo.
+- Fixed overlay panels get stuck sometimes to the screen's edge.
+
+### Texture editor
+
+- Added `Ctrl + Mouse Wheel` to change the list to a grid view.
+- Added tree view and Favorites.
+- Added `Ctrl + F` and `Ctrl + E` to scan the entire file list and only recursively deep in the current field, respectively.
+- Added `Ctrl + O` keybind to edit the texture.
+- Added `Ctrl + Shift + O` keybind to open current folder.
+- Changed the design of the texture picker.
+
+### Audio editor
+
+- Added waveform editing to audio editor:
+	- Change gain (`Ctrl + G`).
+	- Fade in (`Ctrl + F`)/fade out (`Ctrl + Shift + F`).
+	- Recording from microphone.
+- Added undo/redo.
+- Added vertical zoom with `Ctrl + Mouse Wheel`.
+- Changed the preview to display more accurately the waveform when zooming in/out.
+
+## Miscellaneous
+
+- Added saving upon creation of content types (films, particles and models).
+- Fixed Windows won't allowing removing folders without removing its content in the `./minecraft/config/bbs/assets/` folder.
+- Fixed MagicaVoxel (`.vox`) models not rendering correctly (inside out and incorrect anchor placement).
+- Fixed a lot of language strings.
+- Fixed crashes with keyframe factory incompatibility due to change in format.
+- Fixed pasting tons of files freeze the game due to file watcher.
+- Fixed minor parsing edge cases in OBJ parser.
+- Removed all languages but English and Russian.
+- Removed Chalkboard.
+- Removed Graphic calculator dashboard panel.
+- Removed track filtering and track name properties.
+
+# BBS FS 1.8 - 2.3.1 changes
+
+**BBS 2** is based on **BBS FS** `2.3.1` by @Wemppy4, so here is also a list of changes since BBS mod `1.7.7`. This isn't a full list, but rather a short summary. You can find the full change log over [here](https://github.com/Wemppy4/bbs-fs/wiki).
+
+- Added dockable layouts to film and particle editors. This system supports also locking, reset to default layout, and presets.
+- Added 3 keyframe tabs for replay, form, and pose categories.
+- Added tabs to films, particle editor, texture editor.
+- Added physics (gravity and wind simulation), IK (including pole target) and bone constraints to **Model** form.
+- Added per-limb for `pose` track.
+- Added **Animation to pose keyframes** context menu option (to turn pose into per-limb keyframes).
+- Added proper Blender-like gizmo controls: ray intercepted translate, rotation rings around center point, ray intercepted scale, screen space sphere for local rotation (trackball and arcball modes), and view rotation ring.
+- Added **Mob recording radius** to film properties.
+- Added World transform copy/paste to transform UI.
+- Added Motion paths.
+- Added **Additive color** option to forms.
+- Added `disabledBones` and `picking_overrides` to `model.json`.
+- Added **Default keyframe shape** setting.
+- Added **Flip keyframes** keybind (`Ctrl + F`) in the keyframe editor.
+- Added **B-spline**, **Auto** and **Auto (clamped)** interpolations.
+- Added transformation spaces: World, Bone and Parent.
+- Added **Volume** option to audio clips.
+- Added multiple texture support to OBJ/BOBJ models.
+- Added `F6` keybind in Options > Controls for playing film and recording it at the same time.
+- Added a keybind `Y` to toggle limb fixation.
+- Added **Configure Player** editor to change first-person player options.
+- Added **Film Details** panel where you can edit description, and how much time you've spent working on a film.
+- Added `Alt + Mouse Wheel` to move selected keyframes horizontally.
+- Added **Chroma sky color** curve type.
+- Added folder support in the presets overlay panel.
+- Added new icons for `pitch` and `headYaw` tracks.
+- Added new texture editor with layers, tools (and their options), preview, selection, and tabs.
+- Added replay categories in replay list.
+- Added **Player follows camera** setting that teleports player always to the camera in the film editor.
+- Added **Image** opton to **Subtitle** clip.
+- Added **Export delay** setting.
+- Added separate dockable panels for **Replay list** and **Replay properties**.
+- Added on hover change to mouse pointer on different UI elements.
+- Added **Export tab queue** option for rendering multiple tabs in succession.
+- Added collapsable sections to different panels.
+- Changed settings overlay panel.
+- Changed HSV color picker.
+- Changed item/block picker.
+- Changed microphone recording to hold LMB/RMB to accept/cancel.
+- Changed right click on groups to insert keyframes instead of opening a form properties list.
+- Changed height of many UI elements to reduce occupation of space.
+- Changed **Process recordings** editor to be more user friendly with more options.
+- Changed the overall design of many panels.
+- Changed **Orbit** camera mode for the better.
+- Fixed the particle editor rendering particles as black.
+- Fixed **Mob** forms breaking consequent replays from stencil picking.
+- Fixed first frame during video recording.
+- Fixed shader curves day time flickering (by @elgatopro300).
+- Fixed screen freezing due to no film being opened.
+- Fixed `emoticons/alex_simple` model.
+- Removed Supporters screen.
+
 # 1.7.7
 
 Possibly the last official BBS mod update.
