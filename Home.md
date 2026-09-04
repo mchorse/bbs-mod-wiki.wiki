@@ -45,7 +45,7 @@ Blockbuster mod was developed for a longer time, and therefore has more features
 
 * CGI features (mostly developed by Chryfi) — Blockbuster mod (and its complementary) has extra features to help applying additional VFX in After Effects or Blender, like 32-bit depth, keying, etc. 
 * ~~Sequencer morph — one of the factory features of Blockbuster mod is sequencer morph, which allows to animate morphs without player recording editor.~~ **This feature was added in `1.6`**!
-* ~~Structure morph — structure morph allows animating and using structures saved with structure block as morphs. However, there is a fork called [BBS CML EDITION](https://modrinth.com/mod/bbs-cml-edition) that features a simple variant of this feature.~~ **This feature was added in 2.0**!
+* ~~Structure morph — structure morph allows animating and using structures saved with structure block as morphs. However, there is a fork called [BBS CML EDITION](https://modrinth.com/mod/bbs-cml-edition) that features a simple variant of this feature.~~ **This feature was added in `2.0`**!
 * ~~Shader curves — in Aperture mod, with shader packs, you can animate shader pack's parameters.~~ **This feature was added in `1.5`**!
 * ~~First-person playback — this feature makes it easier to record 1st person POVs, simulating roleplays.~~ **This feature was partially implemented in `1.4.2`**!
 
