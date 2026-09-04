@@ -1,6 +1,6 @@
 This page documents changes between BBS mod versions.
 
-IMPORTANT: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge!
+**IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
 # 2.0
 
@@ -197,7 +197,7 @@ These were borrowed from @quaIett's [bbs-curvefixer-addon](https://github.com/qu
 - Removed Graphic calculator dashboard panel.
 - Removed track filtering and track name properties.
 
-# BBS FS 1.8 - 2.3.1 changes
+## BBS FS 1.8 - 2.3.1 changes
 
 **BBS 2** is based on **BBS FS** `2.3.1` by @Wemppy4, so here is also a list of changes since BBS mod `1.7.7`. This isn't a full list, but rather a short summary. You can find the full change log over [here](https://github.com/Wemppy4/bbs-fs/wiki).
 
