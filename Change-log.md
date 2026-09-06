@@ -2,6 +2,17 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.0.1 
+
+Small update.
+
+* Added BBS FS film migration code, i.e. BBS FS 2.4 and below films should be converted into BBS 2 format.
+* Added elements to change interpolation, tick and forced duration to keyframe editor (in the top right corner).
+* Added Keyframe sections, which allows you to repeat certain tracks in keyframe editors for replays.
+* Added ability to press `Escape` to fully reset a keybind in BBS mod's settings.
+* Fixed network bugs: edge case for state triggers and edge case for network crusher.
+* Fixed selecting keyframes not focusing appropriate element in the properties tab.
+
 # 2.0
 
 BBS 2 is something I wanted to implement for a long time, but my own skill was capping me. However, thanks to advancements in AI, and Wemppy's work, I managed to achieve this. This change log might be missing some thing, as the update had spanned basically thousand commits.
