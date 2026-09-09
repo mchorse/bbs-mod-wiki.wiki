@@ -2,6 +2,33 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.1
+
+Frambuffer form update. Framebuffer form was initially added in 1.5, I believe, or earlier, but sadly, it wasn't functional, so it was hidden in the code. It was working to an extent it could use only on one form, and it didn't work with shaders at all.
+
+* Added Framebuffer form, which renders its body parts onto a flat surface.
+* Added **Setup face** context menu option, in the body part list, for Framebuffer body parts attached to Model forms, with an eyes rig picker and vertical offset.
+* Added `.gif` support.
+* Added **Sun rotation (horizontal)** curve that lets you rotating the sun horizontally.
+* Added **Built-in curves** button to the Curve clip's overlay shader option picker.
+* Added double clicking to:
+    * Texture in the texture picker to open the texture editor.
+    * Form to confirm the selection, or open the form editor in the Morphing panel.
+* Added buttons to collapse or expand all categories in the form list.
+* Added ability to press `Escape` to clear a keybind in keybinds list in settings overlay.
+* Changed `Shift + 2` - `Shift + 5` to create missing animation layers when switching to them.
+* Changed the form list design, with the search bar and controls at the top, category icons, and highlighted category headers.
+* Changed the keyframe editor's context menu to group related options with separators.
+* Changed empty tracks in animation layers not being saved.
+* Fixed the spacing between controls in the Curve clip panel editor.
+* Fixed crashes when using undo/redo in the form editor.
+* Fixed selected keyframes jumping when dragging a keyframe other than dragging the primary keyframe.
+* Fixed edges of repeating keyframe sections with Hermite, Auto, and Auto (clamped) interpolation not smoothly interpolating.
+* Fixed duplicate keyframes at loop edges when baking keyframe sections.
+* Fixed inserting the first keyframe into an empty additive track used final value. These keyframes get filled in with identity values.
+* Fixed form comparisons treating empty animation tracks as differences.
+* Improved animation layer creation to add matching additive tracks from the base animation, with neutral keyframes at the current cursor position.
+
 # 2.0.1 
 
 Small update.
