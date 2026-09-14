@@ -2,6 +2,38 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.2
+
+Another minor update. Virtual keyframes are kind of OP, and shader toggle is very useful!
+
+* Added also `Alt + A` to the animation state editor.
+* Added virtual keyframes (`Alt + V`) to adjust timing between keyframes. Works only with Linear, Hermite, Auto, and Auto (clamped) interpolations.
+* Added **Filter** clip with **Exposure**, **Brightness / Contrast**, **Hue / Saturation**, **Temperature / Tint**, **Levels**, and **Vibrance** filters.
+* Added back **Path** clip.
+* Added **Visible range** to replay properties to specify enabled range. `Right click` fields to insert current cursor position.
+* Added **Pickable** option to forms, to disable form appearing during mouse hover picking.
+* Added shader toggle button to the film preview. `Right click` to change shader pack, or open `shaderpacks/` folder.
+* Added buttons to open the screenshots and movies folders in `F6` panel.
+* Added IK presets to Emoticons models.
+* Added back **Linear** and **Mipmap** toggles to texture picker.
+* Added a drop position indicator when dragging items lists that can be sorted.
+* Added hover highlighting to UI lists.
+* Changed message and help overlay panels to automatically adjust their height to fit their text.
+* Changed several overlay panels to use narrower layouts.
+* Changed folder shortcuts in the utility panel to use icon buttons.
+* Changed **Setup face** to use disabled Pickable on the billboard to make it possible to select the head easier.
+* Changed video recording error handling to clean up failed recordings and report errors, including during queued exports.
+* Fixed animation state edits not writing some values.
+* Fixed **Framebuffer** forms becoming transparent or disappearing with some shader packs.
+* Fixed crashes when reloading textures.
+* Fixed **Setup face** using incorrect cropping and face removal coordinates for HD skins.
+* Fixed film preview buttons extending outside narrow panels and overlapping the resolution label.
+* Fixed help overlay panels getting stuck against the left edge of the screen.
+* Fixed opposite mirror edit not working with eyes rigs.
+* Fixed incorrect limb bending in Emoticons models when using IK with `_simple` models.
+* Fixed interrupted saves corrupting existing files during power outages by replacing files only after the new data finishes writing.
+* Fixed video recording failing silently with Java `25`.
+
 # 2.1
 
 Frambuffer form update. Framebuffer form was initially added in 1.5, I believe, or earlier, but sadly, it wasn't functional, so it was hidden in the code. It was working to an extent it could use only on one form, and it didn't work with shaders at all.
