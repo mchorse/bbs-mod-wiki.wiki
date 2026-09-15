@@ -18,11 +18,13 @@ Another minor update. Virtual keyframes are kind of OP, and shader toggle is ver
 * Added back **Linear** and **Mipmap** toggles to texture picker.
 * Added a drop position indicator when dragging items lists that can be sorted.
 * Added hover highlighting to UI lists.
+* Added caching of the search term for `Alt + A` search context menu.
 * Changed message and help overlay panels to automatically adjust their height to fit their text.
 * Changed several overlay panels to use narrower layouts.
 * Changed folder shortcuts in the utility panel to use icon buttons.
 * Changed **Setup face** to use disabled Pickable on the billboard to make it possible to select the head easier.
 * Changed video recording error handling to clean up failed recordings and report errors, including during queued exports.
+* Changed **Pick model...** from overlay panel to search context menu.
 * Fixed animation state edits not writing some values.
 * Fixed **Framebuffer** forms becoming transparent or disappearing with some shader packs.
 * Fixed crashes when reloading textures.
