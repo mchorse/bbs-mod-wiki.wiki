@@ -2,6 +2,46 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.3
+
+Texture editor update. I spent a lot of time improving texture editor. Creating skins or editing textures, should be much easier now. 
+
+## Texture picker/editor
+
+* Added texture painter mode, which allows painting texture directly on the model.
+* Added mirror option that works only with models that have correctly configured opposite sides (X axis mirror only).
+* Added bucket fill modes: **Connected colors**, **Face**, and **Element** for model painting.
+* Added `T` to toggle alpha lock.
+* Added `Shift + S` to toggle brush's mirror mode.
+* Added `Ctrl + S` to save texture in the texture editor.
+* Added `Mouse 4` to hide currently hovered cube in the model painter.
+* Added `Mouse 5` to toggle all but last painted cube in the model painter.
+* Added `Alt + H` to show all cubes in the model painter.
+* Added **Color analyzer** to the texture editor which allows you to see how texture colors are stored. It also provides information summary which should help you study how specific texture's colors are made. You can organize colors into specific rows, which should help distinguishing how colors are formed for different parts of the texture.
+* Added **Edit**, **Open folder** and **Favorite** actions to the texture picker grid/list.
+* Changed texture editor layout to use horizontal space more efficiently.
+
+## Gizmo
+
+* Added new gizmo to subtitle and image forms (thanks to Wemppy).
+* Added gizmo and side view to first-person editor in the model editor.
+* Added **Transformations > Gizmo opacity** and ring tapers (ring is now only rendered in front).
+* Added gizmo's translate and scale planes and handles always being oriented toward camera.
+
+## Miscellaneous
+
+* Added Keep transform to form anchors, which allows preserving transformation when changing a replay or an attachment (thanks to Wemppy).
+* Added **Appearance > Fix core shader opacity** option which, when enabled, fixes 10% or below opacity disappearing immediately (disabled by default).
+* Added Undo/Redo in the model block.
+* Added multi-select to shape keys editing.
+* Added **View backups** in the film editor.
+* Changed increment in the IK/physics **Influence** fields from `0.1` to `1` to quickly turn on and off influence.
+* Fixed first-person sneaking during playback (thanks to qualet).
+* Fixed enchantment glint isn't synchronized with render time (thanks to qualet).
+* Fixed clips editor crash with no selected replays.
+* Fixed mob form transform editing in the item editor.
+* Removed animation layer's weight limit.
+
 # 2.2
 
 Another minor update. Virtual keyframes are kind of OP, and shader toggle is very useful!
