@@ -19,7 +19,9 @@ Texture editor update. I spent a lot of time improving texture editor. Creating 
 * Added `Alt + H` to show all cubes in the model painter.
 * Added **Color analyzer** to the texture editor which allows you to see how texture colors are stored. It also provides information summary which should help you study how specific texture's colors are made. You can organize colors into specific rows, which should help distinguishing how colors are formed for different parts of the texture.
 * Added **Edit**, **Open folder** and **Favorite** actions to the texture picker grid/list.
+* Added HSV fields in the color picker.
 * Changed texture editor layout to use horizontal space more efficiently.
+* Changed color picker's size by +25%.
 
 ## Gizmo
 
@@ -35,6 +37,7 @@ Texture editor update. I spent a lot of time improving texture editor. Creating 
 * Added Undo/Redo in the model block.
 * Added multi-select to shape keys editing.
 * Added **View backups** in the film editor.
+* Added Mob form posing (thanks to Wemppy).
 * Changed increment in the IK/physics **Influence** fields from `0.1` to `1` to quickly turn on and off influence.
 * Fixed first-person sneaking during playback (thanks to qualet).
 * Fixed enchantment glint isn't synchronized with render time (thanks to qualet).
