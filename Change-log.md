@@ -2,6 +2,28 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.3.1
+
+Small update and a 26.3 Fabric port.
+
+* Added alpha Fabric `26.3` build.
+* Added **Command macros** to the `F6` utility panel, which allow executing commands. Includes **Default gamerules** and **Kill all but player** presets.
+* Added timeline markers dragging in the film editor. Click twice on a marker to edit.
+* Added form previews to model block lists.
+* Added preview tooltips for anchor keyframes, showing the target replay, attachment, and transformation.
+* Added **Detach** button to the anchor panel, which detaches the replay while preserving its world position and inserts position and anchor keyframes at the current tick.
+* Added automatic migration of older films' form anchors, anchor keyframes, and anchor keyframe sections to replay anchors.
+* Added automatic resizing of **Audio** clips when picking an audio track. 
+* Added a possible fix for **Framebuffer** form rendering issues on Intel UHD graphics.
+* Changed anchoring from a form property to a replay property, with its own **Anchor** tab in the film editor's properties panel.
+* Changed **From model block...** to list only enabled model blocks and hide the original model block after creating a replay.
+* Changed the utility panel layout to organize resource folders and reload buttons into separate rows.
+* Changed the audio editor's audio picker to select the currently edited track when opened.
+* Changed overlay panel spacing and backgrounds to be more consistent.
+* Changed the tutorial link on the splash screen to `2.0` guide.
+* Fixed errors when opening `.wav` files, including files with padded audio or metadata chunks.
+* Removed window resizing controls, language tools, terrain reload, and the audio editor shortcut from the utility panel.
+
 # 2.3
 
 Texture editor update. I spent a lot of time improving texture editor. Creating skins or editing textures, should be much easier now. 
