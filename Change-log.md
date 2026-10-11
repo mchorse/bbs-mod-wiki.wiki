@@ -10,6 +10,7 @@ Basically just Forge 1.12.2 port.
 * Changed virtual keyframes' implementation to BBS FS' motion shift algorithm (thanks to Wemppy).
 * Fixed UI trackpad field's cursor wrapping.
 * Fixed semi-transparent billboards erasing pixels in a framebuffer.
+* Fixed crash on 26.3 in morphing menu.
 
 # 2.3.1
 
