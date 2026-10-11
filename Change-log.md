@@ -2,6 +2,15 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.3.2
+
+Basically just Forge 1.12.2 port.
+
+* Added Forge 1.12.2 port.
+* Changed virtual keyframes' implementation to BBS FS' motion shift algorithm (thanks to Wemppy).
+* Fixed UI trackpad field's cursor wrapping.
+* Fixed semi-transparent billboards erasing pixels in a framebuffer.
+
 # 2.3.1
 
 Small update and a 26.3 Fabric port.
