@@ -2,6 +2,22 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.3.3
+
+Mostly fixes.
+
+* Added Bone controller option in IK (thanks to Wemppy).
+* Added keyframe section settings to keyframes context menu with options: **Tick**, **Repeats** and **Accumulate values**.
+* Added overlay panel to Bake section with a single option **Only last** (which allows to specify to bake only the last section).
+* Added `Ctrl + X` **Cut** to keyframe editor.
+* Changed IK debug rendering from spheres to rhombuses (thanks to Wemppy).
+* Fixed F4 video capturing recording recording overlay.
+* Fixed `26.3` crashes with mannequin mob.
+* Fixed `26.3` errors with actor control due to empty ID.
+* Fixed `1.12.2` crash with some modded items throwing abstract method error.
+* Fixed `1.12.2` parts of the model disappearing.
+* Fixed `1.12.2` form shading (from shader packs) in replays.
+
 # 2.3.2
 
 Basically just Forge 1.12.2 port.
