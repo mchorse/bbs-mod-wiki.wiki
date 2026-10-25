@@ -2,6 +2,38 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.3.4
+
+Teeny-weeny update. A couple of features were borrowed from BBS FS.
+
+* Added IK handle size and opacity options to Transformation settings.
+* Added **Shortest rotation interpolation** (disabled by default) to Transformation settings. It normalizes rotation to go into shortest direction in rotation angles higher than `180` degrees.
+* Added Handle color to IK and Bone controller handles. IK presets received individual colors.
+* Added new filters to **Filter** clip:
+    * **Fish eye**, it allows to create a distorted spherical effect. The distortion is controlled by filter's **Distortion** option and camera's FOV. Tips: the higher FOV, the rounder the frame, but more pixelated the output due to technical limitations. Keep FOV under `150` degrees, and for better results, increase **Render scale** option to **2-4** to remove the pixelation (at a cost of rendering slower).
+    * **Chromatic aberration** adds reg/green/blue/etc. effect that mimics distortion in lens.
+* Added **Render scale** option to video settings. It renders at scaled resolution the video, and then downscales it to output resolution, resulting into less pixelated picture.
+* Added `Shift + LMB` to add a bone to selection.
+* Added multi-bone transform around their mid-point (when multiple bones are selected, they will be rotated or translated together as one piece).
+* Added **Motion paths** (thanks to Wemppy).
+* Added **Gradient** tool to texture editor.
+* Added `/bbs morph_state <target> <state>` command to trigger animation states on morphed players.
+* Changed model picker overlay panel in the **Setup face...** to search context menu.
+* Changed location of HSV sliders in the color picker.
+* Fixed scrubbing keyframe timeline would reselect a bone.
+* Fixed `Shift + Z` not working when editing gizmo in the film editor.
+* Fixed error with audio tracks muxing with recorded video on Linux.
+* Fixed `1.12.2` crash on mobile launchers due to native cursor.
+* Fixed `1.12.2` horizontal sun rotation shading in Complementary `5.9.1`.
+* Fixed `1.12.2` framebuffer form lighting.
+* Fixed `1.12.2` form's movement speed.
+* Fixed `1.12.2` picking flickering.
+* Fixed `1.12.2` model form lighting due to camera normals.
+* Fixed `26.3` crash due to entity selectors and `LeashData` (entities with leashes).
+* Removed `yaw` property from replays.
+* Removed `Shift`/`Ctrl` to offer hierarchy and adjacent bone list picking (add Bone controllers to any necessary limbs).
+* Removed **Copy/Paste world transform**.
+
 # 2.3.3
 
 Mostly fixes.
