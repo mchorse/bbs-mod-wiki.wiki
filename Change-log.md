@@ -29,6 +29,7 @@ Teeny-weeny update. A couple of features were borrowed from BBS FS.
 * Fixed `1.12.2` form's movement speed.
 * Fixed `1.12.2` picking flickering.
 * Fixed `1.12.2` model form lighting due to camera normals.
+* Fixed `1.12.2` chroma sky placeholder blending instead of rendering opaquely.
 * Fixed `26.3` crash due to entity selectors and `LeashData` (entities with leashes).
 * Removed `yaw` property from replays.
 * Removed `Shift`/`Ctrl` to offer hierarchy and adjacent bone list picking (add Bone controllers to any necessary limbs).
