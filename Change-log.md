@@ -20,6 +20,7 @@ Teeny-weeny update. A couple of features were borrowed from BBS FS.
 * Added `/bbs morph_state <target> <state>` command to trigger animation states on morphed players.
 * Changed model picker overlay panel in the **Setup face...** to search context menu.
 * Changed location of HSV sliders in the color picker.
+* Changed brush alpha in the texture editor to be as a separate tool option.
 * Fixed scrubbing keyframe timeline would reselect a bone.
 * Fixed `Shift + Z` not working when editing gizmo in the film editor.
 * Fixed error with audio tracks muxing with recorded video on Linux.
