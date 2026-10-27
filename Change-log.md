@@ -34,6 +34,7 @@ Teeny-weeny update. A couple of features were borrowed from BBS FS.
 * Removed `yaw` property from replays.
 * Removed `Shift`/`Ctrl` to offer hierarchy and adjacent bone list picking (add Bone controllers to any necessary limbs).
 * Removed **Copy/Paste world transform**.
+* Removed persistent camera mode.
 
 # 2.3.3
 
