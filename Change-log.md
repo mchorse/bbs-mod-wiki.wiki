@@ -2,9 +2,9 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
-# 2.3.4
+# 2.4
 
-Teeny-weeny update. A couple of features were borrowed from BBS FS.
+Mostly texture editor update. A couple of features were borrowed from BBS FS.
 
 * Added IK handle size and opacity options to Transformation settings.
 * Added **Shortest rotation interpolation** (disabled by default) to Transformation settings. It normalizes rotation to go into shortest direction in rotation angles higher than `180` degrees.
