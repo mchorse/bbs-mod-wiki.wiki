@@ -2,6 +2,56 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.5
+
+Mostly film editor and filters update. Video clip and form were borrowed from BBS FS.
+
+* Added **Video** clip and **Video** form (thanks to Wemppy). The video clip plays the video's own sound.
+* Added new filters to **Filter** clip:
+    * **Colorize**, it tints the frame while keeping its brightness. **Color**, **Second color** and **Rotation (degrees)** options create a gradient across the frame.
+    * **Bloom**, it adds glow around bright areas, with **Intensity**, **Threshold** and **Radius** options.
+* Added **Override** option to animation layers, which replaces the layers below instead of adding to them.
+* Added **Layer settings...** panel to animation layers with **Name**, **Weight**, **Mute** and **Override** options.
+* Added keyframable layer **Weight** in the new **Layer** keyframe section.
+* Added **Link to selected replay** and **Unlink from replay** to camera clips' context menu. A linked replay is visible only during its linked camera clips.
+* Added double-click on a keyframe to edit its value in a quick menu (numbers, colors, strings, booleans, textures, shape keys, particle settings, transforms and pose transforms). With several keyframes selected, numbers and shape keys change by the same amount, and booleans flip.
+* Added **Freeze film in world** to the play button's context menu. It keeps the film rendered in the world at the cursor's tick after you leave the film editor (it isn't saved).
+* Added `.ttf`/`.otf` fonts to **Subtitle** clip with **Font**, **Font size** and **Line height** options (not available in `1.12.2`).
+* Added **Uniform scale** option (enabled by default) to image, subtitle and video clips.
+* Added **Specular** option to framebuffer form, which sends body parts' `_s` textures to the Iris shader pack (not available in `1.12.2` and `26.3`).
+* Added first-person hand rendering to Emoticons models (uses the player model's arm with the Emoticons skin).
+* Added `Shift` while scrubbing the timeline to snap the cursor to keyframes, clip edges and markers.
+* Added **Key all listed bones** to the pose editor's bone list context menu.
+* Added sprinting particles to replays without an actor.
+* Added Russian keyboard layout support to form list search.
+* Added search to **Curve** clip's shader options.
+* Added `+`/`-` buttons to path points.
+* Added `Ctrl + I` to invert selection in the texture editor.
+* Changed **Filter** clip to also apply to image, subtitle and video clips on lower layers.
+* Changed F5 debug rendering (IK and physics) to render in the UI over the film editor and model block viewports, like the gizmo.
+* Changed physics debug rendering to diamonds, same as IK.
+* Changed IK pole line to start at the goal controller.
+* Changed **Fix** increment in the pose editor from `0.1` to `1.0`.
+* Changed film viewport picking to update every frame.
+* Changed film editor banner.
+* Improved model painter performance in the texture editor.
+* Fixed damage control: the world is restored when the server stops or the player disconnects, recordings keep the damage until they stop, and films playing at the same time no longer remove each other's actors.
+* Fixed audio buzzing in exported videos.
+* Fixed model animations resetting in films (e.g. with **Model** keyframes).
+* Fixed dragging clip's left handle at tick `0` extending the clip's duration.
+* Fixed alpha lock not working through layers in the texture editor.
+* Fixed possible crash due to entity selectors.
+* Fixed chroma sky billboard rendering during the shadow pass.
+* Fixed (possibly) framebuffer form crash on Intel HD graphics.
+* Fixed `1.21.1` villager sleeves missing in form previews with Iris.
+* Fixed `26.3` name tags placed too high.
+* Fixed `1.12.2` particles drifting away or spawning at the world origin.
+* Fixed `1.12.2` particles not facing the camera in model blocks.
+* Fixed `1.12.2` player's shadow visible in dashboard panels.
+* Fixed `1.12.2` model block editor showing only sky when opened first time.
+* Removed replay's **Enabled region** fields (link replays to camera clips instead).
+* Removed `/bbs dc` commands.
+
 # 2.4
 
 Mostly texture editor update. A couple of features were borrowed from BBS FS.
