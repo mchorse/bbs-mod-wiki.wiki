@@ -2,6 +2,27 @@ This page documents changes between BBS mod versions.
 
 **IMPORTANT**: Sinytra Connector mods (Connector, Forgefied Fabric API and Connector Extras) are required for BBS mod to run on Forge (`1.20.1`) and NeoForge (`1.21.1`)!
 
+# 2.6
+
+An update. Timeline zoom improvements were borrowed from BBS FS.
+
+* Added new filters to **Filter** clip:
+    * **Vignette**, it darkens (or tints) the frame's edges, with **Size**, **Falloff** and **Color** options. **Size** `1` is the ellipse that touches the frame's edges.
+    * **Pixelize**, it turns the frame into big pixels, with **Resolution** option (the pixel size).
+* Added **Render late** option to replays' **Miscellaneous** section. It lets clouds and liquids show through a semi-transparent replay (not available in `1.12.2` and `26.3`).
+* Added **Shutter** option to video recording settings. When **Held frames** is higher than `1`, it spreads held frames over a part of the video frame (in degrees, like a film camera's shutter), so accumulating shaders can produce motion blur.
+* Added `V` to scale time of selected clips, like with keyframes. Move the mouse to scale, click or press `V` again to apply, and press `Escape` to cancel.
+* Added smooth mouse wheel zoom to the clip and keyframe editors (thanks to Wemppy). **Smoothness intensity** option in **Scrollbars** settings controls it (`0` turns it off).
+* Added `Ctrl + MMB` drag to zoom the time around the press point in the clip and keyframe editors (drag right to zoom in, thanks to Wemppy).
+* Added `Ctrl + Shift + Mouse wheel` to zoom three times faster in the clip and keyframe editors (thanks to Wemppy).
+* Changed **Actor** option location to the replay list's **Options** section.
+* Changed `Shift + LMB` box selection in the clip editor to add to the current selection instead of replacing it.
+* Changed **Take a screenshot** to render the frame **Held frames** times like a video, so accumulating shaders (path tracing, TAA) settle before the screenshot. The world and the shader time stand still meanwhile.
+* Changed **View all keyframes** (`Home`) to fit keyframes of all tracks together. A single keyframe is shown with `10` ticks on each side (thanks to Wemppy).
+* Fixed audio editor's waveform coloring drifting away from the sound.
+* Fixed `26.3` chroma block shading.
+* Fixed (possibly) `26.3` memory leak after leaving a world.
+
 # 2.5
 
 Mostly film editor and filters update. Video clip and form were borrowed from BBS FS.
